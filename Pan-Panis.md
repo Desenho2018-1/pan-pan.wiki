@@ -23,4 +23,4 @@ Farão parte como consultores do projeto um monitor, que terá como papel revisa
 ### Professora Orientadora
 | Nome | E-mail | GitHub |
 | ---- | ------ | ------ |
-| Milene Serrano | mileneserrano@gmail.com | @mileneserrano |
+| Milene Serrano | mileneserrano@gmail.com | [@mileneserrano](https://github.com/mileneserrano) |
