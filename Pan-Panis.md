@@ -3,14 +3,14 @@ Pan Panis! é uma aplicação web desenvolvida por estudantes do curso de Engenh
 ## Equipe
 | Nome | E-mail | GitHub |
 | ---- | ------ | ------ |
-| Augusto Vilarins | augusto.vilarins@gmail.com | @augustovilarins |
-| Álax de Carvalho Alves | alaxallves@gmail.com | @alaxalves |
-| Fabíola Fleury | fabiola.mfleury@gmail.com | @fabiolamfleury |
-| Josué Nascimento | josuetk63@gmail.com | @josutk |
-| Matheus Joranhezon | mjoranhezon@gmail.com | @Joranhezon |
-| Pablo Diego | pablodiegoss@hotmail.com | @pablodiegoss |
-| Rodrigo Oliveira | rodrigo.redcode@gmail.com | @rodrigocam |
-| Roger Lenke | rogerlenke@gmail.com | @Rdlenke |
+| Augusto Vilarins | augusto.vilarins@gmail.com | [@augustovilarins](https://github.com/augustovilarins) |
+| Álax de Carvalho Alves | alaxallves@gmail.com | [@alaxalves](https://github.com/alaxalves) |
+| Fabíola Fleury | fabiola.mfleury@gmail.com | [@fabiolamfleury](https://github.com/fabiolamfleury) |
+| Josué Nascimento | josuetk63@gmail.com | [@josutk](https://github.com/josutk) |
+| Matheus Joranhezon | mjoranhezon@gmail.com | [@Joranhezon](https://github.com/Joranhezon) |
+| Pablo Diego | pablodiegoss@hotmail.com | [@pablodiegoss](https://github.com/pablodiegoss) |
+| Rodrigo Oliveira | rodrigo.redcode@gmail.com | [@rodrigocam](https://github.com/rodrigocam) |
+| Roger Lenke | rogerlenke@gmail.com | [@Rdlenke](https://github.com/Rdlenke) |
 
 ## Colaboradores
 Farão parte como consultores do projeto um monitor, que terá como papel revisar a documentação e orientar a equipe a cumprir as tarefas com sucesso, e uma professora que terá como papel avaliar os artefatos criados assim como direcionar e orientar a equipe a tomar as decisões que levem o projeto a obter sucesso dentro das metas estabelecidas.
