@@ -1,5 +1,5 @@
 # Pan Pan
-Pan Panis! é uma aplicação web desenvolvida por estudantes do curso de Engenharia de Software da Universidade de Brasilia - UnB, que possiu como objetivo auxiliar no gerenciamento de bandas musicais com o propósito de otimizar o desempenho dessas bandas. 
+Pan Pan! é uma aplicação web desenvolvida por estudantes do curso de Engenharia de Software da Universidade de Brasilia - UnB, que possiu como objetivo auxiliar no gerenciamento de bandas musicais com o propósito de otimizar o desempenho dessas bandas. 
 
 ## Equipe
 | Nome | E-mail | GitHub |
