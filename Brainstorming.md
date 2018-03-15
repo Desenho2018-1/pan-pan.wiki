@@ -1,16 +1,20 @@
 # **Histórico de edição**
-|  Autor | Data  |   
-|---|---|
-| Roger Lenke		  |14/03   |
-| Josué Nascimento  |14/03   |
+| Autor | Data |   
+| ----- | ----- |
+| Roger Lenke | 14/03 |
+| Josué Nascimento | 14/03 |
+| Pablo Diego | 15/03 |
 
 # Brainstorm 
 
-Para indicio e alinhamento da equipe para as funcionalidade que vão compor o sistema foi realizado um brainstorm que foi executado em  duas etapas, primeiro  todos os membros presentes durante a sessão deram sugestões sobre possíveis funcionalidades para compor o sistema e em um segundo onde se procurou o refinamento dessas  funcionalidade, para funcionalidade que serão implementadas.
+Durante o inicio do projeto, para alinhamento da equipe em relação as funcionalidade que irão compor o sistema, 
+foi realizado um brainstorming em duas etapas.
+Primeiramente  todos os membros presentes durante a sessão deram sugestões sobre possíveis funcionalidades para compor o sistema e em um segundo momento procuramos refinar estas funcionalidades,
+selecionando as que farão parte do sistema e serão implementadas.
 
 ## Funcionalidades de primeiro momento
 
-Durante a primeira parte do Brainstorm foram abordadas as possíveis funcionalidade para a aplicação.
+Durante a primeira parte do Brainstorm foram abordadas as possíveis funcionalidade para a aplicação.  
 **Cadastro de banda** <br/>
 **Cadastro de membros**<br/>
 **Procura por membros temporários/permanentes para a banda**<br/>
@@ -37,7 +41,7 @@ Durante a primeira parte do Brainstorm foram abordadas as possíveis funcionalid
 
 ## Redução de Ideias
 
-Tendo todas as possiveis finalidade apontadas a equipe, partiu para um momento de refinando onde foram abordadas e definidas o que seria mais essencial para o sistema.
+Após a apresentação de todas as funcionalidades apontadas pela equipe, partimos para um momento de refinação onde foram abordadas e definidas as mais essenciais para este projeto.
 
 **Cadastro de membros (usuário individual)**<br/>
 **Área mínima para cadastro sem estar afiliado a uma banda**<br/>
@@ -50,6 +54,4 @@ Tendo todas as possiveis finalidade apontadas a equipe, partiu para um momento d
 **Quadro de anotações/lembretes**<br/>
 **Sistema de notificações (feed)**<br/>
 
-
-
-** TRANSFORMAR EM FISHBONE PARA MELHOR VISUALIZAÇÃO. AS IDEIAS NA ÁREA DE REDUÇÃO DE IDEIAS SÃO AS ACHAMOS FAZÍVEIS NA CONSTRUÇÃO DO SOFTWARE.
+**TRANSFORMAR EM FISHBONE PARA MELHOR VISUALIZAÇÃO. AS IDEIAS NA ÁREA DE REDUÇÃO DE IDEIAS SÃO AS QUE CONSIDERAMOS EXEQUÍVEIS NA CONSTRUÇÃO DO SOFTWARE.**
