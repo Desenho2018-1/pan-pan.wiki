@@ -6,14 +6,14 @@
 | Pablo Diego | 15/03 |
 |Josué Nascimento|15/03|
 
-# Brainstorm
+#1. Sessão de Brainstorm
 
 Durante o inicio do projeto, para alinhamento da equipe em relação as funcionalidade que irão compor o sistema,
 foi realizado um brainstorming em duas etapas.
 Primeiramente  todos os membros presentes durante a sessão deram sugestões sobre possíveis funcionalidades para compor o sistema e em um segundo momento procuramos priorizar as funcionalidades com o que é considerado de maior relevancia ,
 selecionando as que farão parte do sistema e serão implementadas.
 
-## Geração de Ideias
+## 1.1 Geração de Ideias
 
 As seguintes funcionalidades foram abordadas durante a geração de ideias da que
 
@@ -41,7 +41,7 @@ As seguintes funcionalidades foram abordadas durante a geração de ideias da qu
 **Catálogo de instrumentos da banda**<br/>
 **Gerenciamento do evento**<br/>
 
-## Busca da solução
+## 1.2 Busca da solução
 
 Após a apresentação de todas as funcionalidades apontadas pela equipe, partimos para um momento de refinação onde foram abordadas e definidas as mais essenciais para este projeto.
 
@@ -57,10 +57,16 @@ Após a apresentação de todas as funcionalidades apontadas pela equipe, partim
 **Sistema de notificações (feed)**<br/>
 
 
-# Diagrama de causa e efeito
+#2. Diagrama de causa e efeito
+
+Com a finalidade de traçar os sub-problemas e que levam a raiz do problema, elaborou-se um Diagrama
+de Causa e Efeito (Fishbone). Trata-se de uma ferramenta que permite a identificação e análise das potenciais causas de variação do
+processo ou da ocorrência de um fenômeno, bem assim como da forma como essas
+causas interagem entre si.
+
 [[images/fishbone.jpg]]
 
-# Referencial teórico
+#3. Referencial teórico
 
 GUNDA, S. G. Requirements engineering: Elicitation techniques. Trollhättan, Suécia,
 p. 38, 2008.
