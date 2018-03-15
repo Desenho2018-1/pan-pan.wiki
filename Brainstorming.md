@@ -1,3 +1,9 @@
+# **Histórico de edição**
+|  Autor | Data  |   
+|---|---|
+| Roger Lenke		  |14/03   |
+| Josué Nascimento  |14/03   |
+
 # Brainstorm 
 
 Para indicio e alinhamento da equipe para as funcionalidade que vão compor o sistema foi realizado um brainstorm que foi executado em  duas etapas, primeiro  todos os membros presentes durante a sessão deram sugestões sobre possíveis funcionalidades para compor o sistema e em um segundo onde se procurou o refinamento dessas  funcionalidade, para funcionalidade que serão implementadas.
