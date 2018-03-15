@@ -10,12 +10,13 @@
 
 Durante o inicio do projeto, para alinhamento da equipe em relação as funcionalidade que irão compor o sistema,
 foi realizado um brainstorming em duas etapas.
-Primeiramente  todos os membros presentes durante a sessão deram sugestões sobre possíveis funcionalidades para compor o sistema e em um segundo momento procuramos refinar estas funcionalidades,
+Primeiramente  todos os membros presentes durante a sessão deram sugestões sobre possíveis funcionalidades para compor o sistema e em um segundo momento procuramos priorizar as funcionalidades com o que é considerado de maior relevancia ,
 selecionando as que farão parte do sistema e serão implementadas.
 
-## Funcionalidades de primeiro momento
+## Geração de Ideias
 
-Durante a primeira parte do Brainstorm foram abordadas as possíveis funcionalidade para a aplicação.  
+As seguintes funcionalidades foram abordadas durante a geração de ideias da que
+
 **Cadastro de banda** <br/>
 **Cadastro de membros**<br/>
 **Procura por membros temporários/permanentes para a banda**<br/>
@@ -40,7 +41,7 @@ Durante a primeira parte do Brainstorm foram abordadas as possíveis funcionalid
 **Catálogo de instrumentos da banda**<br/>
 **Gerenciamento do evento**<br/>
 
-## Redução de Ideias
+## Busca da solução
 
 Após a apresentação de todas as funcionalidades apontadas pela equipe, partimos para um momento de refinação onde foram abordadas e definidas as mais essenciais para este projeto.
 
@@ -58,3 +59,8 @@ Após a apresentação de todas as funcionalidades apontadas pela equipe, partim
 
 # Diagrama de causa e efeito
 [[images/fishbone.jpg]]
+
+# Referencial teórico
+
+GUNDA, S. G. Requirements engineering: Elicitation techniques. Trollhättan, Suécia,
+p. 38, 2008.
