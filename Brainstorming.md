@@ -1,6 +1,6 @@
 # Brainstorm 
 
-Para inicio das funcionalidade que poderão vir a compor as funcionalidades do sistema a equipe realizou um brainstorm que foi executado em dois momentos um primeiro onde todos os membros presentes durante a sessão deram sugestões sobre possíveis funcionalidades e em um segundo onde se procurou o refinamento dessas  funcionalidade, para funcionalidade que virão a ser implementadas.
+Para indicio e alinhamento da equipe para as funcionalidade que vão compor o sistema foi realizado um brainstorm que foi executado em  duas etapas, primeiro  todos os membros presentes durante a sessão deram sugestões sobre possíveis funcionalidades para compor o sistema e em um segundo onde se procurou o refinamento dessas  funcionalidade, para funcionalidade que serão implementadas.
 
 ## Funcionalidades de primeiro momento
 
