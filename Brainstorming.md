@@ -1,9 +1,14 @@
+Geração de ideias
+
 Cadastro de banda*
 Cadastro de membros*
 Procura por membros temporários/permanentes para a banda*
 Perfil de cada banda*
 Convidar banda para um evento* 
-Gerenciar membros da banca
+Área mínima para cadastro sem estar afiliado a uma banda*
+Área da banda, similar a uma organização no git*
+
+Gerenciar membros da banda
 Marcação de ensaios com dia/horário
 Marcar eventos
 Disponibilizar documentos/cifra/letra/áudio de músicas
@@ -18,3 +23,5 @@ Sistema de recomendação de músicas
 Divisão de grana
 Catálogo de instrumentos da banda
 Calendário, múltiplos eventos
+
+Redução de Ideias
