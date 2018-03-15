@@ -55,4 +55,6 @@ Após a apresentação de todas as funcionalidades apontadas pela equipe, partim
 **Quadro de anotações/lembretes**<br/>
 **Sistema de notificações (feed)**<br/>
 
+
+# Diagrama de causa e efeito
 [[images/fishbone.jpg]]
