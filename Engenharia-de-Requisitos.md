@@ -1,8 +1,9 @@
-# **Histórico de edição**
+﻿# **Histórico de edição**
 | Autor | Data |   
 | ----- | ----- |
 | Pablo Diego | 15/03 |
 |Josué Nascimento|15/03|
+|Fabíola Fleury|15/03|
 
 # 1. Elicitação de Requisitos
 
@@ -28,8 +29,57 @@ Na busca da solução iremos priorizar as ideias apresentadas na fase anterior, 
 ## 1.2 5W1H
 Para auxílio na definição do escopo da solução, iremos utilizar uma adaptação do modelo 5W2H, removendo a questão "how much", que ajuda a definir os custos do projeto. Esta decisão foi tomada pelo caráter educacional e acadêmico do projeto, onde os custos de desenvolvimento são mínimos e não condizentes com a realidade de mercado, mas a criação de estimativas pelo o time destes custos é árdua.
 
-## 2. Referencial teórico
+
+## 2. Tipos de Requisitos
+
+Os requisitos são divididos de acordo com os três níveis definidos pelo processo: Portfólio, Programa e Time. É definido entre eles também uma rastreabilidade.
+
+
+### Habilitadores (Hxx00)
+
+
+
+Os habilitadores existem nos três níveis, também conhecidos como requisitos não funcionais, são responsáveis por habilitar e dar suporte para o negócio. Serão a depender dos níveis em que se encontram, por exemplo:
+
+ 
+
+- EH00 (Épico Habilitador)
+ 
+- FH00 (Feature Habilitadora)
+ 
+- USH00 (História de usuário habilitadora)
+
+
+
+### Épicos (E00)
+
+São definições que guiam a visão do portfólio do produto, sendo de maior generalização. Eles são documentados utilizando uma adaptação do **Lightweight Business Case** definido pelo SAFe, demonstrado pela tabela a seguir. 	
+
+
+
+![Lightweight Business Case](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/business_case.png)
+
+
+
+### Features (F00)
+
+
+São funcionalidades que endereçam problemas do usuário, derivadas dos épicos. São descritas por meio de uma frase.
+
+
+
+### História de Usuário (US00)
+
+
+Descrevem, em nível de time, as features. Podem haver histórias originadas no backlog do time, para atender alguma necessidade específica. São escritas utilizando voz de usuário
+
+
+
+> Eu como [papel] desejo [atividade] para [valor]
+
+## 3. Referencial teórico
 
 YOUSUF, M.; ASGER, M. Comparisson of various requirements elicitation techniques.
 2015.
 IEEE. Swebok v.3. 2004.
+SCALED AGILE. SAFe® 4.0 Introduction Overview of the Scaled Agile Framework® for Lean Software and Systems Engineering​. A Scaled Agile, Inc. White Paper July, 2018. 
