@@ -46,19 +46,19 @@ As seguintes funcionalidades foram abordadas durante a geração de ideias:
 
 Após a apresentação de todas as funcionalidades apontadas pela equipe, partimos para um momento de refinação onde foram abordadas e definidas as mais essenciais para este projeto.
 
-**Cadastro de membros (usuário individual)**<br/>
-**Área mínima para cadastro sem estar afiliado a uma banda**<br/>
-**"Cadastro" de banda (organizações como no github)**<br/>
-**Separar o repertório (setlist) para cada evento**<br/>
-**Gerenciar membros da banda (quem toca o que, quem canta, quem toca gaita)**<br/>
-**Marcação de ensaios com dia/horário (calendário**)<br/>
-**Gerenciamento do evento**<br/>
-**Disponibilizar documentos/cifra/letra/áudio de músicas**<br/>
-**Quadro de anotações/lembretes**<br/>
-**Sistema de notificações (feed)**<br/>
+* Cadastro de membros (usuário individual)<br/>
+* Área mínima para cadastro sem estar afiliado a uma banda<br/>
+* "Cadastro" de banda (organizações como no github)<br/>
+* Separar o repertório (setlist) para cada evento<br/>
+* Gerenciar membros da banda (quem toca o que, quem canta, quem toca gaita)<br/>
+* Marcação de ensaios com dia/horário (calendário)<br/>
+* Gerenciamento do evento<br/>
+* Disponibilizar documentos/cifra/letra/áudio de músicas<br/>
+* Quadro de anotações/lembretes<br/>
+* Sistema de notificações (feed)<br/>
 
 
-#2. Diagrama de causa e efeito
+# 2. Diagrama de causa e efeito
 
 Com a finalidade de traçar os sub-problemas e que levam a raiz do problema, elaborou-se um Diagrama
 de Causa e Efeito (Fishbone). Trata-se de uma ferramenta que permite a identificação e análise das potenciais causas de variação do
@@ -67,7 +67,7 @@ causas interagem entre si.
 
 [[images/fishbone.jpg]]
 
-#3. Referencial teórico
+# 3. Referencial teórico
 
 GUNDA, S. G. Requirements engineering: Elicitation techniques. Trollhättan, Suécia,
 p. 38, 2008.
