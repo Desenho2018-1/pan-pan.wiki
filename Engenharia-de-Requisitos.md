@@ -6,6 +6,7 @@
 |Josué Nascimento|15/03|
 |Fabíola Fleury|15/03|
 |Josué Nascimento|16/03|
+|Josué Nascimento|17/03|
 
 # 1. Elicitação de Requisitos
 
@@ -37,7 +38,7 @@ executar, através de um questionamento. A lista de verificação deve ser estru
 ## 1.3 Prototipação
 TO-DO
 
-## 2. Tipos de Requisitos
+# 2. Tipos de Requisitos
 
 Os requisitos são divididos de acordo com os três níveis definidos pelo processo: Portfólio, Programa e Time. É definido entre eles também uma rastreabilidade.
 
@@ -84,7 +85,24 @@ Descrevem, em nível de time, as features. Podem haver histórias originadas no 
 
 > Eu como [papel] desejo [atividade] para [valor]
 
-## 3. Referencial teórico
+# 3. Rastreabilidade
+
+
+Fundamental para a análise de impacto de mudanças, entendimento da relação do requisito em relação ao todo do projeto, suas precedências e prioridades, a rastreabilidade dos requisitos nesse projeto será feita de forma horizontal e vertical, como ilustrado abaixo.
+
+
+
+![Rastreabilidade](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/traceability.png)
+
+
+
+Além disso, será também rastreável a evolução do requisito em relação ao tempo e suas possíveis alterações. 
+
+Todos esses dados e análises serão mantidos dentro do github, por meio da integração com a ferramenta ZenHub e a utilização de issues.
+ Cada issue representará um requisito, e possuirá uma *label* que indicará o seu nível (épico, *feature* ou história de usuário), além de identificação caso seja não funcional (habilitador), e se depende de outros requisitos.
+Em cada issue, também é guardado um histórico de alterações e seu caminho percorrido pelo quadro *kanban*.
+
+# 4. Referencial teórico
 
 YOUSUF, M.; ASGER, M. Comparisson of various requirements elicitation techniques.
 2015.
