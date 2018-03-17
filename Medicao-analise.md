@@ -23,7 +23,7 @@ Partindo do interesse da equipe em ter diretrizes que comproevem boa aplicação
 ## 1.2. Abstraction Sheet
 
 |Objeto|Proposta|Foco de qualidade|Ponto de vista|
-|:---:|:---:|:---:|:---:|:---:|
+|:---:|:---:|:---:|:---:|
 |Padrões de Projeto|Aplicação|Boa aplicação de padrões de projeto|Equipe de desenvolvimento|
 
 |||
