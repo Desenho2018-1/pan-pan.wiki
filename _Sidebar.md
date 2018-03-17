@@ -6,6 +6,7 @@
   * [Brainstorm](https://github.com/Desenho2018-1/pan-panis/wiki/Brainstorming)
   * [iStar](http://istar.rwth-aachen.de/tiki-index.php?page=iStarQuickGuide#Basic_i_Notation)
 * [Qualidade](https://github.com/Desenho2018-1/pan-pan/wiki/Qualidade)
+   * [Medição e Analise](https://github.com/Desenho2018-1/pan-pan/wiki/Medicao-analise)
 * [Documento de Arquitetura]()
 * [Requisitos do Projeto]()
 * [Especificação Suplementar]()
