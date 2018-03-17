@@ -1,9 +1,11 @@
-﻿# **Histórico de edição**
+﻿**Histórico de edição**
+
 | Autor | Data |   
 | ----- | ----- |
 | Pablo Diego | 15/03 |
 |Josué Nascimento|15/03|
 |Fabíola Fleury|15/03|
+|Josué Nascimento|16/03|
 
 # 1. Elicitação de Requisitos
 
@@ -27,7 +29,10 @@ Durante a geração de ideias iremos exercitar a criatividade da equipe para o p
 Na busca da solução iremos priorizar as ideias apresentadas na fase anterior, concatenando ideias similares ou que funcionam bem juntas, definindo então as features do sistema que geram mais valor, cabem no escopo e recursos do projeto.  
 
 ## 1.2 5W1H
-Para auxílio na definição do escopo da solução, iremos utilizar uma adaptação do modelo 5W2H, removendo a questão "how much", que ajuda a definir os custos do projeto. Esta decisão foi tomada pelo caráter educacional e acadêmico do projeto, onde os custos de desenvolvimento são mínimos e não condizentes com a realidade de mercado, mas a criação de estimativas pelo o time destes custos é árdua.
+Para auxílio na definição do escopo da solução, iremos utilizar uma adaptação do modelo 5W2H, removendo a questão "how much", que ajuda a definir os custos do projeto. Esta decisão foi tomada pelo caráter educacional e acadêmico do projeto, onde os custos de desenvolvimento são mínimos e não condizentes com a realidade de mercado, mas a criação de estimativas pelo o time destes custos é árdua. Partindo desse situação teremos aplicação do 5w1H.
+(Pontes,2005) Define a ferramenta 5W1H sendo um documento de forma
+organizada que identifica as ações e as responsabilidades de quem irá
+executar, através de um questionamento. A lista de verificação deve ser estruturada de forma que permita rapida identificação dos elementos que serão necessarios a implmentação do projeto.
 
 ## 1.3 Prototipação
 TO-DO
@@ -85,3 +90,6 @@ YOUSUF, M.; ASGER, M. Comparisson of various requirements elicitation techniques
 2015.
 IEEE. Swebok v.3. 2004.
 SCALED AGILE. SAFe® 4.0 Introduction Overview of the Scaled Agile Framework® for Lean Software and Systems Engineering​. A Scaled Agile, Inc. White Paper July, 2018.
+PONTES, H. L. J; et al. (2005). Melhoria no sistema produtivo de uma fábrica de café:
+estudo de caso. In Simpósio de Engenharia de Produção, 12, Bauru. Anais... São Paulo:
+SIMPEP, 2005.
