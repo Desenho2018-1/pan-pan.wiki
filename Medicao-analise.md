@@ -2,6 +2,7 @@
 | Autor | Data |   
 | ----- | ----- |
 |Josué Nascimento|16/03|
+|Josué Nascimento|17/03|
 
 # 1. Medição e Analise
 
@@ -21,12 +22,36 @@ Partindo do interesse da equipe em ter diretrizes que comproevem boa aplicação
 
 ## 1.2. Abstraction Sheet
 
+|Objeto|Proposta|Foco de qualidade|Ponto de vista|
+|:---:|:---:|:---:|:---:|:---:|
+|Padrões de Projeto|Aplicação|Boa aplicação de padrões de projeto|Equipe de desenvolvimento|
+
 |||
 |:---:|:---:|
-|**Foco na qualidade** <br/> **- Q.1.1** <br/> **- Q.1.2** |**Fatores de variação** <br/>|
-|**Hipótese de baseline** <br/>|**Impacto das hipóteses de base line**<br/> |
+|**Foco na qualidade:** <br/> Métricas relativas ao paradigma de orientação a objetos.   |**Fatores de variação:**<br/> Dificuldade na aplicação dos padrões de projeto <br/> Desconhecimento da tecnologia utilizada.|
+|**Hipótese de baseline:** <br/> A equipe desconhece valores para essas métricas.|**Impacto das hipóteses de base line:**<br/> Desconhecimento dos padrões a serem aplicados.|
 
 ## 1.3 Métricas
 
+As seguintes métricas foram sugeridas por (Kemerer,1994), e serão utilizadas para avaliar a qualidade da implementação dos padrões de projeto.
+
+
+|Métricas|
+|:---:|
+|Response for a Class(RFC)|
+|Lack of Cohesuin of Methods(LCOM)|
+|Coupling Between Object Classes(CBO)|
+|Depth Of Inharitance(DIT)|
+|Number of Children(NOC)|
+
+## 1.4 Ferramenta
+
+A ferramenta a ser utilizada para a obtenção dessas métricas será o <b>Analizo.<b/>
+
+
 # 2. Plano de Análise
+
 # 3. Referencial teórico
+
+CHIDAMBER, S. R.; KEMERER, C. F. A Metrics Suite for Object Oriented Design. IEEE
+Transactions on Software Engineering, v. 20, n. 6, June 1994.
