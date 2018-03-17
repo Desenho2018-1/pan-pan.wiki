@@ -44,12 +44,60 @@ As seguintes métricas foram sugeridas por (Kemerer,1994), e serão utilizadas p
 |Depth Of Inharitance(DIT)|
 |Number of Children(NOC)|
 
-## 1.4 Ferramenta
+
+## 1.3.1 Ferramenta
 
 A ferramenta a ser utilizada para a obtenção dessas métricas será o <b>Analizo.<b/>
 
+## 1.4.1 Response for a Class
+
+|||
+|:---:|:---:|
+|Objetivo  |Complexidade de comunicação entre classes|
+|Escala de medição|Escala Absoluta|
+|Coleta|<p>**Responsável**: Equipe de desenvolvimento <br/>**Periodicidade**: Ao final de cada sprint <br/>**Procedimentos:**Submeter o projeto a ferramenta analizo</p>|
+|Analise|**Responsavel:** Equipe de desenvolvimento<br/>|
+
+## 1.4.2 Lack of Cohesuin of Methods
+
+|||
+|:---:|:---:|
+|Objetivo  |Coesão de classe e simildaridade entre metodos |
+|Escala de medição|Escala Absoluta|
+|Coleta|<p>**Responsável**: Equipe de desenvolvimento <br/>**Periodicidade**: Ao final de cada sprint <br/>**Procedimentos:**Submeter o projeto a ferramenta analizo</p>|
+|Analise|**Responsavel:** Equipe de desenvolvimento<br/>|
+
+## 1.4.3 Coupling Between Object Classes
+
+|||
+|:---:|:---:|
+|Objetivo  |Acoplamento entre classes |
+|Escala de medição|Escala Absoluta|
+|Coleta|<p>**Responsável**: Equipe de desenvolvimento <br/>**Periodicidade**: Ao final de cada sprint <br/>**Procedimentos:**Submeter o projeto a ferramenta analizo</p>|
+|Analise|**Responsavel:** Equipe de desenvolvimento<br/>|
+
+## 1.4.4 Depth Of Inharitance
+
+|||
+|:---:|:---:|
+|Objetivo  | Grau de complexidade da arvore de hierarquia|
+|Escala de medição|Escala Absoluta|
+|Coleta|<p>**Responsável**: Equipe de desenvolvimento <br/>**Periodicidade:** Ao final de cada sprint <br/>**Procedimentos:** Submeter o projeto a ferramenta analizo</p>|
+|Analise|**Responsavel:** Equipe de desenvolvimento<br/>|
+
+## 1.4.5 Number of Children
+
+|||
+|:---:|:---:|
+|Objetivo  |Grau de complexidade da arvore de hierarquia |
+|Escala de medição|Escala Absoluta|
+|Coleta|<p>**Responsável:**  Equipe de desenvolvimento <br/>**Periodicidade:**  Ao final de cada sprint <br/>**Procedimentos:  **Submeter o projeto a ferramenta analizo</p>|
+|Analise|**Responsavel:** Equipe de desenvolvimento<br/>|
+
 
 # 2. Plano de Análise
+
+TO-DO
 
 # 3. Referencial teórico
 
