@@ -6,7 +6,7 @@
 |Josué Nascimento|15/03|
 |Fabíola Fleury|15/03|
 |Josué Nascimento|16/03|
-|Josué Nascimento|17/03|
+|Fabíola Fleury|17/03|
 
 # 1. Elicitação de Requisitos
 
