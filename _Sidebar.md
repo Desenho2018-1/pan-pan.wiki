@@ -9,7 +9,7 @@
   * [iStar](http://istar.rwth-aachen.de/tiki-index.php?page=iStarQuickGuide#Basic_i_Notation)
   * [Rich Picture](https://github.com/Desenho2018-1/pan-pan/wiki/Rich-Picture)
 * [Qualidade](https://github.com/Desenho2018-1/pan-pan/wiki/Qualidade)
-   * [Medição e Analise](https://github.com/Desenho2018-1/pan-pan/wiki/Medicao-analise)
+   * [Medição e Analise](https://github.com/Desenho2018-1/pan-pan/wiki/Medi%C3%A7%C3%A3o-An%C3%A1lise)
 * [Documento de Arquitetura]()
 * [Requisitos do Projeto]()
 * [Especificação Suplementar]()
