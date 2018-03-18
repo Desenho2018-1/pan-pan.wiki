@@ -17,7 +17,7 @@ Pensando nestas características, o cronograma do projeto **Nome do Projeto** se
 
 Abaixo está o processo que será utilizado para o planejamento do projeto em relação ao tempo, em uma de suas iterações. Na seção seguinte, são descritas as atividades deste processo e os artefatos envolvidos.
 
-![](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/process.png)
+![](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/cronogram-process.png)
 
 ## 2.1 Atividades do processo
 
