@@ -1,4 +1,5 @@
 # Pan Pan
+![PanPan](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/pan_pan_logo.jpg)
 Pan Pan! é uma aplicação web desenvolvida por estudantes do curso de Engenharia de Software da Universidade de Brasilia - UnB, que possiu como objetivo auxiliar no gerenciamento de bandas musicais com o propósito de otimizar seus respectivos desempenhos. 
 
 ## Equipe
