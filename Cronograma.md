@@ -58,4 +58,5 @@ As deadlines para a produção de um artefato serão definidas de maneira arbitr
 
 # X. Referências
   Koppensteiner, S. & Udo, N. (2009). An agile guide to the planning processes. PMI® Global Congress 2009—EMEA.
+  
   A. Nigam , N. S. Caswell, Business artifacts: An approach to operational specification, IBM Systems Journal, v.42 n.3.
