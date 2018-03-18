@@ -1,9 +1,9 @@
 ### Gerência de Projeto
 * [Metodologia Utilizada](https://github.com/Desenho2018-1/pan-panis/wiki/Metodologia-Utilizada)
   * [Processo](https://github.com/Desenho2018-1/pan-pan/wiki/Processo)
-* [Políticas de Repositório](https://github.com/Desenho2018-1/pan-pan/wiki/Pol%C3%ADticas-do-Reposit%C3%B3rio)  
+* [Políticas de Repositório](https://github.com/Desenho2018-1/pan-pan/wiki/Pol%C3%ADticas-do-Reposit%C3%B3rio)   
+* [Cronograma](https://github.com/Desenho2018-1/pan-pan/wiki/Cronograma)  
 * [Engenharia de Requisitos](https://github.com/Desenho2018-1/pan-pan/wiki/Engenharia-de-Requisitos)
-* [Cronograma](https://github.com/Desenho2018-1/pan-pan/wiki/Cronograma)
   * [5W1H](https://github.com/Desenho2018-1/pan-panis/wiki/5W1H)
   * [Brainstorm](https://github.com/Desenho2018-1/pan-panis/wiki/Brainstorming)
   * [iStar](http://istar.rwth-aachen.de/tiki-index.php?page=iStarQuickGuide#Basic_i_Notation)
