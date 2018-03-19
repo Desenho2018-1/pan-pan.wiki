@@ -71,20 +71,7 @@ As seguintes funcionalidades foram abordadas durante a geração de ideias:
 
 ### 1.2 Busca da solução
 
-Após a apresentação de todas as funcionalidades apontadas pela equipe, partimos para um momento de refinação onde foram abordadas e definidas as mais essenciais para este projeto.
-
-* Cadastro de membros (usuário individual)<br/>
-* Área mínima para cadastro sem estar afiliado a uma banda<br/>
-* "Cadastro" de banda (organizações como no github)<br/>
-* Separar o repertório (setlist) para cada evento<br/>
-* Gerenciar membros da banda (quem toca o que, quem canta, quem toca gaita)<br/>
-* Marcação de ensaios com dia/horário (calendário)<br/>
-* Gerenciamento do evento<br/>
-* Disponibilizar documentos/cifra/letra/áudio de músicas<br/>
-* Quadro de anotações/lembretes<br/>
-* Sistema de notificações (feed)<br/>
-
-### 2.1.6. MoSCoW - Priorização
+#### MoSCoW - Priorização
 
 MoSCoW é uma técnica de priorização de requisitos muito conhecida na qual se elabora uma tabela capaz de mostrar quais requisitos são prioritários e o por quê. Nessa técnica cada item verificado é atribuído a uma das letras M, S, C ou W, de modo que, a letra M vem da palavra *Must*(Deve ter), S vem de *Should*(Deveria ter), C representa *Could*(Poderia ter) e W que vem de *Want*(Interessante ter). Os requisitos atribuídos a M são os mais prioritários da aplicação, seguidos pelos atribuídos a S, C e por último, de prioridade muito baixa, os requisitos de W. 
 
@@ -94,6 +81,18 @@ O grupo escolheu a técnica pelo fato de ser simples, de fácil compreensão e d
 |----------|:-----:|:-----:|:-----:|:-----:|
 |Alta|1|**Como** um usuário do Pan Pan! **gostaria** de cadastrar membros **para** manter registro dos integrantes.|Funcionalidade indispensável, pois os usuários precisam ser capazes de organizar seus registros.|Must Have|
 
+Tendo sido aplicada a técnica MoSCoW, obtivemos a seguinte lista que possui as funcionalidades consideradas mais essenciais ao sistema.
+
+* Cadastro de membros<br/>
+* Área mínima para cadastro sem estar afiliado a uma banda<br/>
+* Cadastro de banda<br/>
+* Separar repertório (_setlist_)<br/>
+* Gerenciar membros da banda<br/>
+* Agendar ensaios (calendário)<br/>
+* Gerenciar evento<br/>
+* Disponibilizar documentos (cifras/letras/áudios)<br/>
+* Quadro de anotações/lembretes<br/>
+* Notificar usuários (_feed_)<br/>
 
 ## 2. Diagrama de Causa e Efeito
 
