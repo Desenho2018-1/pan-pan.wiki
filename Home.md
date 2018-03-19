@@ -1,5 +1,9 @@
 # Pan Pan
-Pan Pan! é uma aplicação web desenvolvida por estudantes do curso de Engenharia de Software da Universidade de Brasilia - UnB, que possiu como objetivo auxiliar no gerenciamento de bandas musicais com o propósito de otimizar o desempenho dessas bandas. 
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/logo_panpan.jpg" width="300">
+</p>
+
+Pan Pan! é uma aplicação web desenvolvida por estudantes do curso de Engenharia de Software da Universidade de Brasilia - UnB, que possiu como objetivo auxiliar no gerenciamento de bandas musicais com o propósito de otimizar seus respectivos desempenhos. 
 
 ## Equipe
 | Nome | E-mail | GitHub |
@@ -7,6 +11,7 @@ Pan Pan! é uma aplicação web desenvolvida por estudantes do curso de Engenhar
 | Augusto Vilarins | augusto.vilarins@gmail.com | [@augustovilarins](https://github.com/augustovilarins) |
 | Álax de Carvalho Alves | alaxallves@gmail.com | [@alaxalves](https://github.com/alaxalves) |
 | Fabíola Fleury | fabiola.mfleury@gmail.com | [@fabiolamfleury](https://github.com/fabiolamfleury) |
+| Hugo Neves | hugonvsc@gmail.com | [@hugonxc](https://github.com/hugonxc) |
 | Josué Nascimento | josuetk63@gmail.com | [@josutk](https://github.com/josutk) |
 | Matheus Joranhezon | mjoranhezon@gmail.com | [@Joranhezon](https://github.com/Joranhezon) |
 | Pablo Diego | pablodiegoss@hotmail.com | [@pablodiegoss](https://github.com/pablodiegoss) |

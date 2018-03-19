@@ -1,4 +1,4 @@
-﻿**Histórico de edição**
+# ﻿**Histórico de edição**
 
 | Autor | Data |   
 | ----- | ----- |
@@ -6,7 +6,7 @@
 |Josué Nascimento|15/03|
 |Fabíola Fleury|15/03|
 |Josué Nascimento|16/03|
-|Josué Nascimento|17/03|
+|Fabíola Fleury|17/03|
 
 # 1. Elicitação de Requisitos
 
@@ -106,8 +106,11 @@ Em cada issue, também é guardado um histórico de alterações e seu caminho p
 
 YOUSUF, M.; ASGER, M. Comparisson of various requirements elicitation techniques.
 2015.
+
 IEEE. Swebok v.3. 2004.
+
 SCALED AGILE. SAFe® 4.0 Introduction Overview of the Scaled Agile Framework® for Lean Software and Systems Engineering​. A Scaled Agile, Inc. White Paper July, 2018.
+
 PONTES, H. L. J; et al. (2005). Melhoria no sistema produtivo de uma fábrica de café:
 estudo de caso. In Simpósio de Engenharia de Produção, 12, Bauru. Anais... São Paulo:
 SIMPEP, 2005.
