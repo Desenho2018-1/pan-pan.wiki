@@ -83,9 +83,9 @@ O grupo escolheu a técnica pelo fato de ser simples, de fácil compreensão e d
 
 Tendo sido aplicada a técnica MoSCoW, obtivemos a seguinte lista que possui as funcionalidades consideradas mais essenciais ao sistema.
 
-* Cadastro de membros<br/>
+* Cadastrar membros<br/>
 * Área mínima para cadastro sem estar afiliado a uma banda<br/>
-* Cadastro de banda<br/>
+* Cadastrar banda<br/>
 * Separar repertório (_setlist_)<br/>
 * Gerenciar membros da banda<br/>
 * Agendar ensaios (calendário)<br/>
