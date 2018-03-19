@@ -24,7 +24,7 @@ A "convenção" adotada para desenhar rege que comecemos com um aspecto em foco,
 
 _Aqui descreveremos a forma de trabalho adotada pelo time_
 
-Com relação ao _RichPicture_, escolhemos como melhor estratégia inicialmente dividirmos o trabalho em partes e paralelizar o processo de construção do modelo para que obtivéssemos pontos de vista totalmente independentes e variados. De maneira que obtivéssemos diferentes visões do produto.
+Com relação ao _RichPicture_, escolhemos como melhor estratégia inicialmente dividirmos o trabalho em partes e paralelizar o processo de construção do modelo para que obtivéssemos pontos de vista totalmente independentes e variados.
 
 ### Resultados
 
