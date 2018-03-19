@@ -84,6 +84,17 @@ Após a apresentação de todas as funcionalidades apontadas pela equipe, partim
 * Quadro de anotações/lembretes<br/>
 * Sistema de notificações (feed)<br/>
 
+### 2.1.6. MoSCoW - Priorização
+
+MoSCoW é uma técnica de priorização de requisitos muito conhecida na qual se elabora uma tabela capaz de mostrar quais requisitos são prioritários e o por quê. Nessa técnica cada item verificado é atribuído a uma das letras M, S, C ou W, de modo que, a letra M vem da palavra *Must*(Deve ter), S vem de *Should*(Deveria ter), C representa *Could*(Poderia ter) e W que vem de *Want*(Interessante ter). Os requisitos atribuídos a M são os mais prioritários da aplicação, seguidos pelos atribuídos a S, C e por último, de prioridade muito baixa, os requisitos de W. 
+
+O grupo escolheu a técnica pelo fato de ser simples, de fácil compreensão e de boa usabilidade, sendo que foi considerado que as vantagens da técnica são interessantes para o objetivo de priorização perseguido.  
+
+|Prioridade|Id|Descrição|Comentários|Valor do Negócio|
+|----------|:-----:|:-----:|:-----:|:-----:|
+|Alta|1|**Como** um usuário do Pan Pan! **gostaria** de cadastrar membros **para** manter registro dos integrantes.|Funcionalidade indispensável, pois os usuários precisam ser capazes de organizar seus registros.|Must Have|
+
+
 ## 2. Diagrama de Causa e Efeito
 
 Com a finalidade de traçar os sub-problemas e que levam a raiz do problema, elaborou-se um Diagrama
