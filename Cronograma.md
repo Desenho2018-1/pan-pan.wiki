@@ -56,7 +56,7 @@ Caso a atividade priorizada na milestone esteja relacionada a produção de um a
 
 As deadlines para a produção de um artefato serão definidas de maneira arbitrária pelos membros da equipe, assim como a escolha do membro que irá produzí-lo.
 
-# X. Referências
+# 3. Referências
   Koppensteiner, S. & Udo, N. (2009). An agile guide to the planning processes. PMI® Global Congress 2009—EMEA.
   
   A. Nigam , N. S. Caswell, Business artifacts: An approach to operational specification, IBM Systems Journal, v.42 n.3.
