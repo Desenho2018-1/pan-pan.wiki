@@ -5,7 +5,7 @@
 * [Cronograma](https://github.com/Desenho2018-1/pan-pan/wiki/Cronograma)  
 * [Engenharia de Requisitos](https://github.com/Desenho2018-1/pan-pan/wiki/Engenharia-de-Requisitos)
   * [5W1H](https://github.com/Desenho2018-1/pan-panis/wiki/5W1H)
-  * [Brainstorm](https://github.com/Desenho2018-1/pan-panis/wiki/Brainstorming)
+  * [Elicitação](https://github.com/Desenho2018-1/pan-pan/wiki/Elicitação-dos-Requisitos)
   * [iStar](http://istar.rwth-aachen.de/tiki-index.php?page=iStarQuickGuide#Basic_i_Notation)
   * [Rich Picture](https://github.com/Desenho2018-1/pan-pan/wiki/Rich-Picture)
 * [Qualidade](https://github.com/Desenho2018-1/pan-pan/wiki/Qualidade)
