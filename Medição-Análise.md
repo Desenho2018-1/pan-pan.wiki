@@ -3,6 +3,7 @@
 | ----- | ----- |
 |Josué Nascimento|16/03|
 |Josué Nascimento|17/03|
+|Josué Nascimento|19/03|
 
 # 1. Medição e Analise
 
@@ -96,8 +97,61 @@ A ferramenta a ser utilizada para a obtenção dessas métricas será o <b>Anali
 
 
 # 2. Plano de Análise
+O plano de Analise é um documento que simula a interpretação dos dados, para a definição das métricas, ele fornece orientação sobre como as informações a serem coletadas precisam ser organizada para facilitar a sua utilização e garantir a permanência do foco sobre os objetivos.
 
-TO-DO
+
+### 2.1. Response for a Class
+|||
+|:---:|:---:|
+|INDICADOR||
+|RESPONSÁVEL PELA COLETA|Equipe de desenvolvimento|
+|DEFINIÇÃO|Analizo|
+|ANÁLISE|<p align="justify">**Ótimo:** <br/>**Medidas:** <br/>**Bom:** <br/>**Medidas:** <br/>**Médio:** <br/>**Medidas:** <br/>**Ruim:**<br/>**Medidas:** <br/>**Péssimo:** <br/>**Medidas:** <br/></p>|
+|FREQUÊNCIA|Acada interação|
+|ORIGEM|Repositório do Github|
+
+### 2.2. Lac of Cohesuin of Methods
+|||
+|:---:|:---:|
+|INDICADOR||
+|RESPONSÁVEL PELA COLETA|Equipe de desenvolvimento|
+|DEFINIÇÃO|Analizo|
+|ANÁLISE|<p align="justify">**Ótimo:** <br/>**Medidas:** <br/>**Bom:** <br/>**Medidas:** <br/>**Médio:** <br/>**Medidas:** <br/>**Ruim:**<br/>**Medidas:** <br/>**Péssimo:** <br/>**Medidas:** <br/></p>|
+|FREQUÊNCIA|Acada interação|
+|ORIGEM|Repositório do Github|
+
+### 2.3. Coupling Between Object Classes
+|||
+|:---:|:---:|
+|INDICADOR||
+|RESPONSÁVEL PELA COLETA|Equipe de desenvolvimento|
+|DEFINIÇÃO|Analizo|
+|ANÁLISE|<p align="justify">**Ótimo:** <br/>**Medidas:** <br/>**Bom:** <br/>**Medidas:** <br/>**Médio:** <br/>**Medidas:** <br/>**Ruim:**<br/>**Medidas:** <br/>**Péssimo:** <br/>**Medidas:** <br/></p>|
+|FREQUÊNCIA|Acada interação|
+|ORIGEM|Repositório do Github|
+
+
+### 2.4.Depth Of Inharitance
+|||
+|:---:|:---:|
+|INDICADOR||
+|RESPONSÁVEL PELA COLETA|Equipe de desenvolvimento|
+|DEFINIÇÃO|Analizo|
+|ANÁLISE|<p align="justify">**Ótimo:** <br/>**Medidas:** <br/>**Bom:** <br/>**Medidas:** <br/>**Médio:** <br/>**Medidas:** <br/>**Ruim:**<br/>**Medidas:** <br/>**Péssimo:** <br/>**Medidas:** <br/></p>|
+|FREQUÊNCIA|Acada interação|
+|ORIGEM|Repositório do Github|
+
+### 2.5. Number of Children
+
+|||
+|:---:|:---:|
+|INDICADOR||
+|RESPONSÁVEL PELA COLETA|Equipe de desenvolvimento|
+|DEFINIÇÃO|Analizo|
+|ANÁLISE|<p align="justify">**Ótimo:** <br/>**Medidas:** <br/>**Bom:** <br/>**Medidas:** <br/>**Médio:** <br/>**Medidas:** <br/>**Ruim:**<br/>**Medidas:** <br/>**Péssimo:** <br/>**Medidas:** <br/></p>|
+|FREQUÊNCIA|Acada interação|
+|ORIGEM|Repositório do Github|
+
 
 # 3. Referencial teórico
 
