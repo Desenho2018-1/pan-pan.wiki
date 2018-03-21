@@ -1,4 +1,4 @@
-# Pablo Lixo
+# Pan Pan
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/logo_panpan.jpg" width="300">
 </p>
