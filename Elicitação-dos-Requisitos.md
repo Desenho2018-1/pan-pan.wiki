@@ -7,14 +7,15 @@
 | Josué Nascimento | 15/03 |
 | Rodrigo Oliveira | 15/03 |
 | Álax Alves | 19/03 |
+| Álax Alves | 22/03 |
 
 ## Sumário
 
-[1. Sessão de Brainstorm](#1-sess%C3%A3o-de-brainstorm)
-- [1.1 Geração de Ideias](#11-gera%C3%A7%C3%A3o-de-ideias)
-- [1.2 Busca da solução](#12-busca-da-solu%C3%A7%C3%A3o)
-[2. Diagrama de causa e efeito](#2-diagrama-de-causa-e-efeito)
-[3. Referencial teórico](#3-referencial-te%C3%B3rico)
+[1. Sessão de Brainstorm](#1-sess%C3%A3o-de-brainstorm)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[1.1 Geração de Ideias](#11-gera%C3%A7%C3%A3o-de-ideias)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[1.2 Busca da solução](#12-busca-da-solu%C3%A7%C3%A3o)<br>
+[2. Diagrama de causa e efeito](#2-diagrama-de-causa-e-efeito)<br>
+[3. Referencial teórico](#3-referencial-te%C3%B3rico)<br>
 
 ## Mas o que é Elicitação?
 
