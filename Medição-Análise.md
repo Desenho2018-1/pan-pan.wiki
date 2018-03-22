@@ -4,20 +4,22 @@
 |Josué Nascimento|16/03|
 |Josué Nascimento|17/03|
 |Josué Nascimento|19/03|
+|Álax Alves|22/03|
 
-# 1. Medição e Analise
+# 1. Medição e Análise
 
 ## 1.1 Objetivos do GQM
-Partindo do processo descrito (link do processo), segue os resultados de cada atividade do processo
+Partindo do [processo descrito](https://github.com/Desenho2018-1/pan-pan/wiki/Processo), segue os resultados de cada respectiva atividade.
 
-Partindo do interesse da equipe em ter diretrizes que comproevem boa aplicação dos padrões de projeto, existe a necessidade produzir codigo segundo os padrões
+Partindo do interesse da equipe em ter diretrizes que comprovem a boa aplicação dos padrões de projeto, existe a necessidade produzir código que obeceça as diretrizes propostas pelos mesmos.
 
-|Analisar|codigo|
+|||
 | :---: | :---: |
-|Com o proposito de| produzir|
-|Com  respeito a| Padrões de projetos aplicados a disciplina de desenho de software 2018.1 |
-|Aobre o ponto de vista do | desenvolvedor|
-|No contexto do | pan-pan 2018.1|
+|**Analisar**| o código|
+|**Com o proposito de**| produzir incrementos que obedeçam padrões de projeto|
+|**Com  respeito a**| a disciplina de Desenho de Software|
+|**Sobre o ponto de vista do**| desenvolvedor|
+|**No contexto do**| Projeto Pan Pan|
 
 
 
@@ -34,8 +36,7 @@ Partindo do interesse da equipe em ter diretrizes que comproevem boa aplicação
 
 ## 1.3 Métricas
 
-As seguintes métricas foram sugeridas por (Kemerer,1994), e serão utilizadas para avaliar a qualidade da implementação dos padrões de projeto.
-
+As seguintes métricas foram escolhidas pelo time - embasados por Kemerer,1994 - e serão utilizadas para avaliar a "qualidade" da implementação dos padrões de projeto.
 
 |Métricas|
 |:---:|
@@ -48,7 +49,7 @@ As seguintes métricas foram sugeridas por (Kemerer,1994), e serão utilizadas p
 
 ## 1.3.1 Ferramenta
 
-A ferramenta a ser utilizada para a obtenção dessas métricas será o <b>Analizo.<b/>
+A ferramenta a ser utilizada para a obtenção dessas métricas será o <b>Analizo<b/>.
 
 ## 1.4.1 Response for a Class
 
@@ -77,7 +78,7 @@ A ferramenta a ser utilizada para a obtenção dessas métricas será o <b>Anali
 |Coleta|<p>**Responsável**: Equipe de desenvolvimento <br/>**Periodicidade**: Ao final de cada sprint <br/>**Procedimentos:**Submeter o projeto a ferramenta analizo</p>|
 |Analise|**Responsavel:** Equipe de desenvolvimento<br/>|
 
-## 1.4.4 Depth Of Inharitance
+## 1.4.4 Depth Of Inheritance
 
 |||
 |:---:|:---:|
@@ -97,10 +98,11 @@ A ferramenta a ser utilizada para a obtenção dessas métricas será o <b>Anali
 
 
 # 2. Plano de Análise
-O plano de Analise é um documento que simula a interpretação dos dados, para a definição das métricas, ele fornece orientação sobre como as informações a serem coletadas precisam ser organizada para facilitar a sua utilização e garantir a permanência do foco sobre os objetivos.
 
+O plano de Análise é um documento que simula a interpretação dos dados para a definição das métricas, ele fornece orientação sobre como as informações a serem coletadas precisam ser organizadas para facilitar a sua utilização e garantir a permanência do foco sobre os objetivos.
 
 ### 2.1. Response for a Class
+
 |||
 |:---:|:---:|
 |INDICADOR||
@@ -111,6 +113,7 @@ O plano de Analise é um documento que simula a interpretação dos dados, para 
 |ORIGEM|Repositório do Github|
 
 ### 2.2. Lac of Cohesuin of Methods
+
 |||
 |:---:|:---:|
 |INDICADOR||
@@ -121,6 +124,7 @@ O plano de Analise é um documento que simula a interpretação dos dados, para 
 |ORIGEM|Repositório do Github|
 
 ### 2.3. Coupling Between Object Classes
+
 |||
 |:---:|:---:|
 |INDICADOR||
@@ -132,6 +136,7 @@ O plano de Analise é um documento que simula a interpretação dos dados, para 
 
 
 ### 2.4.Depth Of Inharitance
+
 |||
 |:---:|:---:|
 |INDICADOR||
