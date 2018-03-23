@@ -7,6 +7,7 @@
 |Fabíola Fleury|15/03|
 |Josué Nascimento|16/03|
 |Fabíola Fleury|17/03|
+|Josué Nascimento|19/03|
 
 # 1. Elicitação de Requisitos
 
@@ -36,7 +37,15 @@ organizada que identifica as ações e as responsabilidades de quem irá
 executar, através de um questionamento. A lista de verificação deve ser estruturada de forma que permita rapida identificação dos elementos que serão necessarios a implmentação do projeto.
 
 ## 1.3 Prototipação
-TO-DO
+
+A Prototipação é uma tecnica de elicitação de requisitos comumente utilizadas para levantamento de Requisitos
+
+Essa técnica consiste em dois tipos <b>Descartavel</b> e <b>Evolutiva</b>.
+
+<b>Prototipação Evolutiva:</b> O prototipo é incrementado ao longo do projeto, na medida em que o projeto evolui, o prototipo acompanha a evolução
+
+<b>Prototipação Descartavel:</b> É descartáveis são criados com a função de ilustrar para os usuários e/ou clientes do sistema o que o analista entendeu sobre os requisitos que deverão ser contemplados no
+produto
 
 # 2. Tipos de Requisitos
 
@@ -96,7 +105,7 @@ Fundamental para a análise de impacto de mudanças, entendimento da relação d
 
 
 
-Além disso, será também rastreável a evolução do requisito em relação ao tempo e suas possíveis alterações. 
+Além disso, será também rastreável a evolução do requisito em relação ao tempo e suas possíveis alterações.
 
 Todos esses dados e análises serão mantidos dentro do github, por meio da integração com a ferramenta ZenHub e a utilização de issues.
  Cada issue representará um requisito, e possuirá uma *label* que indicará o seu nível (épico, *feature* ou história de usuário), além de identificação caso seja não funcional (habilitador), e se depende de outros requisitos.
