@@ -6,7 +6,7 @@
 * [Engenharia de Requisitos](https://github.com/Desenho2018-1/pan-pan/wiki/Engenharia-de-Requisitos)
   * [5W1H](https://github.com/Desenho2018-1/pan-panis/wiki/5W1H)
   * [Elicitação](https://github.com/Desenho2018-1/pan-pan/wiki/Elicitação-dos-Requisitos)
-  * [iStar ou NFR Framework](http://istar.rwth-aachen.de/tiki-index.php?page=iStarQuickGuide#Basic_i_Notation)
+  * [NFR](https://github.com/Desenho2018-1/pan-pan/wiki/NFR)
   * [Rich Picture](https://github.com/Desenho2018-1/pan-pan/wiki/Rich-Picture)
 * [Qualidade](https://github.com/Desenho2018-1/pan-pan/wiki/Qualidade)
    * [Medição e Analise](https://github.com/Desenho2018-1/pan-pan/wiki/Medi%C3%A7%C3%A3o-An%C3%A1lise)
