@@ -5,7 +5,7 @@
 |Josué Nascimento|17/03|
 |Josué Nascimento|19/03|
 |Álax Alves|22/03|
-
+|Josué Nascimento|24/03|
 # 1. Medição e Análise
 
 ## 1.1 Objetivos do GQM
@@ -31,7 +31,7 @@ Partindo do interesse da equipe em ter diretrizes que comprovem a boa aplicaçã
 
 |||
 |:---:|:---:|
-|**Foco na qualidade:** <br/> Métricas relativas ao paradigma de orientação a objetos.   |**Fatores de variação:**<br/> Dificuldade na aplicação dos padrões de projeto <br/> Desconhecimento da tecnologia utilizada.|
+|**Foco na qualidade:** <br/> Os Padrões de Projeto estão aplicados de forma eficiente?   |**Fatores de variação:**<br/> Dificuldade na aplicação dos padrões de projeto <br/> Desconhecimento da tecnologia utilizada.|
 |**Hipótese de baseline:** <br/> A equipe desconhece valores para essas métricas.|**Impacto das hipóteses de base line:**<br/> Desconhecimento dos padrões a serem aplicados.|
 
 ## 1.3 Métricas
@@ -55,7 +55,7 @@ A ferramenta a ser utilizada para a obtenção dessas métricas será o <b>Anali
 
 |||
 |:---:|:---:|
-|Objetivo  |Complexidade de comunicação entre classes|
+|Objetivo  |Analisar a combinação de complexidade de uma classe através do numero de métodos e da quantidade de comunicação com outras classes|
 |Escala de medição|Escala Absoluta|
 |Coleta|<p>**Responsável**: Equipe de desenvolvimento <br/>**Periodicidade**: Ao final de cada sprint <br/>**Procedimentos:**Submeter o projeto a ferramenta analizo</p>|
 |Analise|**Responsavel:** Equipe de desenvolvimento<br/>|
@@ -64,7 +64,7 @@ A ferramenta a ser utilizada para a obtenção dessas métricas será o <b>Anali
 
 |||
 |:---:|:---:|
-|Objetivo  |Coesão de classe e simildaridade entre metodos |
+|Objetivo  |Analisar a coesão de classe e simildaridade entre metodos |
 |Escala de medição|Escala Absoluta|
 |Coleta|<p>**Responsável**: Equipe de desenvolvimento <br/>**Periodicidade**: Ao final de cada sprint <br/>**Procedimentos:**Submeter o projeto a ferramenta analizo</p>|
 |Analise|**Responsavel:** Equipe de desenvolvimento<br/>|
@@ -73,7 +73,7 @@ A ferramenta a ser utilizada para a obtenção dessas métricas será o <b>Anali
 
 |||
 |:---:|:---:|
-|Objetivo  |Acoplamento entre classes |
+|Objetivo  |Analisar o acoplamento entre classes |
 |Escala de medição|Escala Absoluta|
 |Coleta|<p>**Responsável**: Equipe de desenvolvimento <br/>**Periodicidade**: Ao final de cada sprint <br/>**Procedimentos:**Submeter o projeto a ferramenta analizo</p>|
 |Analise|**Responsavel:** Equipe de desenvolvimento<br/>|
@@ -82,7 +82,7 @@ A ferramenta a ser utilizada para a obtenção dessas métricas será o <b>Anali
 
 |||
 |:---:|:---:|
-|Objetivo  | Grau de complexidade da arvore de hierarquia|
+|Objetivo  | Analisar grau de complexidade da arvore de hierarquia|
 |Escala de medição|Escala Absoluta|
 |Coleta|<p>**Responsável**: Equipe de desenvolvimento <br/>**Periodicidade:** Ao final de cada sprint <br/>**Procedimentos:** Submeter o projeto a ferramenta analizo</p>|
 |Analise|**Responsavel:** Equipe de desenvolvimento<br/>|
@@ -91,7 +91,7 @@ A ferramenta a ser utilizada para a obtenção dessas métricas será o <b>Anali
 
 |||
 |:---:|:---:|
-|Objetivo  |Grau de complexidade da arvore de hierarquia |
+|Objetivo  |Analisar grau de complexidade da arvore de hierarquia |
 |Escala de medição|Escala Absoluta|
 |Coleta|<p>**Responsável:**  Equipe de desenvolvimento <br/>**Periodicidade:**  Ao final de cada sprint <br/>**Procedimentos:  **Submeter o projeto a ferramenta analizo</p>|
 |Analise|**Responsavel:** Equipe de desenvolvimento<br/>|
@@ -105,10 +105,10 @@ O plano de Análise é um documento que simula a interpretação dos dados para 
 
 |||
 |:---:|:---:|
-|INDICADOR||
+|INDICADOR|Response for a Class|
 |RESPONSÁVEL PELA COLETA|Equipe de desenvolvimento|
 |DEFINIÇÃO|Analizo|
-|ANÁLISE|<p align="justify">**Ótimo:** <br/>**Medidas:** <br/>**Bom:** <br/>**Medidas:** <br/>**Médio:** <br/>**Medidas:** <br/>**Ruim:**<br/>**Medidas:** <br/>**Péssimo:** <br/>**Medidas:** <br/></p>|
+|ANÁLISE|<b>Valor Minimo: 0</b><br><b>Valor Maximo: 105<b/>|
 |FREQUÊNCIA|Acada interação|
 |ORIGEM|Repositório do Github|
 
@@ -116,10 +116,10 @@ O plano de Análise é um documento que simula a interpretação dos dados para 
 
 |||
 |:---:|:---:|
-|INDICADOR||
+|INDICADOR|Lac of Cohesuin of Methods|
 |RESPONSÁVEL PELA COLETA|Equipe de desenvolvimento|
 |DEFINIÇÃO|Analizo|
-|ANÁLISE|<p align="justify">**Ótimo:** <br/>**Medidas:** <br/>**Bom:** <br/>**Medidas:** <br/>**Médio:** <br/>**Medidas:** <br/>**Ruim:**<br/>**Medidas:** <br/>**Péssimo:** <br/>**Medidas:** <br/></p>|
+|ANÁLISE|<b>Valor Minimo: 0</b><br><b>Valor Maximo: 426<b/>|
 |FREQUÊNCIA|Acada interação|
 |ORIGEM|Repositório do Github|
 
@@ -127,10 +127,10 @@ O plano de Análise é um documento que simula a interpretação dos dados para 
 
 |||
 |:---:|:---:|
-|INDICADOR||
+|INDICADOR|Coupling Between Object Classe|
 |RESPONSÁVEL PELA COLETA|Equipe de desenvolvimento|
 |DEFINIÇÃO|Analizo|
-|ANÁLISE|<p align="justify">**Ótimo:** <br/>**Medidas:** <br/>**Bom:** <br/>**Medidas:** <br/>**Médio:** <br/>**Medidas:** <br/>**Ruim:**<br/>**Medidas:** <br/>**Péssimo:** <br/>**Medidas:** <br/></p>|
+|ANÁLISE|<b>Valor Minimo: 0</b><br><b>Valor Maximo: 30<b/>|
 |FREQUÊNCIA|Acada interação|
 |ORIGEM|Repositório do Github|
 
@@ -139,10 +139,10 @@ O plano de Análise é um documento que simula a interpretação dos dados para 
 
 |||
 |:---:|:---:|
-|INDICADOR||
+|INDICADOR|Depth Of Inharitance|
 |RESPONSÁVEL PELA COLETA|Equipe de desenvolvimento|
 |DEFINIÇÃO|Analizo|
-|ANÁLISE|<p align="justify">**Ótimo:** <br/>**Medidas:** <br/>**Bom:** <br/>**Medidas:** <br/>**Médio:** <br/>**Medidas:** <br/>**Ruim:**<br/>**Medidas:** <br/>**Péssimo:** <br/>**Medidas:** <br/></p>|
+|ANÁLISE|<b>Valor Minimo: 0</b><br><b>Valor Maximo: 9<b/>|
 |FREQUÊNCIA|Acada interação|
 |ORIGEM|Repositório do Github|
 
@@ -150,15 +150,21 @@ O plano de Análise é um documento que simula a interpretação dos dados para 
 
 |||
 |:---:|:---:|
-|INDICADOR||
+|INDICADOR|Number of Children|
 |RESPONSÁVEL PELA COLETA|Equipe de desenvolvimento|
 |DEFINIÇÃO|Analizo|
-|ANÁLISE|<p align="justify">**Ótimo:** <br/>**Medidas:** <br/>**Bom:** <br/>**Medidas:** <br/>**Médio:** <br/>**Medidas:** <br/>**Ruim:**<br/>**Medidas:** <br/>**Péssimo:** <br/>**Medidas:** <br/></p>|
+|ANÁLISE|<b>Valor Minimo: 0</b><br><b>Valor Maximo: 13<b/>|
 |FREQUÊNCIA|Acada interação|
 |ORIGEM|Repositório do Github|
 
+# 3. Gráfico GQM
 
-# 3. Referencial teórico
+[[images/gqm.jpg]]
+
+# 4. Referencial teórico
 
 CHIDAMBER, S. R.; KEMERER, C. F. A Metrics Suite for Object Oriented Design. IEEE
 Transactions on Software Engineering, v. 20, n. 6, June 1994.
+BASILI,R.V; MELO, L. W. A Validation of Object-Oriented Design Metrics as Quality Indicators
+10 Octuber 1996
+ROSENBERG, L. H.; Software Quality Metrics for Object-Oriented Environments
