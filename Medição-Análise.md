@@ -9,7 +9,7 @@
 # 1. Medição e Análise
 
 ## 1.1 Objetivos do GQM
-Partindo do [processo descrito](https://github.com/Desenho2018-1/pan-pan/wiki/Processo), segue os resultados de cada respectiva atividade.
+Partindo do [processo descrito](https://github.com/Desenho2018-1/pan-pan/wiki/Qualidade), segue os resultados de cada respectiva atividade.
 
 Partindo do interesse da equipe em ter diretrizes que comprovem a boa aplicação dos padrões de projeto, existe a necessidade produzir código que obeceça as diretrizes propostas pelos mesmos.
 
