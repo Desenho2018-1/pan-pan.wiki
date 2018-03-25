@@ -6,6 +6,8 @@
 |Josué Nascimento|19/03|
 |Álax Alves|22/03|
 |Josué Nascimento|24/03|
+|Josué Nascimento|25/03|
+
 # 1. Medição e Análise
 
 ## 1.1 Objetivos do GQM
@@ -64,9 +66,9 @@ A ferramenta a ser utilizada para a obtenção dessas métricas será o <b>Anali
 
 |||
 |:---:|:---:|
-|Objetivo  |Analisar a coesão de classe e simildaridade entre metodos |
+|Objetivo  |Analisar a coesão de classe e similaridade entre métodos |
 |Escala de medição|Escala Absoluta|
-|Coleta|<p>**Responsável**: Equipe de desenvolvimento <br/>**Periodicidade**: Ao final de cada sprint <br/>**Procedimentos:**Submeter o projeto a ferramenta analizo</p>|
+|Coleta|<p>**Responsável**: Equipe de desenvolvimento <br/>**Periodicidade**: Ao final de cada sprint <br/>**Procedimentos:** Submeter o projeto a ferramenta analizo</p>|
 |Analise|**Responsavel:** Equipe de desenvolvimento<br/>|
 
 ## 1.4.3 Coupling Between Object Classes
@@ -113,14 +115,14 @@ Os valores para os indicadores dessas métricas foram retirados do artigos <i>A 
 |FREQUÊNCIA|Acada interação|
 |ORIGEM|Repositório do Github|
 
-### 2.2. Lac of Cohesuin of Methods
+### 2.2. Lack of Cohesion of Methods
 
 |||
 |:---:|:---:|
-|INDICADOR|Lac of Cohesuin of Methods|
+|INDICADOR|Lack of Cohesion of Methods|
 |RESPONSÁVEL PELA COLETA|Equipe de desenvolvimento|
 |DEFINIÇÃO|Analizo|
-|ANÁLISE|<b>Valor Minimo: 0</b><br><b>Valor Maximo: 426<b/>|
+|ANÁLISE|O índice varia entre [0-1], onde **0** indica máxima coesão e **1** total falta de coesão. Valor máximo permitido para este projeto é de **0.5**.
 |FREQUÊNCIA|Acada interação|
 |ORIGEM|Repositório do Github|
 
