@@ -77,4 +77,17 @@ Abaixo segue a descrição de cada atividade.
 |Planejar Release|Features Priorizadas|Product Backlog, Diagrama de Classes, Diagrama de Caso de Uso|A atividade de Planejar release tem como objetivo tornar específicos quais serão os passos necessários para a implementação de uma **feature** priorizada, descrevendo-as por meio de **Histórias de Usuário**. Uma história de usuário é um pequeno pedaço de uma funcionalidade do usuário descrita utilizando a **voz do usuário**. O conjunto de histórias de usuário que descrevem uma feature formam o artefato conhecido como **Product Backlog**. Além deste artefato, essa atividade também tem como objetivo realizar o planejamento arquitetural da funcionalidade, utiliando o Diagrama de Classes e o Diagrama de Caso de Uso. É importante ressaltar que não serão feitos artefatos diferentes para cada Feature. Ao invés disso, a cada release, uma feature será planejada arquiteturalmente e esse planejamento será integrado aos artefatos já existentes.|
 |Planejar Iteração|Product Backlog|Sprint Backlog|A atividade de **Planejar Iteração** descreve o planejamento das iterações a serem realizadas para o desenvolvimento de uma história de usuário, as **Sprints**. Uma sprint é um período de uma semana na qual os desenvolvedores realizam a codificação necessária para finalizar uma história de usuário. O planejamento desta sprint escolhe quais serão as histórias a serem desenvolvidas neste período de uma semana, assim como a especificação de cada uma das histórias em **Tasks** e **Critérios de Aceitação**, que ajudam os desenvolvedores a saberem qual serão os passos necessários para a finalização de uma história e o que é necessário para que ela seja aceita.|
 
-[Imagem do Processo](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/process.png)
+### 2.4 Subprocesso Desenvolvimento
+
+O subprocesso Desenvolvimento, incluido no processo geral, tem como objetivo descrever as atividades e artefatos que serão realizadas para que o **Sprint Backlog** seja finalizado. Esse subprocesso também informa como serão gerenciados os artefatos de arquitetura durante o desenvolvimento do projeto.
+
+[[images/subprocesso-desenvolvimento.png]]
+
+Abaixo segue a descrição de cada atividade.
+
+|Atividade|Entrada|Saída|Descrição|
+|:--:|:--:|:--:|:--:|
+|Desenvolver e testar história de usuário|Sprint Backlog|--|A atividade de desenvolver e testar a história de usuário é a atividade que explicita o desenvolvimento de uma história de usuário em código. O ato de testar essa funcionalidade se refere ao **teste unitário**, que é parte integral do desenvolvimento no projeto Pan-Pan.|
+|Atualizar Artefatos de arquitetura|Diagrama de Caso de Uso, Diagrama de Classes|--|Esta atividade tem como objetivo indicar em que parte do processo os documentos de arquitetura (Diagrama de Caso de Uso e Diagrama de Classes) serão atualizados. Neste ponto, as histórias desenvolvidas e testadas terão criado modificações nas classes do projeto e, possívelmente, novos fluxos na feature, e é responsabilidade do desenvolvedor que fez as histórias criar uma nova versão dos artefatos de acordo com estas modificações.|
+
+
