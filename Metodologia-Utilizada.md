@@ -19,7 +19,7 @@ O RUP é um processo de desenvolvimento de software criado com o intuito de apoi
 
 * <b>Diagrama de Classe:</b> É um diagrama UML que mostra a estrutura existente no projeto a nivel de classes e inteface, mostra suas características, restrições e relacionamento. No contexto da disciplina utilizaremos os diagrama para representar as classes do projeto, seus metodos atribultos e relacionamentos com as demais classes.
 
-<b>Diagrama de Sequencia:</b> O diagrama de sequencia descreve uma interação concentrando-se na sequencia de mensagens trocadas, juntamente com as especificações de ocorrência correspondentes nas linhas de vida.
+* <b>Diagrama de Sequencia:</b> O diagrama de sequencia descreve uma interação concentrando-se na sequencia de mensagens trocadas, juntamente com as especificações de ocorrência correspondentes nas linhas de vida.
 
 
 # Scrum
@@ -71,13 +71,13 @@ Os cartões Kanban serão as Issue utilizadas no ZenHub, cartões  deverão ter 
 
 O quadro kanban estara disponivel no ZenHub onde todos os membros da equipe de desenvolvimento terão acesso. O nosso quadro kanban será composto pelas seguintes colunas To-do, Doing, Review e Done.
 
- * To-do : Atividade para ser realizada, essas atividades poderão ser entregue de histórias de usuário, fazer ou atualizar as documentações relativas ai projeto.
+ * <b>To-do:</b> Atividade para ser realizada, essas atividades poderão ser entregue de histórias de usuário, fazer ou atualizar as documentações relativas ai projeto.
 
- * Doing : Descreve que atividade já foi realizada.
+ * <b>Doing</b> : Descreve que atividade já foi realizada.
 
- * Review : Atividade atribuida ao Scrum Master para ver se a atividade será aceita como completa ou se tera que passar por alguma modificação para ser considerada finalizada.
+ * <b>Review</b> : Atividade atribuida ao Scrum Master para ver se a atividade será aceita como completa ou se tera que passar por alguma modificação para ser considerada finalizada.
 
- * Done : A atividade passou por revisão e foi aceita como finalizada mediante aos critérios de aceitação.
+ * <b>Done</b> : A atividade passou por revisão e foi aceita como finalizada mediante aos critérios de aceitação.
 
 
 
