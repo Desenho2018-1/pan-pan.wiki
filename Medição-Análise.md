@@ -89,7 +89,7 @@ A ferramenta a ser utilizada para a obtenção dessas métricas será o <b>Anali
 |Coleta|<p>**Responsável**: Equipe de desenvolvimento <br/>**Periodicidade:** Ao final de cada sprint <br/>**Procedimentos:** Submeter o projeto a ferramenta analizo</p>|
 |Analise|**Responsavel:** Equipe de desenvolvimento<br/>|
 
-## 1.4.5 Number of Children
+## 1.4.5 Number of Children (NOC)
 
 |||
 |:---:|:---:|
@@ -133,19 +133,19 @@ Os valores para os indicadores dessas métricas foram retirados do artigos <i>A 
 |INDICADOR|Coupling Between Object Classe|
 |RESPONSÁVEL PELA COLETA|Equipe de desenvolvimento|
 |DEFINIÇÃO|Analizo|
-|ANÁLISE|Um valor de 0 indica que uma classe não tem relação com nenhuma outra classe no sistema e, portanto, não deve fazer parte do sistema. Um valor entre 1 e 4 é bom, pois indica que a classe está fracamente acoplada. Um número maior do que isso pode indicar que a classe está muito fortemente acoplada a outras classes no modelo, o que complicaria o teste e a modificação e limitaria as possibilidades de reutilização. Considere desacoplar essa classe das classes às quais essa classe está acoplada e construa a classe para que seja mais independente, fornecendo um conjunto mais completo de operações.|
+|ANÁLISE|Um valor de **0** indica que uma classe não tem relação com nenhuma outra classe no sistema e, portanto, não deve fazer parte do sistema. Um valor entre **1** e **4** é bom, pois indica que a classe está fracamente acoplada. Um número maior do que isso pode indicar que a classe está muito fortemente acoplada a outras classes no modelo, o que complicaria o teste e a modificação e limitaria as possibilidades de reutilização. Considere desacoplar essa classe das classes às quais essa classe está acoplada e construa a classe para que seja mais independente, fornecendo um conjunto mais completo de operações.|
 |FREQUÊNCIA|Acada interação|
 |ORIGEM|Repositório do Github|
 
 
-### 2.4.Depth Of Inharitance
+### 2.4. Depth Of Inharitance
 
 |||
 |:---:|:---:|
 |INDICADOR|Depth Of Inharitance|
 |RESPONSÁVEL PELA COLETA|Equipe de desenvolvimento|
 |DEFINIÇÃO|Analizo|
-|ANÁLISE|Um balanço entre o alto desempenho fornecido pela herança e a complexidade que aumenta com a profundidade deve ser encontrado. Um valor entre 0 e 4 respeita este balanço. Um valor maior que 4 compromete o encapsulamento e aumenta a complexidade.|
+|ANÁLISE|Um balanço entre o alto desempenho fornecido pela herança e a complexidade que aumenta com a profundidade deve ser encontrado. Um valor entre **0** e **4** respeita este balanço. Um valor maior que **4** compromete o encapsulamento e aumenta a complexidade.|
 |FREQUÊNCIA|Acada interação|
 |ORIGEM|Repositório do Github|
 
@@ -156,7 +156,7 @@ Os valores para os indicadores dessas métricas foram retirados do artigos <i>A 
 |INDICADOR|Number of Children|
 |RESPONSÁVEL PELA COLETA|Equipe de desenvolvimento|
 |DEFINIÇÃO|Analizo|
-|ANÁLISE|<b>Valor Minimo: 0</b><br><b>Valor Maximo: 13<b/>|
+|ANÁLISE|Os limites superior e inferior de **1** e **3** correspondem a uma média desejável. Porém classes do tipo **utilitárias** poderão ter índices maiores que **3**.|
 |FREQUÊNCIA|Acada interação|
 |ORIGEM|Repositório do Github|
 
