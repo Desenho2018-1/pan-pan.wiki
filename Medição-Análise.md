@@ -104,14 +104,14 @@ A ferramenta a ser utilizada para a obtenção dessas métricas será o <b>Anali
 O plano de Análise é um documento que simula a interpretação dos dados para a definição das métricas, ele fornece orientação sobre como as informações a serem coletadas precisam ser organizadas para facilitar a sua utilização e garantir a permanência do foco sobre os objetivos.
 Os valores para os indicadores dessas métricas foram retirados do artigos <i>A Validation of Object-Oriented Design Metrics as Quality Indicators</i>
 
-### 2.1. Response for a Class
+### 2.1. Response for Class
 
 |||
 |:---:|:---:|
-|INDICADOR|Response for a Class|
+|INDICADOR|Response for Class|
 |RESPONSÁVEL PELA COLETA|Equipe de desenvolvimento|
 |DEFINIÇÃO|Analizo|
-|ANÁLISE|<b>Valor Minimo: 0</b><br><b>Valor Maximo: 105<b/>|
+|ANÁLISE|Quanto maior o **RFC**, mais complexa é a classe, portanto o valor permitido neste projeto deve estar entre 0 - 50|
 |FREQUÊNCIA|Acada interação|
 |ORIGEM|Repositório do Github|
 
@@ -119,7 +119,7 @@ Os valores para os indicadores dessas métricas foram retirados do artigos <i>A 
 
 |||
 |:---:|:---:|
-|INDICADOR|Índice de coesão|
+|INDICADOR|Lack of Cohesion of Methods|
 |RESPONSÁVEL PELA COLETA|Equipe de desenvolvimento|
 |DEFINIÇÃO|Analizo|
 |ANÁLISE|O índice varia entre [0-1], onde **0** indica máxima coesão e **1** total falta de coesão. Valor máximo permitido para este projeto é de **0.5**.
