@@ -10,11 +10,16 @@
 Para construção do processo utilizado pela equipe durante a disciplina, foram estudadas diversas abordagens de desenvolvimento de _software_ para que fosse possível a seleção de atividades e artefatos que sejam congruentes ao contexto referido a disciplina de Arquitetura e Desenho de _Software_. Logo, o processo apresenta-se com uma abordagem mista, com características tanto de metodologias ágeis quanto de tradicionais. A seguir, são explicadas sucintamente as abordagens consultadas.
 
 # Rational Unified Process (RUP)
+O RUP é um processo de desenvolvimento de software criado com o intuito de apoiar o desenvolvimento de projetos Orientados a Objetos, fornecendo uma forma sistematica para obter vantagens no uso de UML. Para a discipina utilizaremos os seguintes aspectos do RUP:
 
-* <b>Modelagens de Caso de Uso:</b> No contexto da disciplina será utilizado para a modelagem das features
 
-* <b>Modelagem:</b>
+* <b>Modelagens de Caso de Uso:</b>Representa uma possivel utilização do software produzido atraves da representação de um ator, que pode ser uma pessoa ou um software. No contexto da disciplina será utilizado para a modelagem das features
 
+* <b>Diagrama de Pacotes:</b> É um diagrama UML que  mostra a estrutura do projeto a nivel de pacotes. No projeto da disciplina utilizaremos o diagrama de pacote para representar o pacotes existentes no projeto de uma forma mais altonivel, demonstrando seus relacionamento com os demais pacotes
+
+* <b>Diagrama de Classe:</b> É um diagrama UML que mostra a estrutura existente no projeto a nivel de classes e inteface, mostra suas características, restrições e relacionamento. No contexto da disciplina utilizaremos os diagrama para representar as classes do projeto, seus metodos atribultos e relacionamentos com as demais classes.
+
+<b>Diagrama de Sequencia:</b> O diagrama de sequencia descreve uma interação concentrando-se na sequencia de mensagens trocadas, juntamente com as especificações de ocorrência correspondentes nas linhas de vida.
 
 
 # Scrum
@@ -61,3 +66,6 @@ Schwaber, Ken, and Mike Beedle. Agile software development with Scrum. Vol. 1. U
 Scrum. Disponível em http://www.desenvolvimentoagil.com.br/scrum/. Acesso em 24/03/2018.
 
 Kruchten, Philippe. The rational unified process: an introduction. Addison-Wesley Professional, 2004.
+
+Modelagem UML. Disponivel em
+https://www.uml-diagrams.org/. Acesso em 25/03/2018
