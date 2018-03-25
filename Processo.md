@@ -64,4 +64,17 @@ Abaixo segue a descrição de cada atividade.
 |Identificar Fluxo de Valor|--|Épicos|A atividade de identificar o fluxo de valor tem como objetivo identificar, no contexto do problema, qual é sua causa raiz e qual será o produto desenvolvido para resolver esta causa raiz. Esta solução escolhida é o [Épico](https://www.scaledagileframework.com/epic/), que será integrado ao Documento de Requisitos do Projeto como a elicitação de um requisito em seu nível mais alto.|
 |Identificar Features|--|Features|A atividade de identificar features tem como objetivo descrever a solução identificada por meio dos épicos em **Features**. Uma feature é uma funcionalidade que será passível de execução pelo usuário/usuários do sistema a ser desenvolvido, sendo ela testável e passível de medição. As features identificadas serão integradas ao Documento de Requisitos do Projeto, como requisitos no nível de solução.|
 
+### 2.3 Subprocesso Planejamento
+
+O subprocesso Planejamento, incluido no processo geral, tem como objetivo descrever as atividades que serão realizadas para a produção das **Features** da solução proposta. Esse subprocesso também contempla as atividades de arquitetura da solução.
+
+[[images/subprocesso-planejamento.png]]
+
+Abaixo segue a descrição de cada atividade.
+
+|Atividade|Entrada|Saída|Descrição|
+|:--:|:--:|:--:|:--:|
+|Planejar Release|Features Priorizadas|Product Backlog, Diagrama de Classes, Diagrama de Caso de Uso|A atividade de Planejar release tem como objetivo tornar específicos quais serão os passos necessários para a implementação de uma **feature** priorizada, descrevendo-as por meio de **Histórias de Usuário**. Uma história de usuário é um pequeno pedaço de uma funcionalidade do usuário descrita utilizando a **voz do usuário**. O conjunto de histórias de usuário que descrevem uma feature formam o artefato conhecido como **Product Backlog**. Além deste artefato, essa atividade também tem como objetivo realizar o planejamento arquitetural da funcionalidade, utiliando o Diagrama de Classes e o Diagrama de Caso de Uso. É importante ressaltar que não serão feitos artefatos diferentes para cada Feature. Ao invés disso, a cada release, uma feature será planejada arquiteturalmente e esse planejamento será integrado aos artefatos já existentes.|
+|Planejar Iteração|Product Backlog|Sprint Backlog|A atividade de **Planejar Iteração** descreve o planejamento das iterações a serem realizadas para o desenvolvimento de uma história de usuário, as **Sprints**. Uma sprint é um período de uma semana na qual os desenvolvedores realizam a codificação necessária para finalizar uma história de usuário. O planejamento desta sprint escolhe quais serão as histórias a serem desenvolvidas neste período de uma semana, assim como a especificação de cada uma das histórias em **Tasks** e **Critérios de Aceitação**, que ajudam os desenvolvedores a saberem qual serão os passos necessários para a finalização de uma história e o que é necessário para que ela seja aceita.|
+
 [Imagem do Processo](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/process.png)
