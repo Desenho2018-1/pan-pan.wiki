@@ -22,7 +22,7 @@ No projeto **Pan Pan**, esse processo base foi adaptado para incluir a fase de *
 
 A imagem abaixo descreve o processo geral, mostrando os subprocessos que o compõem. É importante lembrar que essas fases são iterativas, e alterações nos artefatos produzidos pelas atividades podem ser feitas conforme o necessário.
 
-[[images/processo-geral]]
+[[images/processo-geral.png]]
 
 ### 2.2 Subprocesso Pré-Planejamento
 
