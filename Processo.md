@@ -48,5 +48,11 @@ A seguir segue a descrição de cada atividade.
 |Definir Gerenciamento do Tempo|--|Plano de Gerenciamento do Tempo|Esta atividade conduz à produção do Plano do Gerenciamento do tempo, que indica qual será o método utilizado pela equipe para estimar a produção do projeto a longo prazo, bem como suas políticas de controle.|
 |Definir Políticas do Repositório|--|Políticas do Repositório|Esta atividade conduz à produção do documento de Políticas do Repositório, que descreve quais serão as políticas de _branches_, nomeclatura e contribuição para se desenvolver funcionalidades do projeto.|
 
+#### 2.2.2 Subprocesso Requisitos
 
+O subprocesso Requisitos, incluido na fase de Pré-Planejamento do processo geral, tem como objetivo definir qual será o processo e as técnicas utilizadas para que o contexto do projeto seja compreendido e para que os requisitos sejam elicitados.
+
+[[images/subprocesso-requisitos.png]]
+
+Abaixo segue a descrição de cada atividade.
 ![Imagem do Processo](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/process.png)
