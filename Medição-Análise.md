@@ -102,7 +102,7 @@ A ferramenta a ser utilizada para a obtenção dessas métricas será o <b>Anali
 # 2. Plano de Análise
 
 O plano de Análise é um documento que simula a interpretação dos dados para a definição das métricas, ele fornece orientação sobre como as informações a serem coletadas precisam ser organizadas para facilitar a sua utilização e garantir a permanência do foco sobre os objetivos.
-Os valores para os indicadores dessas métricas foram retirados do artigos <i>A Validation of Object-Oriented Design Metrics as Quality Indicators</i>
+Os valores para os indicadores dessas métricas foram retirados do artigo <i>A Validation of Object-Oriented Design Metrics as Quality Indicators</i> e do site [Objecteering](http://www.objecteering.com/)
 
 ### 2.1. Response for Class
 
