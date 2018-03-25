@@ -9,9 +9,9 @@ Este documento tem como objetivo explicitar as técnicas e os papéis envolvidos
 
 # 2. Processo
 
-Como destacado no [Processo do Projeto](), o projeto se inicia com uma fase de pré-planejamento. O principal objetivo desta fase é descrever como o projeto será gerenciado e como os requisitos serão elicitados. Nesta fase também, é feito o **cronograma do projeto**.
+Como destacado no [Processo do Projeto](https://github.com/Desenho2018-1/pan-pan/wiki/Processo), o projeto se inicia com uma fase de pré-planejamento. O principal objetivo desta fase é descrever como o projeto será gerenciado e como os requisitos serão elicitados. Nesta fase também, é feito o **cronograma do projeto**.
 
-[Koppensteiner & Udo, 2009]() definem que  o cronograma é produzido após a coleta e priorização de todos os requisitos técnicos e requisitos de negócio. Com esses requisitos em mente, a equipe do projeto faz uma estimativa grosseira do custo e da duração do projeto. Os autores também definem a produção do cronograma como um processo iterativo já que o nível de incerteza no início é demasiadamente grande. 
+[Koppensteiner & Udo, 2009](https://www.pmi.org/learning/library/agile-guide-planning-agile-approach-6837) definem que  o cronograma é produzido após a coleta e priorização de todos os requisitos técnicos e requisitos de negócio. Com esses requisitos em mente, a equipe do projeto faz uma estimativa grosseira do custo e da duração do projeto. Os autores também definem a produção do cronograma como um processo iterativo já que o nível de incerteza no início é demasiadamente grande. 
 
 Pensando nestas características, o cronograma do projeto **Nome do Projeto** será construido também de maneira iterativa. As medidas de custo não serão consideradas, já que o projeto será produzido durante o tempo da disciplina acadêmica de [Arquitetura e Desenho de Software](), por alunos da Universidade de Brasília.
 
@@ -23,7 +23,7 @@ Abaixo está o processo que será utilizado para o planejamento do projeto em re
 
 ### 2.2.1 Definir milestone
 
-O planejamento do [Projeto Zeta]() será realizado por **milestones**. Uma milestone é um marco no ciclo de vida de um projeto. Ela indica em qual ponto no projeto haverá uma mudança de fase, uma grande entrega, ou outro evento importante.
+O planejamento do Projeto **Pan Pan **será realizado por **milestones**. Uma milestone é um marco no ciclo de vida de um projeto. Ela indica em qual ponto no projeto haverá uma mudança de fase, uma grande entrega, ou outro evento importante.
 
 Neste projeto, as **milestones** são definidas de acordo com o [Plano de Ensino da Disciplina de Arquitetura e Desenho de Softwaare](). Novas milestones podem ser criadas de acordo com mudanças neste plano de ensino, ou de acordo com novas demandas da equipe.
 
