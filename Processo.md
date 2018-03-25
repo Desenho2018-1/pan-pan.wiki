@@ -24,7 +24,7 @@ A imagem abaixo descreve o processo geral, mostrando os subprocessos que o comp�
 
 [[images/processo-pan-pan.png]]
 
-[Clique aqui para abrir uma versão ampliada do processo]()
+[Clique aqui para abrir uma versão ampliada do processo](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/processo-pan-pan.png)
 
 ### 2.2 Subprocesso Pré-Planejamento
 
