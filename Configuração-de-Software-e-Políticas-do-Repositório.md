@@ -22,6 +22,7 @@ Para o projeto são utilizadas algumas ferramentas. A tabela a seguir relaciona 
 |Git|Ferramenta utilizada para controle de versões e gerenciamento do código produzido e da própria documentação inerente ao código|
 |Github|Responsável pela hospedagem do código fonte, documentações e outros itens do projeto|
 |Docker|Utilizado para automatizar a configuração do ambiente de desenvolvimento, garantir que os desenvolvedores trabalhem em ambientes padronizados e eliminar problemas de compatibilidade|
+|Zenhub|Utilizado para gerenciar as issues e milestones do projeto|
 
 ## Repositório de código
 ### Política de Commits
