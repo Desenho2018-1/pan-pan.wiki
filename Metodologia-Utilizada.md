@@ -53,9 +53,33 @@ Scrum é uma metodologia ágil utilzada para gestão de projetos de software, pa
 
 # Scaled Agile Framework (SAFe)
 
-* <b>RoadMap:</b>
+
+O Scaled Agile Framework (SAFe®) ajuda as empresas a enfrentar os desafios significativos de desenvolvimento e fornecimento de software e sistemas de classe corporativa no menor lead time sustentável. É uma base de conhecimento on-line, livremente revelada, de padrões de sucesso comprovados, para pessoas que estão construindo os softwares e sistemas mais importantes do mundo. O SAFe sincroniza o alinhamento, a colaboração e a entrega para várias equipes ágeis. Escalável e configurável, o SAFe permite que cada organização o adapte às suas próprias necessidades de negócios.(Safe)
+
+* <b>RoadMap:</b> É um cronograma baseado nas features do projeto, onde se é possivel mapear o tempo de execução de cada featura levando em consideração a duração do projeto. Na disciplna utilizaremos a o RoadMap para gerencia o projeto com base nas feature em função do tempo do projeto.
 
 # Kanban
+
+O Kanban é um estrutura popurlamente usada em desenvolvimento  de software ágil onde os intens do trabalho são representados visualmente em um quadro, quadro esse conhecido com quadro Kanban, quadro que é dividido em comumente em 3 colunas  To-Do, Doing e Done, onde cada uma das colunas representa um estado da atividade durante a elaboração, essas atividade são descritas em em cartões (cartões Kanban), nos cartões são designados o que deve ser feito na atividade e quem é o responsavel por executar essa atividade, Para a discipina utizaremos tanto o Quadro Kanban quanto os cartões para organização das ativadade e mapeamento de quem está as executando.
+Os cartões Kanban serão as Issue utilizadas no ZenHub, cartões  deverão ter as seguintes informações:
+
+* Nome e numero da história de usuário.
+* Caso seja algo referente a documentação deve ter o nome do documento referido no titulo
+* O membro(s) a qual a atividade foi designado.
+* Os criterios para ela ser considerada finalizada.
+* Tags existentes no ZenHub para identificar do que se trata a atividade
+
+O quadro kanban estara disponivel no ZenHub onde todos os membros da equipe de desenvolvimento terão acesso. O nosso quadro kanban será composto pelas seguintes colunas To-do, Doing, Review e Done.
+
+ * To-do : Atividade para ser realizada, essas atividades poderão ser entregue de histórias de usuário, fazer ou atualizar as documentações relativas ai projeto.
+
+ * Doing : Descreve que atividade já foi realizada.
+
+ * Review : Atividade atribuida ao Scrum Master para ver se a atividade será aceita como completa ou se tera que passar por alguma modificação para ser considerada finalizada.
+
+ * Done : A atividade passou por revisão e foi aceita como finalizada mediante aos critérios de aceitação.
+
+
 
 # Referências
 
@@ -67,5 +91,5 @@ Scrum. Disponível em http://www.desenvolvimentoagil.com.br/scrum/. Acesso em 24
 
 Kruchten, Philippe. The rational unified process: an introduction. Addison-Wesley Professional, 2004.
 
-Modelagem UML. Disponivel em
+RUP UML. Disponivel em
 https://www.uml-diagrams.org/. Acesso em 25/03/2018
