@@ -3,6 +3,7 @@
 |---|---|
 | Rodrigo Oliveira | 18/03 |
 | Álax de C. Alves | 19/03 |
+| Rodrigo Oliveira | 23/03 |
 
 ### Contextualizando...
 
