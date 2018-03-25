@@ -30,5 +30,6 @@ A fase de pré planejamento é responsável por descrever qual é o objetivo de 
 
 A imagem abaixo descreve qual será este processo. As atividades do mesmo serão descritas nos tópicos abaixo.
 
+[[images/processo-pre-planejamento.png]]
 
 ![Imagem do Processo](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/process.png)
