@@ -80,7 +80,7 @@ A ferramenta a ser utilizada para a obtenção dessas métricas será o <b>Anali
 |Coleta|<p>**Responsável**: Equipe de desenvolvimento <br/>**Periodicidade**: Ao final de cada sprint <br/>**Procedimentos:**Submeter o projeto a ferramenta analizo</p>|
 |Analise|**Responsavel:** Equipe de desenvolvimento<br/>|
 
-## 1.4.4 Depth Of Inheritance
+## 1.4.4 Depth Of Inheritance Tree (DIT)
 
 |||
 |:---:|:---:|
@@ -145,7 +145,7 @@ Os valores para os indicadores dessas métricas foram retirados do artigos <i>A 
 |INDICADOR|Depth Of Inharitance|
 |RESPONSÁVEL PELA COLETA|Equipe de desenvolvimento|
 |DEFINIÇÃO|Analizo|
-|ANÁLISE|<b>Valor Minimo: 0</b><br><b>Valor Maximo: 9<b/>|
+|ANÁLISE|Um balanço entre o alto desempenho fornecido pela herança e a complexidade que aumenta com a profundidade deve ser encontrado. Um valor entre 0 e 4 respeita este balanço. Um valor maior que 4 compromete o encapsulamento e aumenta a complexidade.|
 |FREQUÊNCIA|Acada interação|
 |ORIGEM|Repositório do Github|
 
