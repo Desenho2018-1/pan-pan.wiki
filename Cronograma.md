@@ -23,7 +23,7 @@ Abaixo está o processo que será utilizado para o planejamento do projeto em re
 
 ### 2.2.1 Definir milestone
 
-O planejamento do Projeto **Pan Pan **será realizado por **milestones**. Uma milestone é um marco no ciclo de vida de um projeto. Ela indica em qual ponto no projeto haverá uma mudança de fase, uma grande entrega, ou outro evento importante.
+O planejamento do Projeto **Pan Pan** será realizado por **milestones**. Uma milestone é um marco no ciclo de vida de um projeto. Ela indica em qual ponto no projeto haverá uma mudança de fase, uma grande entrega, ou outro evento importante.
 
 Neste projeto, as **milestones** são definidas de acordo com o [Plano de Ensino da Disciplina de Arquitetura e Desenho de Softwaare](). Novas milestones podem ser criadas de acordo com mudanças neste plano de ensino, ou de acordo com novas demandas da equipe.
 
