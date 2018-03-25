@@ -53,7 +53,7 @@ As seguintes métricas foram escolhidas pelo time - embasados por Kemerer,1994 -
 
 A ferramenta a ser utilizada para a obtenção dessas métricas será o <b>Analizo<b/>.
 
-## 1.4.1 Response for Class **(RFC)**
+## 1.4.1 Response for Class (RFC)
 
 |||
 |:---:|:---:|
@@ -62,7 +62,7 @@ A ferramenta a ser utilizada para a obtenção dessas métricas será o <b>Anali
 |Coleta|<p>**Responsável**: Equipe de desenvolvimento <br/>**Periodicidade**: Ao final de cada sprint <br/>**Procedimentos:** Submeter o projeto a ferramenta analizo</p>|
 |Analise|**Responsavel:** Equipe de desenvolvimento<br/>|
 
-## 1.4.2 Lack of Cohesion of Methods **(LCOM)**
+## 1.4.2 Lack of Cohesion of Methods (LCOM)
 
 |||
 |:---:|:---:|
@@ -71,7 +71,7 @@ A ferramenta a ser utilizada para a obtenção dessas métricas será o <b>Anali
 |Coleta|<p>**Responsável**: Equipe de desenvolvimento <br/>**Periodicidade**: Ao final de cada sprint <br/>**Procedimentos:** Submeter o projeto a ferramenta analizo</p>|
 |Analise|**Responsavel:** Equipe de desenvolvimento<br/>|
 
-## 1.4.3 Coupling Between Object Classes
+## 1.4.3 Coupling Between Object Classes (CBO)
 
 |||
 |:---:|:---:|
@@ -133,7 +133,7 @@ Os valores para os indicadores dessas métricas foram retirados do artigos <i>A 
 |INDICADOR|Coupling Between Object Classe|
 |RESPONSÁVEL PELA COLETA|Equipe de desenvolvimento|
 |DEFINIÇÃO|Analizo|
-|ANÁLISE|<b>Valor Minimo: 0</b><br><b>Valor Maximo: 30<b/>|
+|ANÁLISE|Um valor de 0 indica que uma classe não tem relação com nenhuma outra classe no sistema e, portanto, não deve fazer parte do sistema. Um valor entre 1 e 4 é bom, pois indica que a classe está fracamente acoplada. Um número maior do que isso pode indicar que a classe está muito fortemente acoplada a outras classes no modelo, o que complicaria o teste e a modificação e limitaria as possibilidades de reutilização. Considere desacoplar essa classe das classes às quais essa classe está acoplada e construa a classe para que seja mais independente, fornecendo um conjunto mais completo de operações.|
 |FREQUÊNCIA|Acada interação|
 |ORIGEM|Repositório do Github|
 
