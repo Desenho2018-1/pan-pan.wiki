@@ -6,7 +6,7 @@
 |Josué Nascimento|19/03|
 |Álax Alves|22/03|
 |Josué Nascimento|24/03|
-|Josué Nascimento|25/03|
+|Rodrigo Oliveira|25/03|
 
 # 1. Medição e Análise
 
@@ -53,16 +53,16 @@ As seguintes métricas foram escolhidas pelo time - embasados por Kemerer,1994 -
 
 A ferramenta a ser utilizada para a obtenção dessas métricas será o <b>Analizo<b/>.
 
-## 1.4.1 Response for a Class
+## 1.4.1 Response for Class **(RFC)**
 
 |||
 |:---:|:---:|
 |Objetivo  |Analisar a combinação de complexidade de uma classe através do numero de métodos e da quantidade de comunicação com outras classes|
 |Escala de medição|Escala Absoluta|
-|Coleta|<p>**Responsável**: Equipe de desenvolvimento <br/>**Periodicidade**: Ao final de cada sprint <br/>**Procedimentos:**Submeter o projeto a ferramenta analizo</p>|
+|Coleta|<p>**Responsável**: Equipe de desenvolvimento <br/>**Periodicidade**: Ao final de cada sprint <br/>**Procedimentos:** Submeter o projeto a ferramenta analizo</p>|
 |Analise|**Responsavel:** Equipe de desenvolvimento<br/>|
 
-## 1.4.2 Lack of Cohesuin of Methods
+## 1.4.2 Lack of Cohesion of Methods **(LCOM)**
 
 |||
 |:---:|:---:|
@@ -119,7 +119,7 @@ Os valores para os indicadores dessas métricas foram retirados do artigos <i>A 
 
 |||
 |:---:|:---:|
-|INDICADOR|Lack of Cohesion of Methods|
+|INDICADOR|Índice de coesão|
 |RESPONSÁVEL PELA COLETA|Equipe de desenvolvimento|
 |DEFINIÇÃO|Analizo|
 |ANÁLISE|O índice varia entre [0-1], onde **0** indica máxima coesão e **1** total falta de coesão. Valor máximo permitido para este projeto é de **0.5**.
