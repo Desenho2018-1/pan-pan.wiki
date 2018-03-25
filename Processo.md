@@ -40,7 +40,7 @@ A escolha destes artefatos em específico se deu de maneira arbitrária, de acor
 
 [[images/subprocesso-planejar-gerenciamento.png]]
 
-A seguir segue a descrição de cada atividade
+A seguir segue a descrição de cada atividade.
 
 |Atividade|Entrada|Saída|Descrição|
 |:--:|:--:|:--:|:--:|
