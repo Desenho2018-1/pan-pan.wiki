@@ -32,4 +32,21 @@ A imagem abaixo descreve qual será este processo. As atividades do mesmo serão
 
 [[images/processo-pre-planejamento.png]]
 
+#### 2.2.1 Subprocesso Planejar Gerenciamento
+
+O subprocesso planejar gerenciamento, incluido na fase de Pré-Planejamento do processo geral, tem como objetivo definir quais serão os artefatos que guiarão o gerenciamento do projeto. Desta forma, as atividades deste projeto são destinadas à produção destes artefatos, sendo todas elas feitas em paralelo, para acelerar o andamento do projeto.
+
+A escolha destes artefatos em específico se deu de maneira arbitrária, de acordo com a experiência que a equipe teve em outros projetos.
+
+[[images/subprocesso-planejar-gerenciamento.png]]
+
+A seguir segue a descrição de cada atividade
+
+|Atividade|Entrada|Saída|Descrição|
+|:--:|:--:|:--:|:--:|
+|Definir Plano de Qualidade|--|Plano de Qualidade|Esta atividade tem como objetivo conduzir à produção do Plano de Qualidade. O plano de qualidade define qual será a metodologia usada para gerenciar a qualidade do projeto, descrevendo conceitos como qual será o foco de qualidade e os objetivos de medição.|
+|Definir Gerenciamento do Tempo|--|Plano de Gerenciamento do Tempo|Esta atividade conduz à produção do Plano do Gerenciamento do tempo, que indica qual será o método utilizado pela equipe para estimar a produção do projeto a longo prazo, bem como suas políticas de controle.|
+|Definir Políticas do Repositório|--|Políticas do Repositório|Esta atividade conduz à produção do documento de Políticas do Repositório, que descreve quais serão as políticas de _branches_, nomeclatura e contribuição para se desenvolver funcionalidades do projeto.|
+
+
 ![Imagem do Processo](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/process.png)
