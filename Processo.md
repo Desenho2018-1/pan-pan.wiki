@@ -54,6 +54,8 @@ O subprocesso Requisitos, incluido na fase de Pré-Planejamento do processo gera
 
 [[images/subprocesso-requisitos.png]]
 
+[Clique aqui para visualizar o processo em uma imagem ampliada](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/subprocesso-requisitos.png)
+
 Abaixo segue a descrição de cada atividade.
 
 |Atividade|Entrada|Saída|Descrição|
@@ -61,4 +63,5 @@ Abaixo segue a descrição de cada atividade.
 |Compreender contexto do problema|Brainstorm, Diagrama de Causa e Efeito|NFR, Rich Picture, Documento de Requisitos do projeto|A atividade de compreender o contexto do problema descreve a fase inicial de requisitos. Nesta fase, o objetivo é compreender qual o problema do cliente e quais são suas necessidades. Essa compreensão se dá com o brainstorm e com o diagrama de causa e efeito, que é fruto desta técnica. Ambos estes artefatos permitem que sejam gerados artefatos para descrever o problema, como o Rich Picture. O Documento de Requisitos do Projeto é o principal artefato gerado nesta atividade, sendo nele que os requisitos serão elicitados e descritos em seus diferentes níveis. O documento que descreve os requisitos funcionas em não funcionais utilizando o NFR Framework também auxilia na definição dos requisitos em diferentes patamares.|
 |Identificar Fluxo de Valor|--|Épicos|A atividade de identificar o fluxo de valor tem como objetivo identificar, no contexto do problema, qual é sua causa raiz e qual será o produto desenvolvido para resolver esta causa raiz. Esta solução escolhida é o [Épico](https://www.scaledagileframework.com/epic/), que será integrado ao Documento de Requisitos do Projeto como a elicitação de um requisito em seu nível mais alto.|
 |Identificar Features|--|Features|A atividade de identificar features tem como objetivo descrever a solução identificada por meio dos épicos em **Features**. Uma feature é uma funcionalidade que será passível de execução pelo usuário/usuários do sistema a ser desenvolvido, sendo ela testável e passível de medição. As features identificadas serão integradas ao Documento de Requisitos do Projeto, como requisitos no nível de solução.|
-|[Imagem do Processo](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/process.png)
+
+[Imagem do Processo](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/process.png)
