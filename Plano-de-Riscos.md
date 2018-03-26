@@ -1,4 +1,7 @@
-# Plano de Gerenciamento de Riscos
+﻿# **Histórico de edição**
+| Autor | Data |   
+| ----- | ----- |
+| Álax Alves | 26/03 |
 
 ## 1 Introdução
 
