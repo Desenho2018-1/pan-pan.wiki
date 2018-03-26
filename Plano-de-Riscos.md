@@ -3,20 +3,20 @@
 | ----- | ----- |
 | Álax Alves | 26/03 |
 
-## 1 Introdução
+## 1. Introdução
 
 Este plano tem como finalidade identificar os possíveis riscos de um projeto para que eles sejam priorizados e para determinar que medidas devem ser tomadas caso qualquer um dos deles aconteçam. Tendo mapeado os riscos do projeto é possível reduzir a probabilidade de acontecerem riscos negativos e aumentar a de riscos positivos, tendo em mente que esse planejamento não é pontual, ou seja, ocorre durante todo o projeto.
 
-## 2 Gerência dos Riscos
+## 2. Gerência dos Riscos
 
 O processo de gerenciamento dos riscos consiste na **identificação dos riscos**, onde identificamos riscos que mais podem afetar o projeto e suas características, **quantificação dos riscos**, onde é avaliado interações e possíveis consequências do risco, **desenvolvimento das possíveis respostas ao risco**, onde são determinados respostas às ameaças e maior aproveitamento das oportunidades e **controle das respostas ao risco**, que consiste em responder às mudanças nos risco durante o projeto.
 
-### 2.1 Responsabilidades
+### 2.1. Responsabilidades
 
 Para que o planejamento seja executado é necessário ter alguém ou uma equipe se responsabilize pela execução do planejamento de riscos do projeto.
 Neste caso o responsável pela análise e execução das devidas respostas aos riscos será o scrum master da equipe, um membro rotativo que vai liderar o gerenciamento.
 
-### 2.2 Categoria dos Riscos
+### 2.2. Categoria dos Riscos
 
 Os riscos podem ser categorizados da seguinte forma:
 
@@ -30,31 +30,30 @@ Os riscos podem ser categorizados da seguinte forma:
 
 **Gerência do Projeto** - Esses riscos como o próprio nome diz se ligam a questões de gerenciamento como estimativas, controle e comunicação.
 
-
-### 2.3 Estrutura Analítica de Riscos (EAR)
+### 2.3. Estrutura Analítica de Riscos (EAR)
 
 A estrutura análitica de riscos serve como um guia para auxiliar na análise do contexto mostrando as principais categorias em que se encaixam os riscos do projeto. Essas categorias estão listadas acima, além disso a EAR terá subcategorias que especificam os riscos do projeto.
 
-## 3 Identificação dos Riscos
+## 3. Identificação dos Riscos
 
 Os riscos serão identificados durante todo o projeto e terão como base oportunidades e ameaças à equipe, elementos externos, e forças e fraquezas, elementos internos, todos influenciando na produtividade da equipe.
 
-### 3.1 Análise SWOT(Forças, Fraquezas, Oportunidades e Ameaças)
+### 3.1. Análise SWOT(Forças, Fraquezas, Oportunidades e Ameaças)
 
 O _SWOT_ é uma importante ferramenta de gerenciamento utilizada para recolher dados que caracterizam o ambiente interno e externo da equipe possibilitando uma macro visualização de problemas e riscos ao projeto.
 Esta ferramenta de forma geral é um quadro onde são listados internamente forças e fraquezas e externamente ameaças e oportunidades a equipe de forma a aumentar a chance de se identificar os riscos.
 
-## 4 Registro dos Riscos
+## 4. Registro dos Riscos
 
 Os riscos do projeto até o momento devem ser encarados unicamente como **negativos**.
 
-### 4.1 Documentação dos Riscos
+### 4.1. Documentação dos Riscos
 
 | ID | Se | por conta | o impacto será | Categoria EAR |
 |:--:|:--:|:---------:|:--------------:|:-------------:|
 | | | | | | |
 
-### 4.2 Interpretação dos Riscos
+### 4.2. Interpretação dos Riscos
 
 Com os riscos registrados, os mesmos devem ser incluídos na seguinte tabela para que seja tomada a ação devida.
 
@@ -77,15 +76,15 @@ Com os riscos registrados, os mesmos devem ser incluídos na seguinte tabela par
   </tr>
 </table>
 
-## 5 Análise Qualitativa dos Riscos
+## 5. Análise Qualitativa dos Riscos
 
 Esta análise diz respeito a priorização dos riscos para a equipe que deve ser relacionado com a sua probabilidade de ocorrência e o impacto causado. Esta análise é feita com base nas tabelas descritas acima.
 
-### 5.1 Categorização de Riscos
+### 5.1. Categorização de Riscos
 
 A utilização do EAR(Estrutura Analítica de Riscos) deve ser usada para a compreensão dos riscos, de maneira que a equipe de gerência deve identificar à qual categoria e subcategorias do EAR(Estrutura Analítica de Riscos) os riscos se encaixam. Dessa maneira os riscos são melhores compreendidos e identificados quanto a sua categoria e subcategoria pertencente.
 
-## 6 Análise quantitativa dos Riscos
+## 6. Análise quantitativa dos Riscos
 
 Significa analisar numericamente o efeito dos riscos identificados nos objetivos do projeto. Os riscos vão ser quantificados em relação a **impacto**, **probabilidade** e **prioridade**.
 
@@ -99,7 +98,7 @@ Os riscos então devem ser classificados usando a seguinte escala:
 
 A classificação de cada risco deve ser feita pela equipe para atribuir o valor correto a cada risco, com base na experiência do time.
 
-### 6.1 Quatificação do Impacto
+### 6.1. Quatificação do Impacto
 
 Para quantificação do impacto a equipe deve levar em conta as seguintes variáveis: **custo**, **tempo**, **escopo** e **qualidade**.
 
@@ -113,7 +112,7 @@ A tabela abaixo deve ser usada como referência:
 | **Alto** | de 61% a 80% |
 | **Muito Alto** | Acima de 80% |
 
-### 6.2 Quatificação da Probabilidade
+### 6.2. Quantificação da Probabilidade
 
 Já para analisar a probabilidade de ocorrência de um risco a seguinte tabela deve ser usada:
 
@@ -125,7 +124,7 @@ Já para analisar a probabilidade de ocorrência de um risco a seguinte tabela d
 | **Alta** | de 51% a 60% |
 | **Muito Alta** | de 61% a 70% |
 
-### 6.3 Quatificação da Prioridade
+### 6.3. Quantificação da Prioridade
 
 Já a prioridade deve ser quantificada da seguinte forma:
 
@@ -137,7 +136,7 @@ Já a prioridade deve ser quantificada da seguinte forma:
 | **Alto** | 4 | 8 | 12 | 16 | 20 |
 | **Muito Alto** | 5 | 10 | 15 | 20 | 25 |
 
-A priorização dos riscos se baseia totalmente na experiência dos integrantes da equipe, sendo assim, para quantificar os ricos será usado:
+A priorização dos riscos se baseia totalmente na experiência dos integrantes da equipe, sendo assim, para quantificar os riscos será usado:
 
 | Prioridade | Intervalo |
 |:-------------:|:---------:|
@@ -151,36 +150,36 @@ A priorização dos riscos se baseia totalmente na experiência dos integrantes 
 
 Responder aos riscos significa aumentar as oportunidades e reduzir as ameaças ao projeto.
 
-### 7.1 Riscos
+### 7.1. Riscos
 
 Caso seja necessário utilizar alguma abordagem pela equipe de gerenciamento, ela deve ser documentada de forma sucinta.
 
 As seguintes atitudes devem ser tomadas para abordar da melhor forma os riscos:
 
-#### 7.1.1 Prevenir
+#### 7.1.1. Prevenir
 
 Uma estratégia de resposta ao risco, a equipe do projeto deve agir para eliminar a ameaça ou proteger o projeto contra o impacto desse risco. Para isso os planejamentos podem ser alterados buscando a total eliminação da ameaça. Extensão do cronograma, alteração da estratégia ou redução do escopo podem ser atitudes adotadas buscando a prevenção do risco.
 
-#### 7.1.2 Transferir
+#### 7.1.2. Transferir
 
 A estratégia aplicada com a transferência de riscos consiste em alocar o impacto e responsabilidade da ameaça para terceiros. Essa abordagem não elimina o risco, mas apenas tira o esforço de gerenciamento dela para outro campo de atuação.
 
-#### 7.1.3 Mitigar
+#### 7.1.3. Mitigar
 
 Mitigar o risco é uma resposta em que a equipe do projeto age para reduzir a probabilidade ou impacto do risco. Buscar a redução da possível ocorrência do risco é melhor do que reparar o dano dele. Quando não é possível reduzir a probabilidade, deve-se abordar fatores determinantes para a gravidade do impacto.
 
-#### 7.1.4 _Aceitar_
+#### 7.1.4. Aceitar
 
-A aceitação é a resposta ao risco em que a equipe decide não agir para diminuir a orcorrência do risco. Essa abordagem é aplicada quando não é possível ou economicamente inviável evitar, diminuir ou transferir o risco.
+A aceitação é a resposta ao risco em que a equipe decide não agir para diminuir a ocorrência do risco. Essa abordagem é aplicada quando não é possível ou economicamente inviável evitar, diminuir ou transferir o risco.
 
-## 8 Controle dos Riscos
+## 8. Controle dos Riscos
 
 Controlar os riscos consiste em oferecer uma resposta a eles. Para isso, a equipe decidiu implementar um modelo de reuniões, de modo a organizar o fluxo de trabalho, explorar e eliminar os riscos.
 
-### 8.1 Reuniões
+### 8.1. Reuniões
 
 Para monitorar e gerenciar os riscos adequadamente, serão realizadas reuniões periódicas remotamente, tendo em vista que a maioria dos membros estejam presentes. O tempo e a atenção devem ser alocados de acordo com o estado de cada risco. Esta prática irá resultar numa melhora na gerência de riscos, por fornecer um monitoramento mais frequente.
 
-## 9 Referências
+## 9. Referências
 
  - PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013.
