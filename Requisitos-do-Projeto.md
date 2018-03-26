@@ -4,7 +4,7 @@
 | ----- | ----- |
 | Fabíola Fleury | 19/03 |
 | Matheus Joranhezon | 26/03 |
-
+| Roger Lenke | 26/03 |
 
 # Épico 01 - Gerenciamento da banda
 
@@ -54,6 +54,13 @@ Critério de aceitação:
 - Criação de notificação para o usuário;
 - Alerta de notificação para o usuário;
 - Exclusão de notificação pelo usuário.
+
+## Feature 1.7 - Manter usuários
+Critério de aceitação
+- Criação de uma conta de usuário;
+- Alteração de uma conta de usuário;
+- Exclusão de uma conta de usuário;
+- Visualizar uma conta de usuário
 
 
 
