@@ -13,7 +13,6 @@
 * [Qualidade](https://github.com/Desenho2018-1/pan-pan/wiki/Qualidade)
    * [Medição e Análise](https://github.com/Desenho2018-1/pan-pan/wiki/Medi%C3%A7%C3%A3o-An%C3%A1lise)
 * [Documento de Arquitetura]()
-
 * [Modelagem do Sistema]()
 * [Padrões de Projeto Utilizados]()
 ### Framework
