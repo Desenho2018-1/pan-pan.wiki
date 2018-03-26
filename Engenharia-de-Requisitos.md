@@ -8,57 +8,45 @@
 |Josué Nascimento|16/03|
 |Fabíola Fleury|17/03|
 |Josué Nascimento|19/03|
+|Álax Alves|26/03|
+
 
 # 1. Elicitação de Requisitos
 
-A Elicitação de Requisitos pode ser definida como o processo de compreensão
-dos requisitos dos stakeholders (YOUSUF; ASGER, 2015), e o primeiro estágio para a
-construção do entendimento sobre o problema que o software deve resolver. É um pro-
-cesso fundamentalmente humano onde são identificados os stakeholders e estabelecidas as
-relações entre o cliente e o time de desenvolvimento (IEEE, 2004).
+A Elicitação de Requisitos pode ser definida como o processo de compreensão dos requisitos dos _stakeholders_, e o primeiro estágio para a construção do entendimento sobre o problema que o software deve resolver. É um processo fundamentalmente humano onde são identificados os _stakeholders_ e estabelecidas as relações entre o cliente e o time de desenvolvimento (IEEE, 2004).
 
 ## 1.1 Brainstorm
+
 Para a elicitação inicial dos requisitos do projeto, será utilizada a técnica de brainstorm entre os membros da equipe, buscando ideias e soluções para os problemas que iremos solucionar.  
 
-Brainstorming é uma técnica de grupo utilizada para criar novas ideias para o
-projeto e/ou encontrar soluções para um problema específico, além de possibilitar o diag-
-nóstico de problemas em pouco tempo.
-
-O Brainstorm é composto de duas fases: a geração de ideias e a busca da solução.  
-
-Durante a geração de ideias iremos exercitar a criatividade da equipe para o problema proposto, buscando apresentar todas as possibilidades que agregariam valor a nossa solução.  
+Brainstorming é uma técnica de grupo utilizada para criar novas ideias para o projeto e/ou encontrar soluções para um problema específico, além de possibilitar o diagnóstico de problemas em pouco tempo. O Brainstorm é composto de duas fases: a geração de ideias e a busca da solução. Durante a geração de ideias iremos exercitar a criatividade da equipe para o problema proposto, buscando apresentar todas as possibilidades que agregariam valor a nossa solução.  
 
 Na busca da solução iremos priorizar as ideias apresentadas na fase anterior, concatenando ideias similares ou que funcionam bem juntas, definindo então as features do sistema que geram mais valor, cabem no escopo e recursos do projeto.  
 
 ## 1.2 5W1H
+
 Para auxílio na definição do escopo da solução, iremos utilizar uma adaptação do modelo 5W2H, removendo a questão "how much", que ajuda a definir os custos do projeto. Esta decisão foi tomada pelo caráter educacional e acadêmico do projeto, onde os custos de desenvolvimento são mínimos e não condizentes com a realidade de mercado, mas a criação de estimativas pelo o time destes custos é árdua. Partindo desse situação teremos aplicação do 5w1H.
-(Pontes,2005) Define a ferramenta 5W1H sendo um documento de forma
-organizada que identifica as ações e as responsabilidades de quem irá
-executar, através de um questionamento. A lista de verificação deve ser estruturada de forma que permita rapida identificação dos elementos que serão necessarios a implmentação do projeto.
+
+A ferramenta 5W1H pode ser definida sendo um documento de forma organizada que identifica as ações e as responsabilidades de quem irá executar, através de um questionamento. A lista de verificação deve ser estruturada de forma que permita rápida identificação dos elementos que serão necessários a implementação do projeto.
 
 ## 1.3 Prototipação
 
-A Prototipação é uma tecnica de elicitação de requisitos comumente utilizadas para levantamento de Requisitos
+A Prototipação é uma técnica de elicitação de requisitos comumente utilizadas para levantamento de Requisitos.
 
-Essa técnica consiste em dois tipos <b>Descartavel</b> e <b>Evolutiva</b>.
+Essa técnica consiste em dois tipos <b>Descartável</b> e <b>Evolutiva</b>.
 
-<b>Prototipação Evolutiva:</b> O prototipo é incrementado ao longo do projeto, na medida em que o projeto evolui, o prototipo acompanha a evolução
+<b>Prototipação Evolutiva:</b> O protótipo é incrementado ao longo do projeto, na medida em que o projeto evolui, o prototipo acompanha a evolução
 
-<b>Prototipação Descartavel:</b> É descartáveis são criados com a função de ilustrar para os usuários e/ou clientes do sistema o que o analista entendeu sobre os requisitos que deverão ser contemplados no
+<b>Prototipação Descartável:</b> É descartáveis são criados com a função de ilustrar para os usuários e/ou clientes do sistema o que o analista entendeu sobre os requisitos que deverão ser contemplados no
 produto
 
 # 2. Tipos de Requisitos
 
 Os requisitos são divididos de acordo com os três níveis definidos pelo processo: Portfólio, Programa e Time. É definido entre eles também uma rastreabilidade.
 
-
 ### Habilitadores (Hxx00)
 
-
-
-Os habilitadores existem nos três níveis, também conhecidos como requisitos não funcionais, são responsáveis por habilitar e dar suporte para o negócio. Serão a depender dos níveis em que se encontram, por exemplo:
-
-
+Os habilitadores existem nos três níveis, também conhecidos como requisitos não-funcionais, são responsáveis por habilitar e dar suporte para o negócio. Serão a depender dos níveis em que se encontram, por exemplo:
 
 - EH00 (Épico Habilitador)
 
@@ -66,57 +54,38 @@ Os habilitadores existem nos três níveis, também conhecidos como requisitos n
 
 - USH00 (História de usuário habilitadora)
 
-
-
 ### Épicos (E00)
 
 São definições que guiam a visão do portfólio do produto, sendo de maior generalização. Eles são documentados utilizando uma adaptação do **Lightweight Business Case** definido pelo SAFe, demonstrado pela tabela a seguir. 	
 
-
-
 ![Lightweight Business Case](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/business_case.png)
-
-
 
 ### Features (F00)
 
-
 São funcionalidades que endereçam problemas do usuário, derivadas dos épicos. São descritas por meio de uma frase.
-
-
 
 ### História de Usuário (US00)
 
-
-Descrevem, em nível de time, as features. Podem haver histórias originadas no backlog do time, para atender alguma necessidade específica. São escritas utilizando voz de usuário
-
-
+Descrevem, em nível de time, as features. Podem haver histórias originadas no _backlog_ do time, para atender alguma necessidade específica. São escritas utilizando voz de usuário:
 
 > Eu como [papel] desejo [atividade] para [valor]
 
 # 3. Rastreabilidade
 
-
 Fundamental para a análise de impacto de mudanças, entendimento da relação do requisito em relação ao todo do projeto, suas precedências e prioridades, a rastreabilidade dos requisitos nesse projeto será feita de forma horizontal e vertical, como ilustrado abaixo.
-
-
 
 ![Rastreabilidade](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/traceability.png)
 
+Além disso, será também rastreável a evolução do requisito em relação ao tempo e suas possíveis alterações. Todos esses dados e análises serão mantidos dentro do github, por meio da integração com a ferramenta ZenHub e a utilização de issues.
 
-
-Além disso, será também rastreável a evolução do requisito em relação ao tempo e suas possíveis alterações.
-
-Todos esses dados e análises serão mantidos dentro do github, por meio da integração com a ferramenta ZenHub e a utilização de issues.
- Cada issue representará um requisito, e possuirá uma *label* que indicará o seu nível (épico, *feature* ou história de usuário), além de identificação caso seja não funcional (habilitador), e se depende de outros requisitos.
+Cada issue representará um requisito, e possuirá uma *label* que indicará o seu nível (épico, *feature* ou história de usuário), além de identificação caso seja não funcional (habilitador), e se depende de outros requisitos.
 Em cada issue, também é guardado um histórico de alterações e seu caminho percorrido pelo quadro *kanban*.
 
 # 4. Referencial teórico
 
-YOUSUF, M.; ASGER, M. Comparisson of various requirements elicitation techniques.
+- YOUSUF, M.; ASGER, M. Comparisson of various requirements elicitation techniques.
 2015.
-
-IEEE. Swebok v.3. 2004.
+- IEEE. Swebok v.3. 2004.
 
 SCALED AGILE. SAFe® 4.0 Introduction Overview of the Scaled Agile Framework® for Lean Software and Systems Engineering​. A Scaled Agile, Inc. White Paper July, 2018.
 
