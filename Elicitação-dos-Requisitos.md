@@ -8,6 +8,7 @@
 | Rodrigo Oliveira | 15/03 |
 | Álax Alves | 19/03 |
 | Álax Alves | 22/03 |
+| Álax Alves | 26/03 |
 
 ## Mas o que é Elicitação?
 
