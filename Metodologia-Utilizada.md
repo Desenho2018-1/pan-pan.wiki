@@ -4,6 +4,7 @@
 | ----- | ----- |
 | Fabíola Fleury | 24/03 |
 |Josué Nascimento |25/03|
+|Josué Nascimento |26/03|
 
 # Introdução
 
