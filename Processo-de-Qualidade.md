@@ -6,7 +6,7 @@
 
 # Plano de Qualidade
 
-# 1. Planejamento
+## 1. Planejamento
 
 O método utilizado para o desenvolvimento deste trabalho é o Goal Question Metric (GQM)	 que possibilita a utilização de métricas orientadas a objetivo, assim permitindo a coleta de métricas apenas para fins claramente explicitados (Van Solingen, 1999, p. 21-22). Este é dividido em quatro fases: planejamento, definição, coleta de dados e análise de dados. Na disciplina, o trabalho ficou dividido em duas entregas, na primeira, serão focadas as fases de planejamento e definição e na segunda a coleta e análise de dados.
 
