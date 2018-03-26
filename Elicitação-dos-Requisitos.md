@@ -9,14 +9,6 @@
 | Álax Alves | 19/03 |
 | Álax Alves | 22/03 |
 
-## Sumário
-
-[1. Sessão de Brainstorm](#1-sess%C3%A3o-de-brainstorm)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;[1.1 Geração de Ideias](#11-gera%C3%A7%C3%A3o-de-ideias)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;[1.2 Busca da solução](#12-busca-da-solu%C3%A7%C3%A3o)<br>
-[2. Diagrama de causa e efeito](#2-diagrama-de-causa-e-efeito)<br>
-[3. Referencial teórico](#3-referencial-te%C3%B3rico)<br>
-
 ## Mas o que é Elicitação?
 
 ### Contextualizando...
@@ -77,6 +69,8 @@ As seguintes funcionalidades foram abordadas durante a geração de ideias:
 MoSCoW é uma técnica de priorização de requisitos muito conhecida na qual se elabora uma tabela capaz de mostrar quais requisitos são prioritários e o por quê. Nessa técnica cada item verificado é atribuído a uma das letras M, S, C ou W, de modo que, a letra M vem da palavra *Must*(Deve ter), S vem de *Should*(Deveria ter), C representa *Could*(Poderia ter) e W que vem de *Want*(Interessante ter). Os requisitos atribuídos a M são os mais prioritários da aplicação, seguidos pelos atribuídos a S, C e por último, de prioridade muito baixa, os requisitos de W.
 
 O grupo escolheu a técnica pelo fato de ser simples, de fácil compreensão e de boa usabilidade, sendo que foi considerado que as vantagens da técnica são interessantes para o objetivo de priorização perseguido.  
+
+# TODO: TERMINAR ESSE MOSCOW
 
 |Prioridade|Id|Descrição|Comentários|Valor do Negócio|
 |----------|:-----:|:-----:|:-----:|:-----:|
