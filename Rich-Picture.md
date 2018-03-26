@@ -35,7 +35,7 @@ _primeira versão 1.0_
 
 ![Rich Picture](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/rich_picture_V01.JPG)
 
-_sengunda versão 2.0_
+_segunda versão 2.0_
 ![Rich Picture](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/rich_picture_V02.JPG)
 
 
