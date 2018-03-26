@@ -87,8 +87,8 @@ Em cada issue, também é guardado um histórico de alterações e seu caminho p
 2015.
 - IEEE. Swebok v.3. 2004.
 
-SCALED AGILE. SAFe® 4.0 Introduction Overview of the Scaled Agile Framework® for Lean Software and Systems Engineering​. A Scaled Agile, Inc. White Paper July, 2018.
+- SCALED AGILE. SAFe® 4.0 Introduction Overview of the Scaled Agile Framework® for Lean Software and Systems Engineering​. A Scaled Agile, Inc. White Paper July, 2018.
 
-PONTES, H. L. J; et al. (2005). Melhoria no sistema produtivo de uma fábrica de café:
+- PONTES, H. L. J; et al. (2005). Melhoria no sistema produtivo de uma fábrica de café:
 estudo de caso. In Simpósio de Engenharia de Produção, 12, Bauru. Anais... São Paulo:
 SIMPEP, 2005.
