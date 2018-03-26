@@ -1,6 +1,7 @@
 ### Gerência de Projeto
 * [Metodologia Utilizada](https://github.com/Desenho2018-1/pan-panis/wiki/Metodologia-Utilizada)
   * [Processo](https://github.com/Desenho2018-1/pan-pan/wiki/Processo)
+* [Plano de Riscos](https://github.com/Desenho2018-1/pan-pan/wiki/Plano-de-Riscos)
 * [Configuração de Software e Políticas de Repositório](https://github.com/Desenho2018-1/pan-pan/wiki/Configura%C3%A7%C3%A3o-de-Software-e-Pol%C3%ADticas-do-Reposit%C3%B3rio)   
 * [Cronograma](https://github.com/Desenho2018-1/pan-pan/wiki/Cronograma)  
 * [Engenharia de Requisitos](https://github.com/Desenho2018-1/pan-pan/wiki/Engenharia-de-Requisitos)
