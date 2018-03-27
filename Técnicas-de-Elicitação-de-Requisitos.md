@@ -31,24 +31,7 @@ Tomando como base a importância da Elicitação de Requisitos descrita no tópi
 # Resultados
 
 ## 1. 5W1
-
-Esta técnica é utilizada para auxiliar na identificação de requisitos, planejamento e identificação e ações, de forma a facilitar a tomada de decisões por parte da gerência. A técnica trata-se de responder às seguintes questões de maneira que sejam aplicadas ao contexto do projeto:
-
-- <b><i>WHAT:</i></b> O que será feito?
-
-- <b><i>WHEN:</i></b>  Quando cada uma das tarefas deverá ser executada ?
-
-- <b><i>WHERE:</i></b> Onde a aplicação será utilizada?
-
-- <b><i>WHY:</i></b> Por que será feito? (Qual a demanda?)
-
-- <b><i>WHO:</i></b>  Quem utilizará essa aplicação?
-
-- <b><i>HOW:</i></b> Como serão realizadas as etapas / tarefas?
-
-
-O 5W1H realizado pode ser encontrado no seguinte [tópico](https://github.com/Desenho2018-1/pan-pan/wiki/5W1H)
-
+A aplicação do grupo do 5w1h pode ser encontrada [aqui](https://github.com/Desenho2018-1/pan-pan/wiki/5W1H)
 
 ## 2. Sessão de Brainstorm
 
