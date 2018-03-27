@@ -44,3 +44,5 @@ Além disso, será também rastreável a evolução do requisito em relação ao
 Cada issue representará um requisito, e possuirá uma *label* que indicará o seu nível (épico, *feature* ou história de usuário), além de identificação caso seja não funcional (habilitador), e se depende de outros requisitos.
 Em cada issue, também é guardado um histórico de alterações e seu caminho percorrido pelo quadro *kanban*.
 
+# 3 Referencial teórico 
+- SCALED AGILE. SAFe® 4.0 Introduction Overview of the Scaled Agile Framework® for Lean Software and Systems Engineering​. A Scaled Agile, Inc. White Paper July, 2018.
