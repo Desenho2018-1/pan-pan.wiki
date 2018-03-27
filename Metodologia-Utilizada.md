@@ -14,9 +14,9 @@ Para construção do processo utilizado pela equipe durante a disciplina, foram 
 O RUP é um processo de desenvolvimento de software criado com o intuito de apoiar o desenvolvimento de projetos Orientados a Objetos, fornecendo uma forma sistematica para obter vantagens no uso de UML. Para a discipina utilizaremos os seguintes aspectos do RUP:
 
 
-* <b>Modelagens de Caso de Uso:</b>Representa uma possível utilização do software produzido através da representação de um ator, que pode ser uma pessoa ou um software. No contexto da disciplina será utilizado para a modelagem das features.
+* <b>Modelagens de Caso de Uso:</b> Representa uma possível utilização do software produzido através da representação de um ator, que pode ser uma pessoa ou um software. No contexto da disciplina será utilizado para a modelagem das features.
 
-* <b>Diagrama de Pacotes:</b> É um diagrama UML que  mostra a estrutura do projeto a nível de pacotes. No projeto da disciplina utilizaremos o diagrama de pacote para representar o pacotes existentes no projeto de uma forma mais altonivel, demonstrando seus relacionamento com os demais pacotes.
+* <b>Diagrama de Pacotes:</b> É um diagrama UML que  mostra a estrutura do projeto a nível de pacotes. No projeto da disciplina utilizaremos o diagrama de pacote para representar o pacotes existentes no projeto de uma forma mais alto nível, demonstrando seus relacionamento com os demais pacotes.
 
 * <b>Diagrama de Classe:</b> É um diagrama UML que mostra a estrutura existente no projeto a nivel de classes e inteface, mostra suas características, restrições e relacionamento. No contexto da disciplina utilizaremos os diagrama para representar as classes do projeto, seus metodos atribultos e relacionamentos com as demais classes.
 
@@ -25,30 +25,30 @@ O RUP é um processo de desenvolvimento de software criado com o intuito de apoi
 
 # Scrum
 
-Scrum é uma metodologia ágil utilzada para gestão de projetos de software, para a gerencia do projeto na disciplina de  Arquitetura e Desenho de _Software_ utilizaremos os seguintes pontos.
+Scrum é uma metodologia ágil utilzada para gestão de projetos de software, para a gerência do projeto na disciplina de  Arquitetura e Desenho de _Software_ utilizaremos os seguintes pontos.
 
 
-* <b>Sprints :</b> Sprints são as interações de entrega das atividades propostas no projeto, no contexto da disciplina essas interações terão duração de 7 dias.
+* <b>Sprints:</b> Sprints são as interações de entrega das atividades propostas no projeto, no contexto da disciplina essas interações terão duração de 7 dias.
 
-* <b>Scrum Master:</b> O Scrum Master procura assegurar que a equipe seja capaz se entreguer o que for planejado além de assegurar qua sigam os rituais do Scrum. Para a disciplina o Scrum Master será um cargo rotativo entre os membros da equipe de desenvolvimento e será definido ao inicio de cada Sprint.
+* <b>Scrum Master:</b> O Scrum Master procura assegurar que a equipe seja capaz se entreguer o que for planejado, além de assegurar que a equipe siga os rituais do Scrum. Para a disciplina, o Scrum Master será um cargo rotativo entre os membros da equipe de desenvolvimento e será definido ao inicio de cada Sprint.
 
-* <b>Product Owner:</b>É a pessoa a qual define os itens que compõem o Product Backlog. O product Owner nesse Projeto será uma posição exercida pelo integrante do Grupo <b>Pablo Diego<b/>.
+* <b>Product Owner:</b> É a pessoa a qual define os itens que compõem o Product Backlog. O product Owner nesse Projeto será uma posição exercida pelo integrante do Grupo <b>Pablo Diego<b/>.
 
-* <b>Scrum Team:</b> O Scrum Team é a equipe de desenvolvimento No contexto da disciplina o Scrum team será composto pelos membros do grupo do projeto.
-
-
-* <b>Sprint Plannig Meeting:</b> É a reunião onde estão presentes as partes interessadas no projeto onde são priorizadas as funcionalidade a serem entregues ao final da interessão. Para a disciplina as partes interessadas que participarão da reunião se resume ao time de desenvolvimento e o Product Owner.
-
-* <b>Sprint Backlog:</b> É a lista de tarefas que a equipe desenvolvimento se compromete a entregar até o final da Sprint, onde é tarefa do Scrum Master manter atualizado. Para a disciplina o Sprint Backlog irá se concentrar na ferramenta ZenHub e disponibilizada repositório do grupo.
+* <b>Scrum Team:</b> O Scrum Team é a equipe de desenvolvimento. No contexto da disciplina o Scrum Team será composto pelos membros do grupo do projeto.
 
 
-* <b>Sprint Retrospective:</b> O Sprint Retrospective ocorre ao final de um Sprint e serve para identificar o que funcionou bem, o que pode ser melhorado e que ações serão tomadas para melhorar. Para a disciplina será feito no fechamento da Sprint onde todos os membros da equipe de desenvolvimento deverão estar presente para resaltarem os pontos negativos e positivos que ocorreram.
+* <b>Sprint Plannig Meeting:</b> É a reunião onde estão presentes as partes interessadas no projeto onde são priorizadas as funcionalidade a serem entregues ao final da interação. Para a disciplina as partes interessadas que participarão da reunião se resume ao time de desenvolvimento e o Product Owner.
+
+* <b>Sprint Backlog:</b> É a lista de tarefas que a equipe desenvolvimento se compromete a entregar até o final da Sprint, onde é tarefa do Scrum Master manter atualizado. Para a disciplina, o Sprint Backlog irá se concentrar na ferramenta ZenHub e disponibilizada no repositório do grupo.
 
 
-* <b>Sprint Review Meeting:</b>Reunião realizada ao final de cada Sprint onde o Scrum Master mostra para a equipe de desenvolvimento os resultados alcançados, demonstrando as funcionalidade que foram entregue naquela interação. Para a disciplina Essa atividade será executada pelo Scrum Master ao qual foi definido ao inicio da Sprint concientizando a equipe de desenvolvimento do progresso do trabalho.
+* <b>Sprint Retrospective:</b> O Sprint Retrospective ocorre ao final de um Sprint e serve para identificar o que funcionou bem, o que pode ser melhorado e que ações serão tomadas para melhorar. Para a disciplina, será feito no fechamento da Sprint onde todos os membros da equipe de desenvolvimento deverão estar presentes para ressaltarem os pontos negativos e positivos que ocorreram.
 
 
-* <b>Daily Scrum:</b> São reunião realizadas diariamente entre os membros da equipe de desenvolvimento, Afim de conscientizar a equipe do que cada membro realizou no dia anterior. Para a disciplina essas reuniões serão realizadas presencialmente as segundas e sextas e de forma remota no outros dias.
+* <b>Sprint Review Meeting:</b> Reunião realizada ao final de cada Sprint onde o Scrum Master mostra para a equipe de desenvolvimento os resultados alcançados, demonstrando as funcionalidade que foram entregue naquela interação. Para a disciplina, essa atividade será executada pelo Scrum Master ao qual foi definido ao inicio da Sprint conscientizando a equipe de desenvolvimento do progresso do trabalho.
+
+
+* <b>Daily Scrum:</b> São reunião realizadas diariamente entre os membros da equipe de desenvolvimento, afim de conscientizar a equipe do que cada membro realizou no dia anterior. Para a disciplina, essas reuniões serão realizadas presencialmente as segundas e sextas e de forma remota no outros dias.
 
 
 
