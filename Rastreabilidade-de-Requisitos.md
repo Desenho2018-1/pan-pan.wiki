@@ -1,3 +1,8 @@
+# **Histórico de edição**
+|  Autor | Data  |   
+|---|---|
+| Josué Nascimento | 27/03 |
+
 # 1. Rastreabilidade
 
 Os requisitos são divididos de acordo com os três níveis definidos pelo processo: Portfólio, Programa e Time. É definido entre eles também uma rastreabilidade.
