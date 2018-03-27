@@ -62,6 +62,11 @@ Pode auxiliar em muitíssimos aspectos, dentre eles: identificação de processo
 
 A "convenção" adotada para desenhar rege que comecemos com um aspecto em foco, ou seja, no centro de uma página em branco, e acrescentemos posteriormente fatores, processos, aspectos, e outros mais que estejam relacionados a "problemática" inicial.
 
+## 1.6 NFR FrameWork
+
+O **NRF** é um framework para modelagem de **requisitos não-funcionais**, sendo que esses são explicitamente representados como metas a serem obtidas. As metas são normalmente representadas por gráficos _SIG_ (_Softgoal Interdependency Graph_).
+
+Através do modelo é possível identificar relacionamentos e conflitos entre os requisitos que, inicialmente, não eram observados. O modelo permite decompor os requisitos não-funcionais ao nível operacional, para garantir que as necessidades descritas pelos _stakeholders_ estão sendo realmente atendidas, e também como o cumprimento de determinado requisito impacta no outro.
 
 # 2. Tipos de Requisitos
 
