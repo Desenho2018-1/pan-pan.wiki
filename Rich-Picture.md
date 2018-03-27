@@ -7,12 +7,6 @@
 |Josué Nascimento|27/03|
 
 
-### Pré-Rastreabilidade
-
-_Aqui descreveremos a forma de trabalho adotada pelo time_
-
-Com relação ao _RichPicture_, escolhemos como melhor estratégia inicialmente dividirmos o trabalho em partes e paralelizar o processo de construção do modelo para que obtivéssemos pontos de vista totalmente independentes e variados.
-
 ### Resultados
 
 **Abaixo as soluções desenvolvidas pelo time:**
