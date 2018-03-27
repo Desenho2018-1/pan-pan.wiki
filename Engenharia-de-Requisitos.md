@@ -35,10 +35,10 @@ A Prototipação é uma técnica de elicitação de requisitos comumente utiliza
 
 Essa técnica consiste em dois tipos <b>Descartável</b> e <b>Evolutiva</b>.
 
-<b>Prototipação Evolutiva:</b> O protótipo é incrementado ao longo do projeto, na medida em que o projeto evolui, o prototipo acompanha a evolução
+<b>Prototipação Evolutiva:</b> O protótipo é incrementado ao longo do projeto, na medida em que o projeto evolui, o prototipo acompanha a evolução.
 
 <b>Prototipação Descartável:</b> É descartáveis são criados com a função de ilustrar para os usuários e/ou clientes do sistema o que o analista entendeu sobre os requisitos que deverão ser contemplados no
-produto
+produto.
 
 ## 1.4 Moscow
 
