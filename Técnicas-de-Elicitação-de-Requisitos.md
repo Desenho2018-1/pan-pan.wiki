@@ -56,8 +56,9 @@ _Brainstorming_ é uma dinâmica em grupo, usada em várias empresas, start-ups,
 
 Se utilizando desta técnica, além de utilizarmos para alinhamento da equipe em relação as funcionalidade que irão compor o sistema, foi realizado um _brainstorming_ em duas etapas.
 
-Primeiramente  todos os membros presentes durante a sessão deram sugestões sobre possíveis funcionalidades para compor o sistema e em um segundo momento procuramos priorizar as funcionalidades com o que é considerado de maior relevância ,
-selecionando as que farão parte do sistema e serão implementadas.
+Primeiramente  todos os membros presentes durante a sessão dão sugestões sobre possíveis funcionalidades para compor o sistema e em um segundo momento procuramos priorizar as funcionalidades com o que é considerado de maior relevância, selecionando as que farão parte do sistema e serão implementadas.
+
+Os resultados do brainstorn realizados pelo grupo podem ser encontrados [aqui]()
 
 ### 2.1 Geração de Ideias
 
