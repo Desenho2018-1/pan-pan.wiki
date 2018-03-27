@@ -5,7 +5,7 @@
 * [Configuração de Software e Políticas de Repositório](https://github.com/Desenho2018-1/pan-pan/wiki/Configura%C3%A7%C3%A3o-de-Software-e-Pol%C3%ADticas-do-Reposit%C3%B3rio)   
 * [Cronograma](https://github.com/Desenho2018-1/pan-pan/wiki/Cronograma)  
 * [Engenharia de Requisitos](https://github.com/Desenho2018-1/pan-pan/wiki/Engenharia-de-Requisitos)
-  * [Elicitação](https://github.com/Desenho2018-1/pan-pan/wiki/Elicitação-dos-Requisitos)
+  * [Tecnicas de Elicitação](https://github.com/Desenho2018-1/pan-pan/wiki/T%C3%A9cnicas-de-Elicita%C3%A7%C3%A3o-de-Requisitos)
     * [5W1H](https://github.com/Desenho2018-1/pan-panis/wiki/5W1H)
     * [NFR](https://github.com/Desenho2018-1/pan-pan/wiki/NFR)
     * [Rich Picture](https://github.com/Desenho2018-1/pan-pan/wiki/Rich-Picture)
