@@ -70,11 +70,9 @@ Através do modelo é possível identificar relacionamentos e conflitos entre os
 
 # 2. Referencial teórico
 
-- YOUSUF, M.; ASGER, M. Comparisson of various requirements elicitation techniques.
-2015.
-- IEEE. Swebok v.3. 2004.
+- YOUSUF, M.; ASGER, M. Comparisson of various requirements elicitation techniques. 2015.
 
-- SCALED AGILE. SAFe® 4.0 Introduction Overview of the Scaled Agile Framework® for Lean Software and Systems Engineering​. A Scaled Agile, Inc. White Paper July, 2018.
+- IEEE. Swebok v.3. 2004. 
 
 - PONTES, H. L. J; et al. (2005). Melhoria no sistema produtivo de uma fábrica de café:
 estudo de caso. In Simpósio de Engenharia de Produção, 12, Bauru. Anais... São Paulo:
