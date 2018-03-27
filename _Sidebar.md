@@ -9,6 +9,7 @@
     * [5W1H](https://github.com/Desenho2018-1/pan-panis/wiki/5W1H)
     * [NFR](https://github.com/Desenho2018-1/pan-pan/wiki/NFR)
     * [Rich Picture](https://github.com/Desenho2018-1/pan-pan/wiki/Rich-Picture)
+    * [Rastreabilidade](https://github.com/Desenho2018-1/pan-pan/wiki/Rastreabilidade-de-Requisitos) 
   * [Requisitos do Projeto](https://github.com/Desenho2018-1/pan-pan/wiki/Requisitos-do-Projeto)
 * [Processo de Qualidade](https://github.com/Desenho2018-1/pan-pan/wiki/Processo-de-Qualidade)
    * [Medição e Análise](https://github.com/Desenho2018-1/pan-pan/wiki/Medi%C3%A7%C3%A3o-An%C3%A1lise)
