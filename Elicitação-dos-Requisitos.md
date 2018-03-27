@@ -9,6 +9,9 @@
 | Álax Alves | 19/03 |
 | Álax Alves | 22/03 |
 | Álax Alves | 26/03 |
+| Roger Lenke | 26/03 |
+| Josué Nascimento | 26/03 |
+| Rodrigo Oliveira | 26/03 |
 
 ## Mas o que é Elicitação?
 
@@ -71,24 +74,14 @@ MoSCoW é uma técnica de priorização de requisitos muito conhecida na qual se
 
 O grupo escolheu a técnica pelo fato de ser simples, de fácil compreensão e de boa usabilidade, sendo que foi considerado que as vantagens da técnica são interessantes para o objetivo de priorização perseguido.  
 
-# TODO: TERMINAR ESSE MOSCOW
-
 |Prioridade|Id|Descrição|Comentários|Valor do Negócio|
 |----------|:-----:|:-----:|:-----:|:-----:|
-|Alta|1|**Como** um usuário do Pan Pan! **gostaria** de cadastrar membros **para** manter registro dos integrantes.|Funcionalidade indispensável, pois os usuários precisam ser capazes de organizar seus registros.|Must Have|
-
-Tendo sido aplicada a técnica MoSCoW, obtivemos a seguinte lista que possui as funcionalidades consideradas mais essenciais ao sistema.
-
-* Cadastrar membros<br/>
-* Área mínima para cadastro sem estar afiliado a uma banda<br/>
-* Cadastrar banda<br/>
-* Separar repertório (_setlist_)<br/>
-* Gerenciar membros da banda<br/>
-* Agendar ensaios (calendário)<br/>
-* Gerenciar evento<br/>
-* Disponibilizar documentos (cifras/letras/áudios)<br/>
-* Quadro de anotações/lembretes<br/>
-* Notificar usuários (_feed_)<br/>
+|Alta|1|[Manter Usuário](#manter-usuario)|Funcionalidade indispensável, pois os usuários precisam ser capazes de se registrar, alterar seus próprios dados e visualizar os dados de outros usuários, além de poder se autenticar para usufruir das outras funcionalidades do site.|Must Have|
+|Alta|2|[Manter Banda](#manter-banda)|Funcionalidade indispensável, pois os usuários precisam cadastrar suas próprias bandas para poder gerenciá-las.|Must Have|
+|Alta|3|[Manter Documentos Relevantes Para Banda](#manter-documentos)|Funcionalidade indispensável. O ato de compartilhar e gerenciar cifras, letras e músicas da banda é essencial para o sistema e para o controle da banda.|
+|Média|4|[Manter Ensaio](#manter-ensaio)|Funcionalidade importante. O gerenciamento de ensaios e eventos da banda no geral agrega um valor considerável ao sistema, sendo de extrema importância para o gerenciamento da banda.|
+|Média|5|[Manter Setlist](#manter-setlist)|Funcionalidade importante. O gerenciamento das setlists nos eventos que a banda irá participar agrega um valor considerável ao sistema, sendo extremamente importante para o gerenciamento da banda como um todo|
+|Baixa|6|[Notificar usuários](#notificar-usuarios)|Funcionalidade não tão relevante, que seria interessante para os usuários do sistema, porém não é vital para o funcionamento deste.|
 
 ## 2. Diagrama de Causa e Efeito
 
@@ -103,3 +96,10 @@ causas interagem entre si.
 
 GUNDA, S. G. Requirements engineering: Elicitation techniques. Trollhättan, Suécia,
 p. 38, 2008.
+
+[manter-usuario]:https://github.com/Desenho2018-1/pan-pan/wiki/Requisitos-do-Projeto#feature-17---manter-usu%C3%A1rios
+[manter-banda]:https://github.com/Desenho2018-1/pan-pan/wiki/Requisitos-do-Projeto#feature-12---manter-banda
+[manter-documentos]:https://github.com/Desenho2018-1/pan-pan/wiki/Requisitos-do-Projeto#feature-15---manter-documentos-relevantes-para-banda
+[manter-ensaio]:https://github.com/Desenho2018-1/pan-pan/wiki/Requisitos-do-Projeto#feature-14---manter-ensaio
+[manter-setlist]:https://github.com/Desenho2018-1/pan-pan/wiki/Requisitos-do-Projeto#feature-13---manter-setlist
+[notificar-usuarios]:https://github.com/Desenho2018-1/pan-pan/wiki/Requisitos-do-Projeto#feature-17---manter-usu%C3%A1rios
