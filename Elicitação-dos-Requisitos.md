@@ -81,7 +81,7 @@ causas interagem entre si.
 [[images/fishbone.jpg]]
 
 
-##4. MoSCoW - Priorização
+## 4. MoSCoW - Priorização
 
 
 |Prioridade|Id|Descrição|Comentários|Valor do Negócio|
