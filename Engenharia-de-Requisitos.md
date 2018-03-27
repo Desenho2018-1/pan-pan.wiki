@@ -44,6 +44,9 @@ produto
 
 MoSCoW é uma técnica de priorização de requisitos muito conhecida na qual se elabora uma tabela capaz de mostrar quais requisitos são prioritários e o por quê. Nessa técnica cada item verificado é atribuído a uma das letras M, S, C ou W, de modo que, a letra M vem da palavra *Must*(Deve ter), S vem de *Should*(Deveria ter), C representa *Could*(Poderia ter) e W que vem de *Want*(Interessante ter). Os requisitos atribuídos a M são os mais prioritários da aplicação, seguidos pelos atribuídos a S, C e por último, de prioridade muito baixa, os requisitos de W.
  
+|Prioridade|Id|Descrição|Comentários|Valor do Negócio|
+ |----------|:-----:|:-----:|:-----:|:-----:|
+ |Alta|1|**Como** um usuário do Pan Pan! **gostaria** de cadastrar membros **para** manter registro dos integrantes.|Funcionalidade indispensável, pois os usuários precisam ser capazes de organizar seus registros.|Must Have|
 
 # 2. Tipos de Requisitos
 
