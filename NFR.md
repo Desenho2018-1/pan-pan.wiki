@@ -25,8 +25,8 @@ Abaixo as versões desenvolvidas:
 [Clique para ampliar a imagem](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/nfr_framework.jpeg)
 
 #  Legenda:<br/>
-* [[images/nuvenzinha.png]]: Requisitos não funcionais.<br/>
-* [[images/nuvenzinha_negrito.png]]: Forma concreta para viabilizar ou não o requisito não funcional(funcionalidade)<br/>
+![nuvem](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/nuvenzinha.png)    Requisitos não funcionais.<br/>
+![nuvem_negrito](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/nuvenzinha_negrito.png) Forma concreta para viabilizar ou não o requisito não funcional(funcionalidade)<br/>
 
 ## Referências
 
