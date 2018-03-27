@@ -5,6 +5,7 @@
 | Fabíola Fleury | 24/03 |
 |Josué Nascimento |25/03|
 |Josué Nascimento |26/03|
+|Rodrigo Oliveira |26/03|
 
 # Introdução
 
@@ -58,6 +59,7 @@ Scrum é uma metodologia ágil utilzada para gestão de projetos de software, pa
 O Scaled Agile Framework (SAFe®) ajuda as empresas a enfrentar os desafios significativos de desenvolvimento e fornecimento de software e sistemas de classe corporativa no menor lead time sustentável. É uma base de conhecimento on-line, livremente revelada, de padrões de sucesso comprovados, para pessoas que estão construindo os softwares e sistemas mais importantes do mundo. O SAFe sincroniza o alinhamento, a colaboração e a entrega para várias equipes ágeis. Escalável e configurável, o SAFe permite que cada organização o adapte às suas próprias necessidades de negócios.(Safe)
 
 * <b>RoadMap:</b> É um cronograma baseado nas features do projeto, onde se é possivel mapear o tempo de execução de cada featura levando em consideração a duração do projeto. Na disciplna utilizaremos a o RoadMap para gerencia o projeto com base nas feature em função do tempo do projeto.
+* <b>Níveis de Requisito:</b> Utilizaremos os níveis de requisito apresentados pelo SAFe (Épico -> Feature -> História), para uma melhor rastreabilidade e consequentemente um melhor gerenciamento dos requisitos do projeto.
 
 # Kanban
 
