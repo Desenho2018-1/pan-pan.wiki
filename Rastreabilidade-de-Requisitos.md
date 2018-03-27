@@ -2,7 +2,7 @@
 
 Os requisitos são divididos de acordo com os três níveis definidos pelo processo: Portfólio, Programa e Time. É definido entre eles também uma rastreabilidade.
 
-###1.1 Habilitadores (Hxx00)
+### 1.1 Habilitadores (Hxx00)
 
 Os habilitadores existem nos três níveis, também conhecidos como requisitos não-funcionais, são responsáveis por habilitar e dar suporte para o negócio. Serão a depender dos níveis em que se encontram, por exemplo:
 
