@@ -10,7 +10,7 @@
     * [NFR](https://github.com/Desenho2018-1/pan-pan/wiki/NFR)
     * [Rich Picture](https://github.com/Desenho2018-1/pan-pan/wiki/Rich-Picture)
   * [Requisitos do Projeto](https://github.com/Desenho2018-1/pan-pan/wiki/Requisitos-do-Projeto)
-* [Qualidade](https://github.com/Desenho2018-1/pan-pan/wiki/Qualidade)
+* [Processo de Qualidade](https://github.com/Desenho2018-1/pan-pan/wiki/Processo-de-Qualidade)
    * [Medição e Análise](https://github.com/Desenho2018-1/pan-pan/wiki/Medi%C3%A7%C3%A3o-An%C3%A1lise)
 * [Documento de Arquitetura]()
 * [Modelagem do Sistema]()
