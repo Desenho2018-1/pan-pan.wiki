@@ -12,6 +12,7 @@
 | Roger Lenke | 26/03 |
 | Josué Nascimento | 26/03 |
 | Rodrigo Oliveira | 26/03 |
+| Josué Nascimento | 27/03 |
 
 ## Mas o que é Elicitação?
 
@@ -29,16 +30,20 @@ Tomando como base a importância da Elicitação de Requisitos descrita no tópi
 
 # Resultados
 
-## 1. Sessão de Brainstorm
+## 1. 5W1
+O 5W1H pode ser encontrado no seguinte tópico(https://github.com/Desenho2018-1/pan-pan/wiki/5W1H) 
+
+
+## 2. Sessão de Brainstorm
 
 _Brainstorming_ é uma dinâmica em grupo, usada em várias empresas, start-ups, projetos e etc como uma técnica para resolver problemas específicos, para desenvolver novas ideias ou projetos, para juntar informação e para estimular o pensamento criativo. É um processo bastante comum realizado em sessões, onde um grupo de pessoas se reúne e expressa seus pensamentos e ideias para que possam chegar a um consenso ou até mesmo novos conceitos, gerando ideias inovadoras.
 
 Se utilizando desta técnica, além de utilizarmos para alinhamento da equipe em relação as funcionalidade que irão compor o sistema, foi realizado um _brainstorming_ em duas etapas.
 
-Primeiramente  todos os membros presentes durante a sessão deram sugestões sobre possíveis funcionalidades para compor o sistema e em um segundo momento procuramos priorizar as funcionalidades com o que é considerado de maior relevancia ,
+Primeiramente  todos os membros presentes durante a sessão deram sugestões sobre possíveis funcionalidades para compor o sistema e em um segundo momento procuramos priorizar as funcionalidades com o que é considerado de maior relevância ,
 selecionando as que farão parte do sistema e serão implementadas.
 
-### 1.1 Geração de Ideias
+### 2.1 Geração de Ideias
 
 As seguintes funcionalidades foram abordadas durante a geração de ideias:
 
@@ -66,13 +71,18 @@ As seguintes funcionalidades foram abordadas durante a geração de ideias:
 * Catálogo de instrumentos da banda<br/>
 * Gerenciamento do evento<br/>
 
-### 1.2 Busca da solução
+## 3. Diagrama de Causa e Efeito
 
-#### MoSCoW - Priorização
+Com a finalidade de traçar os sub-problemas e que levam a raiz do problema, elaborou-se um Diagrama
+de Causa e Efeito (Fishbone). Trata-se de uma ferramenta que permite a identificação e análise das potenciais causas de variação do
+processo ou da ocorrência de um fenômeno, bem assim como da forma como essas
+causas interagem entre si.
 
-MoSCoW é uma técnica de priorização de requisitos muito conhecida na qual se elabora uma tabela capaz de mostrar quais requisitos são prioritários e o por quê. Nessa técnica cada item verificado é atribuído a uma das letras M, S, C ou W, de modo que, a letra M vem da palavra *Must*(Deve ter), S vem de *Should*(Deveria ter), C representa *Could*(Poderia ter) e W que vem de *Want*(Interessante ter). Os requisitos atribuídos a M são os mais prioritários da aplicação, seguidos pelos atribuídos a S, C e por último, de prioridade muito baixa, os requisitos de W.
+[[images/fishbone.jpg]]
 
-O grupo escolheu a técnica pelo fato de ser simples, de fácil compreensão e de boa usabilidade, sendo que foi considerado que as vantagens da técnica são interessantes para o objetivo de priorização perseguido.  
+
+##4. MoSCoW - Priorização
+
 
 |Prioridade|Id|Descrição|Comentários|Valor do Negócio|
 |----------|:-----:|:-----:|:-----:|:-----:|
@@ -83,14 +93,6 @@ O grupo escolheu a técnica pelo fato de ser simples, de fácil compreensão e d
 |Média|5|[Manter Setlist][manter-setlist]|Funcionalidade importante. O gerenciamento das setlists nos eventos que a banda irá participar agrega um valor considerável ao sistema, sendo extremamente importante para o gerenciamento da banda como um todo.|Should Have|
 |Baixa|6|[Notificar usuários][notificar-usuarios]|Funcionalidade não tão relevante, que seria interessante para os usuários do sistema, porém não é vital para o funcionamento deste.|Want|
 
-## 2. Diagrama de Causa e Efeito
-
-Com a finalidade de traçar os sub-problemas e que levam a raiz do problema, elaborou-se um Diagrama
-de Causa e Efeito (Fishbone). Trata-se de uma ferramenta que permite a identificação e análise das potenciais causas de variação do
-processo ou da ocorrência de um fenômeno, bem assim como da forma como essas
-causas interagem entre si.
-
-[[images/fishbone.jpg]]
 
 ## 3. Referencial Teórico
 
