@@ -63,13 +63,13 @@ O Scaled Agile Framework (SAFe®) ajuda as empresas a enfrentar os desafios sign
 
 # Kanban
 
-O Kanban é um estrutura popurlamente usada em desenvolvimento  de software ágil onde os intens do trabalho são representados visualmente em um quadro, quadro esse conhecido com quadro Kanban, quadro que é dividido em comumente em 3 colunas  To-Do, Doing e Done, onde cada uma das colunas representa um estado da atividade durante a elaboração, essas atividade são descritas em em cartões (cartões Kanban), nos cartões são designados o que deve ser feito na atividade e quem é o responsavel por executar essa atividade, Para a discipina utizaremos tanto o Quadro Kanban quanto os cartões para organização das ativadade e mapeamento de quem está as executando.
-Os cartões Kanban serão as Issue utilizadas no ZenHub, cartões  deverão ter as seguintes informações:
+O Kanban é um estrutura popurlamente usada em desenvolvimento de software ágil, onde os itens do trabalho são representados visualmente em um quadro, conhecido com quadro Kanban. Este quadro que é dividido em comumente em 3 colunas  To-Do, Doing e Done, onde cada uma das colunas representa um estado da atividade durante a elaboração, essas atividade são descritas em cartões (cartões Kanban), nos cartões são designados o que deve ser feito na atividade e quem é o responsável por executar essa atividade. Para a disciplina utilizaremos tanto o Quadro Kanban, quanto os cartões para organização das atividades e mapeamento de quem está as executando.
+Os cartões Kanban serão as Issue utilizadas no ZenHub e deverão ter as seguintes informações:
 
-* Nome e numero da história de usuário.
+* Nome.
 * Caso seja algo referente a documentação deve ter o nome do documento referido no titulo.
 * O membro(s) a qual a atividade foi designado.
-* Os criterios para ela ser considerada finalizada.
+* Os critérios para ela ser considerada finalizada.
 * Tags existentes no ZenHub para identificar do que se trata a atividade.
 
 O quadro kanban estara disponivel no ZenHub onde todos os membros da equipe de desenvolvimento terão acesso. O nosso quadro kanban será composto pelas seguintes colunas To-do, Doing, Review e Done.
