@@ -1,6 +1,8 @@
 # **Histórico de edição**
 |  Autor | Data  |   
 |---|---|
+|Fabíola Fleury	|15/03|
+|Fabíola Fleury	|17/03|
 | Josué Nascimento | 27/03 |
 
 # 1. Rastreabilidade
