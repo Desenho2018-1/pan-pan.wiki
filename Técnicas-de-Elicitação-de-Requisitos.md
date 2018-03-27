@@ -47,7 +47,7 @@ Esta técnica é utilizada para auxiliar na identificação de requisitos, plane
 - <b><i>HOW:</i></b> Como serão realizadas as etapas / tarefas?
 
 
-O 5W1H pode ser encontrado no seguinte [tópico](https://github.com/Desenho2018-1/pan-pan/wiki/5W1H)
+O 5W1H realizado pode ser encontrado no seguinte [tópico](https://github.com/Desenho2018-1/pan-pan/wiki/5W1H)
 
 
 ## 2. Sessão de Brainstorm
