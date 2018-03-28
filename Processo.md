@@ -4,6 +4,7 @@
 | Fabíola Fleury | 15/03 |
 | Fabíola Fleury | 19/03 |
 | Roger Lenke | 25/03 |
+| Roger Lenke | 27/03 |
 
 ## 1. Introdução
 
@@ -22,7 +23,7 @@ No projeto **Pan Pan**, esse processo base foi adaptado para incluir a fase de *
 
 A imagem abaixo descreve o processo geral, mostrando os subprocessos que o compõem. É importante lembrar que essas fases são iterativas, e alterações nos artefatos produzidos pelas atividades podem ser feitas conforme o necessário.
 
-[[images/processo-pan-pan.png]]
+[[images/processo-pan-pan-2.png]]
 
 [Clique aqui para abrir uma versão ampliada do processo](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/processo-pan-pan.png)
 
@@ -33,6 +34,9 @@ A fase de pré planejamento é responsável por descrever qual é o objetivo de 
 A imagem abaixo descreve qual será este processo. As atividades do mesmo serão descritas nos tópicos abaixo.
 
 [[images/processo-pre-planejamento.png]]
+
+[Clique aqui para abrir uma versão ampliada do subprocesso](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/processo-pre-planejamento.png)
+
 
 #### 2.2.1 Subprocesso Planejar Gerenciamento
 
@@ -91,5 +95,7 @@ Abaixo segue a descrição de cada atividade.
 |:--:|:--:|:--:|:--:|
 |Desenvolver e testar história de usuário|Sprint Backlog|--|A atividade de desenvolver e testar a história de usuário é a atividade que explicita o desenvolvimento de uma história de usuário em código. O ato de testar essa funcionalidade se refere ao **teste unitário**, que é parte integral do desenvolvimento no projeto Pan-Pan.|
 |Atualizar Artefatos de arquitetura|Diagrama de Caso de Uso, Diagrama de Classes|--|Esta atividade tem como objetivo indicar em que parte do processo os documentos de arquitetura (Diagrama de Caso de Uso e Diagrama de Classes) serão atualizados. Neste ponto, as histórias desenvolvidas e testadas terão criado modificações nas classes do projeto e, possívelmente, novos fluxos na feature, e é responsabilidade do desenvolvedor que fez as histórias criar uma nova versão dos artefatos de acordo com estas modificações.|
+|Retrospectiva da Sprint|--|--|A retrospectiva da sprint é um ritual do [Scrum][scrum] que permite com que a equipe reflita sobre quais foram os pontos fortes e quais foram os pontos fracos da sprint que passou. Esse ritual é útil porque permite com que a equipe busque sempre melhorar a cada iteração.|
+|Revisão da Sprint|--|--|A revisão da sprint é um ritual do [Scrum][scrum] que visa expor todas as funcionalidades e histórias de usuário que foram desenvolvidas naquela iteração, para todos os membros da equipe.|
 
-
+[scrum]:https://github.com/Desenho2018-1/pan-pan/wiki/Metodologia-Utilizada#scrum

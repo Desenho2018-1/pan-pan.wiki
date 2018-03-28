@@ -5,6 +5,8 @@
 | Fabíola Fleury | 19/03 |
 | Matheus Joranhezon | 26/03 |
 | Roger Lenke | 26/03 |
+| Álax Alves | 26/03 |
+| Roger Lenke | 28/03 |
 
 # Épico 01 - Gerenciamento da banda
 
@@ -59,9 +61,27 @@ Critério de aceitação:
 Critério de aceitação
 - Criação de uma conta de usuário;
 - Alteração de uma conta de usuário;
-- Exclusão de uma conta de usuário;
+- Desativação de uma conta de usuário;
 - Visualizar uma conta de usuário
 
 
+## 2. MoSCoW
 
+Para priorização das <i>Features</i> dentro do projeto utilizamos o Moscow. O funcionamento desta técnica pode ser encontrado no [Documento de Engenharia de Requisitos][doc-requisitos]
 
+|Prioridade|Id|Descrição|Comentários|Valor do Negócio|
+|----------|:-----:|:-----:|:-----:|:-----:|
+|Alta|1|[Manter Usuário][manter-usuario]|Funcionalidade indispensável, pois os usuários precisam ser capazes de se registrar, alterar seus próprios dados e visualizar os dados de outros usuários, além de poder se autenticar para usufruir das outras funcionalidades do site.|Must Have|
+|Alta|2|[Manter Banda][manter-banda]|Funcionalidade indispensável, pois os usuários precisam cadastrar suas próprias bandas para poder gerenciá-las.|Must Have|
+|Alta|3|[Manter Documentos Relevantes Para Banda][manter-documentos]|Funcionalidade indispensável. O ato de compartilhar e gerenciar cifras, letras e músicas da banda é essencial para o sistema e para o controle da banda.|Must Have|
+|Média|4|[Manter Ensaio][manter-ensaio]|Funcionalidade importante. O gerenciamento de ensaios e eventos da banda no geral agrega um valor considerável ao sistema, sendo de extrema importância para o gerenciamento da banda.|Should Have|
+|Média|5|[Manter Setlist][manter-setlist]|Funcionalidade importante. O gerenciamento das setlists nos eventos que a banda irá participar agrega um valor considerável ao sistema, sendo extremamente importante para o gerenciamento da banda como um todo.|Should Have|
+|Baixa|6|[Notificar usuários][notificar-usuarios]|Funcionalidade não tão relevante, que seria interessante para os usuários do sistema, porém não é vital para o funcionamento deste.|Want|
+
+[doc-requisitos]:https://github.com/Desenho2018-1/pan-pan/wiki/Engenharia-de-Requisitos#14-moscow
+[manter-usuario]: https://github.com/Desenho2018-1/pan-pan/wiki/Requisitos-do-Projeto#feature-17---manter-usu%C3%A1rios
+[manter-banda]:https://github.com/Desenho2018-1/pan-pan/wiki/Requisitos-do-Projeto#feature-12---manter-banda
+[manter-documentos]:https://github.com/Desenho2018-1/pan-pan/wiki/Requisitos-do-Projeto#feature-15---manter-documentos-relevantes-para-banda
+[manter-ensaio]:https://github.com/Desenho2018-1/pan-pan/wiki/Requisitos-do-Projeto#feature-14---manter-ensaio
+[manter-setlist]:https://github.com/Desenho2018-1/pan-pan/wiki/Requisitos-do-Projeto#feature-13---manter-setlist
+[notificar-usuarios]:https://github.com/Desenho2018-1/pan-pan/wiki/Requisitos-do-Projeto#feature-17---manter-usu%C3%A1rios
