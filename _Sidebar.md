@@ -4,12 +4,13 @@
 * [Plano de Riscos](https://github.com/Desenho2018-1/pan-pan/wiki/Plano-de-Riscos)
 * [Configuração de Software e Políticas de Repositório](https://github.com/Desenho2018-1/pan-pan/wiki/Configura%C3%A7%C3%A3o-de-Software-e-Pol%C3%ADticas-do-Reposit%C3%B3rio)   
 * [Engenharia de Requisitos](https://github.com/Desenho2018-1/pan-pan/wiki/Engenharia-de-Requisitos)
-  * [Elicitação](https://github.com/Desenho2018-1/pan-pan/wiki/T%C3%A9cnicas-de-Elicita%C3%A7%C3%A3o-de-Requisitos)
-    * [5W1H](https://github.com/Desenho2018-1/pan-panis/wiki/5W1H)
-    * [NFR](https://github.com/Desenho2018-1/pan-pan/wiki/NFR)
-    * [Rich Picture](https://github.com/Desenho2018-1/pan-pan/wiki/Rich-Picture)
-    * [Rastreabilidade](https://github.com/Desenho2018-1/pan-pan/wiki/Rastreabilidade-de-Requisitos) 
-  * [Requisitos do Projeto](https://github.com/Desenho2018-1/pan-pan/wiki/Requisitos-do-Projeto)
+  * [5W1H](https://github.com/Desenho2018-1/pan-panis/wiki/5W1H)  
+  * [Brainstorm][brainstorm]
+  * [Diagrama de Causa e Efeito][causa-e-efeito]
+  * [NFR](https://github.com/Desenho2018-1/pan-pan/wiki/NFR)
+  * [Rich Picture](https://github.com/Desenho2018-1/pan-pan/wiki/Rich-Picture)
+* [Requisitos do Projeto](https://github.com/Desenho2018-1/pan-pan/wiki/Requisitos-do-Projeto)  
+* [Rastreabilidade](https://github.com/Desenho2018-1/pan-pan/wiki/Rastreabilidade-de-Requisitos) 
 * [Processo de Qualidade](https://github.com/Desenho2018-1/pan-pan/wiki/Processo-de-Qualidade)
    * [Medição e Análise](https://github.com/Desenho2018-1/pan-pan/wiki/Medi%C3%A7%C3%A3o-An%C3%A1lise)
 * [Documento de Arquitetura]()
@@ -23,3 +24,7 @@
 * [Proposta]()
 * [Especificação]()
 * [Manual de Utilização]()
+
+
+[brainstorm]:https://github.com/Desenho2018-1/pan-pan/wiki/Brainstorm
+[causa-e-efeito]:https://github.com/Desenho2018-1/pan-pan/wiki/Diagrama-de-Causa-e-Efeito
