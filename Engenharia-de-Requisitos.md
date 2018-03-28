@@ -111,9 +111,9 @@ BABOK®
 
 - LISBOA, M. ; Godoy L. Aplicação do Método 5w2h No processo Produtivo do Produto: A Joia
 
-[brainstorm]:
-[5w1h]:
+[brainstorm]:https://github.com/Desenho2018-1/pan-pan/wiki/Brainstorm
+[5w1h]:https://github.com/Desenho2018-1/pan-panis/wiki/5W1H
 [prototipo]:
 [doc-requisitos]:
-[rich-picture]:
-[nfr]:
+[rich-picture]:https://github.com/Desenho2018-1/pan-pan/wiki/Rich-Picture
+[nfr]:https://github.com/Desenho2018-1/pan-pan/wiki/NFR
