@@ -104,8 +104,13 @@ Para priorização das <i>Features<i/> dentro do projeto utilizamos o MoSCoW, pa
 |Média|5|[Manter Setlist][manter-setlist]|Funcionalidade importante. O gerenciamento das setlists nos eventos que a banda irá participar agrega um valor considerável ao sistema, sendo extremamente importante para o gerenciamento da banda como um todo.|Should Have|
 |Baixa|6|[Notificar usuários][notificar-usuarios]|Funcionalidade não tão relevante, que seria interessante para os usuários do sistema, porém não é vital para o funcionamento deste.|Want|
 
+## 5. NFR 
 
-## 5. Referencial Teórico
+O NFR elaborado pode ser acessado [aqui](https://github.com/Desenho2018-1/pan-pan/wiki/NFR)
+
+Para gerência
+
+## 6. Referencial Teórico
 
 GUNDA, S. G. Requirements engineering: Elicitation techniques. Trollhättan, Suécia,
 p. 38, 2008.
