@@ -6,6 +6,7 @@
 |24/03|Pablo Diego|
 |25/03|Pablo Diego|
 |26/03|Álax Alves|
+|27/03|Roger Lenke|
 
 ## 1. Introdução
 Neste documento, será descrito o planejamento dos principais itens relevantes em relação a Gerência de Configuração do Projeto. Objetiva-se por meio deste, definir as Políticas de Configuração do projeto, que serão utilizadas ao longo do desenvolvimento e manutenção do mesmo. 
@@ -74,7 +75,46 @@ Seguindo o padrão para as branchs de correção de algum defeito ou configuraç
 O repositório de documentação é encontrado na [wiki](https://github.com/Desenho2018-1/pan-pan/wiki) do projeto. Seu objetivo é armazenar a documentação proveniente do projeto, bem como, as práticas adotadas pela equipe de desenvolvimento. Este repositório segue especificações semelhantes ao repositório de código. Os commits devem seguir o mesmo padrão. Porém, os documentos devem ser mantidos na branch master e não há instruções a respeito da criações de novas branches.
 
 ## 7. Monitoramento e controle
-Todas as normas e padrões descritos neste documento são monitorados pela equipe de desenvolvimento e esta é reponsável pela organização e ordem do repositório. Sendo assim, possui o poder de veto e exclusão de itens fora das especificações. A equipe também se compromente a ajudar e orientar a todos que desejem contribuir. Dúvidas ou sugestões, devem ser encaminhada aos gestores do projeto.
+O monitoramento e o controle de todas as atividades do projeto será feito somente pelo repositório do github. O processo abaixo exemplifica como é feito esse controle. Segue também uma descrição de suas atividades.
+
+[[images/activity-control.png]]
+
+## 7.1 Atividades do processo
+
+### 7.1.1 Definir milestone
+
+O planejamento do Projeto **Pan Pan** será realizado por **milestones**. Uma milestone é um marco no ciclo de vida de um projeto. Ela indica em qual ponto no projeto haverá uma mudança de fase, uma grande entrega, ou outro evento importante.
+
+Neste projeto, as **milestones** são definidas de acordo com o [Plano de Ensino da Disciplina de Arquitetura e Desenho de Softwaare](). Novas milestones podem ser criadas de acordo com mudanças neste plano de ensino, ou de acordo com novas demandas da equipe.
+
+### 7.1.2 Definir atividades da milestone
+
+Esta atividade tem como objetivo escolher quais serão as atividades que vão ser realizadas no prazo de uma milestone. A escolha destas atividades se dará com a **demanda de artefatos** ou de acordo com o **product backlog**.
+
+A **demanda de artefatos** está mais ligada a fase de planejamento de um projeto. Ela descreve quais são os artefatos exigidos pelo [Plano de Ensino](), ou artefatos que a equipe de projeto acha necessário ter. Um **artefato** é um conjunto de informações auto-descritivas e concretas que auxiliam a um gerente de projeto a gerenciar esse mesmo projeto ([Nigam & Caswell, 2003](https://dl.acm.org/citation.cfm?id=1014805)). Exemplos de artefatos são os planos de gerenciamento, o documento de requisitos, ou mesmo este cronograma.
+
+O **product backlog** é o conjunto de histórias de usuário, ou funcionalidades, que serão realizadas no prazo de uma milestone. Mais informações sobre o **product backlog** podem ser encontradas em []().
+
+### 7.1.3 Priorizar atividades da milestone
+
+As atividades da milestone devem ser priorizadas, de maneira que sempre sejam considerados dois aspectos no momento de decidir qual atividade será realizada primeiro:
+
+1. Essa atividade é importante para o cliente do projeto?
+2. Essa atividade é importante para a equipe do projeto?
+
+As atividades que agregarem mais valor para o cliente do projeto serão alocadas prioritariamente em relação às atividades que são mais importantes para a equipe. É importante saber que **está estrutura de priorização pode mudar de acordo com a dependência entre atividades, ou de acordo com novas entregas adicionadas ao [Plano de Ensino]()**.
+
+A decisão da importância de uma atividade é papel do [Product Owner]().
+
+### 2.2.4 Alocar no Roadmap
+
+Caso a atividade priorizada na milestone seja uma  **funcionalidade**, ela será alocada no [Roadmap](). O Roadmap é um artefato do [SAFE]() que é um cronograma e uma previsão de quando cada feature será finalizada.
+
+### 2.2.5 Definir Deadline
+
+Caso a atividade priorizada na milestone esteja relacionada a produção de um artefato, este terá uma **deadline** definida para a sua entrega. Isso acontece porque a equipe entende que a produção de artefatos deve ser **independente de sprints**, já que a maior parte dos artefatos será produzida na fase de pré-planejamento, onde não existem sprints.
+
+As deadlines para a produção de um artefato serão definidas de maneira arbitrária pelos membros da equipe, assim como a escolha do membro que irá produzí-lo.
 
 ## 8. Referências
 * PMI. *Um guia do conhecimento em gerenciamento de projetos.* Guia PMBOK® 5a. ed. - EUA: Project Management Institute, 2013
