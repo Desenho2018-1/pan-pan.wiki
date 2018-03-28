@@ -79,15 +79,15 @@ O monitoramento e o controle de todas as atividades do projeto será feito somen
 
 [[images/activity-control.png]]
 
-## 7.1 Atividades do processo
+### 7.1 Atividades do processo
 
-### 7.1.1 Definir milestone
+#### 7.1.1 Definir milestone
 
 O planejamento do Projeto **Pan Pan** será realizado por **milestones**. Uma milestone é um marco no ciclo de vida de um projeto. Ela indica em qual ponto no projeto haverá uma mudança de fase, uma grande entrega, ou outro evento importante.
 
 Neste projeto, as **milestones** são definidas de acordo com o [Plano de Ensino da Disciplina de Arquitetura e Desenho de Softwaare](). Novas milestones podem ser criadas de acordo com mudanças neste plano de ensino, ou de acordo com novas demandas da equipe.
 
-### 7.1.2 Definir atividades da milestone
+#### 7.1.2 Definir atividades da milestone
 
 Esta atividade tem como objetivo escolher quais serão as atividades que vão ser realizadas no prazo de uma milestone. A escolha destas atividades se dará com a **demanda de artefatos** ou de acordo com o **product backlog**.
 
@@ -95,7 +95,7 @@ A **demanda de artefatos** está mais ligada a fase de planejamento de um projet
 
 O **product backlog** é o conjunto de histórias de usuário, ou funcionalidades, que serão realizadas no prazo de uma milestone. Mais informações sobre o **product backlog** podem ser encontradas em []().
 
-### 7.1.3 Priorizar atividades da milestone
+#### 7.1.3 Priorizar atividades da milestone
 
 As atividades da milestone devem ser priorizadas, de maneira que sempre sejam considerados dois aspectos no momento de decidir qual atividade será realizada primeiro:
 
@@ -106,11 +106,11 @@ As atividades que agregarem mais valor para o cliente do projeto serão alocadas
 
 A decisão da importância de uma atividade é papel do [Product Owner]().
 
-### 2.2.4 Alocar no Roadmap
+#### 7.1.4 Alocar no Roadmap
 
 Caso a atividade priorizada na milestone seja uma  **funcionalidade**, ela será alocada no [Roadmap](). O Roadmap é um artefato do [SAFE]() que é um cronograma e uma previsão de quando cada feature será finalizada.
 
-### 2.2.5 Definir Deadline
+#### 7.1.5 Definir Deadline
 
 Caso a atividade priorizada na milestone esteja relacionada a produção de um artefato, este terá uma **deadline** definida para a sua entrega. Isso acontece porque a equipe entende que a produção de artefatos deve ser **independente de sprints**, já que a maior parte dos artefatos será produzida na fase de pré-planejamento, onde não existem sprints.
 
