@@ -14,21 +14,8 @@
 | Rodrigo Oliveira | 26/03 |
 | Josué Nascimento | 27/03 |
 
-## Mas o que é Elicitação?
-
-### Contextualizando...
-
-O dicionário nos diz que _Elicitar_ consiste em descobrir, tornar explícito, obter o máximo de informações para o conhecimento do objeto em questão. De modo que, cabe a elicitação, em conjunto a outras técnicas, a tarefa de identificar os fatos que compõem os requisitos do sistema, de forma a prover o mais correto e mais completo entendimento do que é demandado daquele _software_.
-
-### Elicitação
-
-'A Elicitação de Requisitos é uma fase muito importante em qualquer projeto de desenvolvimento de software, pois se elaborada de maneira incorreta, todo o projeto estará comprometido. É importante, pois é nesse momento que identificamos e definimos a estratégia de desenvolvimento do software.' - Thiago Pereira, iMasters.
-
-### Elicitação no contexto do projeto
-
-Tomando como base a importância da Elicitação de Requisitos descrita no tópico anterior, como grupo decidimos planejar uma semana de elicitação totalmente incremental e maleável, o que infere que poderão haver alterações e que o time estará disposto a abraçar essas alterações.
-
 # Resultados
+
 
 ## 1. 5W1
 A aplicação do grupo do 5w1h pode ser encontrada [aqui](https://github.com/Desenho2018-1/pan-pan/wiki/5W1H)
