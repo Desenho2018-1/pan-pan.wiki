@@ -8,6 +8,6 @@
 
 * [Criação de uma conta de usuário](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/sequence_diagram_1.png)
 * [Alteração de uma conta de usuário](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/sequence_diagram_2.png)
-* [Exclusão de uma conta de usuário]()
+* [Desativação de uma conta de usuário]()
 * [Visualizar uma conta de usuário]()
 
