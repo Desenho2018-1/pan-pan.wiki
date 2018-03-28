@@ -35,6 +35,9 @@ A imagem abaixo descreve qual será este processo. As atividades do mesmo serão
 
 [[images/processo-pre-planejamento.png]]
 
+[Clique aqui para abrir uma versão ampliada do subprocesso](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/processo-pre-planejamento.png)
+
+
 #### 2.2.1 Subprocesso Planejar Gerenciamento
 
 O subprocesso planejar gerenciamento, incluido na fase de Pré-Planejamento do processo geral, tem como objetivo definir quais serão os artefatos que guiarão o gerenciamento do projeto. Desta forma, as atividades deste projeto são destinadas à produção destes artefatos, sendo todas elas feitas em paralelo, para acelerar o andamento do projeto.
