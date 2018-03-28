@@ -7,8 +7,8 @@
 |Josué Nascimento|27/03|
 
 # 1. NFR Framework
-## Estratégia Adotada
-O time concluiu que por ser um modelo mais complexo, as versões do mesmo seriam feitas em conjunto, de modo que integrasse os conhecimentos de todos os membros do time. Daí as versões seriam melhor compreendidas pelo grupo como um todo. Entretanto, foi acordado que os membros do time teriam liberdade para criar suas próprias representações do modelo.
+
+Para identificação dos requisitos não funcionais segue o NFR Framework do projeto.
 
 Abaixo as versões desenvolvidas:
 
