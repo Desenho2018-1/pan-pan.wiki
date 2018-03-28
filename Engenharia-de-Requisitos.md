@@ -10,6 +10,7 @@
 |Josué Nascimento|19/03|
 |Álax Alves|26/03|
 |Josué Nascimento|27/03|
+|Roger Lenke | 28/03 |
 
 # 1. Elicitação de Requisitos
 
@@ -25,11 +26,15 @@ Brainstorming é uma técnica de grupo utilizada para criar novas ideias para o 
 
 Na busca da solução iremos priorizar as ideias apresentadas na fase anterior, concatenando ideias similares ou que funcionam bem juntas, definindo então as features do sistema que geram mais valor, cabem no escopo e recursos do projeto.  
 
+Os resultados do brainstorm realizado pela equipe podem ser encontrados [aqui][brainstorm].
+
 ## 1.2 5W1H
 
 A ferramenta 5W1H pode ser definida sendo um documento de forma organizada que identifica as ações e as responsabilidades de quem irá executar, através de um questionamento. A lista de verificação deve ser estruturada de forma que permita rápida identificação dos elementos que serão necessários a implementação do projeto.
 
 Para auxílio na definição do escopo da solução, iremos utilizar uma adaptação do modelo 5W2H, removendo a questão "how much", que ajuda a definir os custos do projeto. Esta decisão foi tomada pelo caráter educacional e acadêmico do projeto, onde os custos de desenvolvimento são mínimos e não condizentes com a realidade de mercado, mas a criação de estimativas pelo o time destes custos é árdua. Partindo desse situação teremos aplicação do 5w1H.
+
+O 5W1H realizado pode ser encontrado [aqui][5w1h].
 
 ## 1.3 Prototipação
 
@@ -42,8 +47,9 @@ Essa técnica consiste em dois tipos <b>Descartável</b> e <b>Evolutiva</b>.
 <b>Prototipação Descartável:</b> É descartáveis são criados com a função de ilustrar para os usuários e/ou clientes do sistema o que o analista entendeu sobre os requisitos que deverão ser contemplados no
 produto.
 
-A equipe optou por elaborar um prototipo descartavel nesse projeto, para atráves dele possa ser melhor compreendido os requisitos do sistema, a ponto de guiar como será a experiencia do usuário durante a interação com o software e também seja capaz de guiar a equipe quanto a interface para implementação no projeto.
+A equipe optou por elaborar um protótipo descartável nesse projeto, para atráves dele possa ser melhor compreendido os requisitos do sistema, a ponto de guiar como será a experiencia do usuário durante a interação com o software e também seja capaz de guiar a equipe quanto a interface para implementação no projeto.
 
+O protótipo pode ser encontrado [aqui][prototipo]
 
 ## 1.4 Moscow
 
@@ -53,7 +59,9 @@ O MoSCoW é uma técnica de classicação e priorização de requisitos  na qual
  |----------|:-----:|:-----:|:-----:|:-----:|
  |Alta|1|**Como** um usuário do Pan Pan! **gostaria** de cadastrar membros **para** manter registro dos integrantes.|Funcionalidade indispensável, pois os usuários precisam ser capazes de organizar seus registros.|Must Have|
 
-No contexto da disciplina aplicaremos essa técnica essencialmente porem não exclusivamente a a priorização das features do projeto, para direcionar a equipe de uma forma mais precisa possivel para evitar "achismos" durante a priorização evitando assim priorizar pontos requisitos do projeto de forma equivocada, atrapalhando assim o processo de desenvolvimento e comprometendo a entrega no prazo estabelecido na disciplina.
+No contexto da disciplina aplicaremos essa técnica essencialmente porem não exclusivamente a a priorização das features do projeto, para direcionar a equipe de uma forma mais precisa possível para evitar "achismos" durante a priorização evitando assim priorizar pontos requisitos do projeto de forma equivocada, atrapalhando assim o processo de desenvolvimento e comprometendo a entrega no prazo estabelecido na disciplina.
+
+A priorização realizada com o Moscow pode ser encontrada no [Documento de Requisitos do Projeto][doc-requisitos].
 
 ## 1.5 RichPicture
 
@@ -69,13 +77,17 @@ Pode auxiliar em muitíssimos aspectos, dentre eles: identificação de processo
 
 A "convenção" adotada para desenhar rege que comecemos com um aspecto em foco, ou seja, no centro de uma página em branco, e acrescentemos posteriormente fatores, processos, aspectos, e outros mais que estejam relacionados a "problemática" inicial.
 
+O RichPicture produzido e suas versões pode ser encontrado [aqui][rich-picture].
+
 ## 1.6 NFR FrameWork
 
 O **NRF** é um framework para modelagem de **requisitos não-funcionais**, sendo que esses são explicitamente representados como metas a serem obtidas. As metas são normalmente representadas por gráficos _SIG_ (_Softgoal Interdependency Graph_).
 
 Através do modelo é possível identificar relacionamentos e conflitos entre os requisitos que, inicialmente, não eram observados. O modelo permite decompor os requisitos não-funcionais ao nível operacional, para garantir que as necessidades descritas pelos _stakeholders_ estão sendo realmente atendidas, e também como o cumprimento de determinado requisito impacta no outro.
 
-Com o auxilio do NFR na disciplina consigueremos obter as composições dos requisitos não funcionais do trabalho, com isso tendo uma maior abstração quanto aos seus reais impactos no sistema projetado e como garantir a implementação desses requisitos.
+Com o auxilio do NFR na disciplina consiguiremos obter as composições dos requisitos não funcionais do trabalho, com isso tendo uma maior abstração quanto aos seus reais impactos no sistema projetado e como garantir a implementação desses requisitos.
+
+O documento que denota a utilização do NFR Framework pode ser encontrado [aqui][nfr].
 
 # 2. Referencial teórico
 
@@ -98,3 +110,10 @@ BABOK®
 
 
 - LISBOA, M. ; Godoy L. Aplicação do Método 5w2h No processo Produtivo do Produto: A Joia
+
+[brainstorm]:
+[5w1h]:
+[prototipo]:
+[doc-requisitos]:
+[rich-picture]:
+[nfr]:
