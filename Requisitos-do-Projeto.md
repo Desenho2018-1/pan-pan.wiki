@@ -79,3 +79,9 @@ Para priorização das <i>Features</i> dentro do projeto utilizamos o Moscow. O 
 |Baixa|6|[Notificar usuários][notificar-usuarios]|Funcionalidade não tão relevante, que seria interessante para os usuários do sistema, porém não é vital para o funcionamento deste.|Want|
 
 [doc-requisitos]:https://github.com/Desenho2018-1/pan-pan/wiki/Engenharia-de-Requisitos#14-moscow
+[manter-usuario]: https://github.com/Desenho2018-1/pan-pan/wiki/Requisitos-do-Projeto#feature-17---manter-usu%C3%A1rios
+[manter-banda]:https://github.com/Desenho2018-1/pan-pan/wiki/Requisitos-do-Projeto#feature-12---manter-banda
+[manter-documentos]:https://github.com/Desenho2018-1/pan-pan/wiki/Requisitos-do-Projeto#feature-15---manter-documentos-relevantes-para-banda
+[manter-ensaio]:https://github.com/Desenho2018-1/pan-pan/wiki/Requisitos-do-Projeto#feature-14---manter-ensaio
+[manter-setlist]:https://github.com/Desenho2018-1/pan-pan/wiki/Requisitos-do-Projeto#feature-13---manter-setlist
+[notificar-usuarios]:https://github.com/Desenho2018-1/pan-pan/wiki/Requisitos-do-Projeto#feature-17---manter-usu%C3%A1rios
