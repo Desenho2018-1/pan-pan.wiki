@@ -27,9 +27,9 @@ Na busca da solução iremos priorizar as ideias apresentadas na fase anterior, 
 
 ## 1.2 5W1H
 
-Para auxílio na definição do escopo da solução, iremos utilizar uma adaptação do modelo 5W2H, removendo a questão "how much", que ajuda a definir os custos do projeto. Esta decisão foi tomada pelo caráter educacional e acadêmico do projeto, onde os custos de desenvolvimento são mínimos e não condizentes com a realidade de mercado, mas a criação de estimativas pelo o time destes custos é árdua. Partindo desse situação teremos aplicação do 5w1H.
-
 A ferramenta 5W1H pode ser definida sendo um documento de forma organizada que identifica as ações e as responsabilidades de quem irá executar, através de um questionamento. A lista de verificação deve ser estruturada de forma que permita rápida identificação dos elementos que serão necessários a implementação do projeto.
+
+Para auxílio na definição do escopo da solução, iremos utilizar uma adaptação do modelo 5W2H, removendo a questão "how much", que ajuda a definir os custos do projeto. Esta decisão foi tomada pelo caráter educacional e acadêmico do projeto, onde os custos de desenvolvimento são mínimos e não condizentes com a realidade de mercado, mas a criação de estimativas pelo o time destes custos é árdua. Partindo desse situação teremos aplicação do 5w1H.
 
 ## 1.3 Prototipação
 
@@ -75,6 +75,8 @@ O **NRF** é um framework para modelagem de **requisitos não-funcionais**, send
 
 Através do modelo é possível identificar relacionamentos e conflitos entre os requisitos que, inicialmente, não eram observados. O modelo permite decompor os requisitos não-funcionais ao nível operacional, para garantir que as necessidades descritas pelos _stakeholders_ estão sendo realmente atendidas, e também como o cumprimento de determinado requisito impacta no outro.
 
+Com o auxilio do NFR na disciplina consigueremos obter as composições dos requisitos não funcionais do trabalho, com isso tendo uma maior abstração quanto aos seus reais impactos no sistema projetado e como garantir a implementação desses requisitos.
+
 # 2. Referencial teórico
 
 - YOUSUF, M.; ASGER, M. Comparisson of various requirements elicitation techniques. 2015.
@@ -93,3 +95,6 @@ IEEE-CS Press, Second Edition, 1997, p.p. 36-40.
 - IIBA. Um guia para o Corpo de Conhecimento de Análise de Negócios™ (Guia
 BABOK®
 ) Versão 2.0. Toronto, Canadá: International Institute of Business Analysis, 2011.
+
+
+- LISBOA, M. ; Godoy L. Aplicação do Método 5w2h No processo Produtivo do Produto: A Joia
