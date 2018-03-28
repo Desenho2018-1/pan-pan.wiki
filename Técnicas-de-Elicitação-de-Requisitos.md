@@ -34,14 +34,12 @@ Tomando como base a importância da Elicitação de Requisitos descrita no tópi
 A aplicação do grupo do 5w1h pode ser encontrada [aqui](https://github.com/Desenho2018-1/pan-pan/wiki/5W1H)
 
 ## 2. Sessão de Brainstorm
-
-
-
+Com a participação dos membros do grupo foi possível se obter boas ideias para serem implementadas ao projeto 
 ### 2.1 Geração de Ideias
 
 Aqui encontra-se descrito quais foram as ideias levantadas a cerca do projeto e quais a equipe em conjunto presumiu ser de mais valor ao projeto.
 
-As seguintes funcionalidades foram abordadas durante a geração de ideias:
+<b>As seguintes funcionalidades foram abordadas durante a geração de ideias:<b/>
 
 * Cadastro de banda<br/>
 * Cadastro de membros<br/>
@@ -67,7 +65,7 @@ As seguintes funcionalidades foram abordadas durante a geração de ideias:
 * Catálogo de instrumentos da banda<br/>
 * Gerenciamento do evento<br/>
 
-Ideia abordadas como relevantes
+<b>Ideia abordadas como relevantes:<b/>
 
 * Cadastro de banda<br/>
 * Cadastro de membros<br/>
@@ -95,6 +93,7 @@ causas interagem entre si.
 
 ## 4. MoSCoW - Priorização
 
+Para priorização das <i>Features<i/> dentro do projeto utilizamos o MoSCoW, para dar um alicece.
 
 |Prioridade|Id|Descrição|Comentários|Valor do Negócio|
 |----------|:-----:|:-----:|:-----:|:-----:|
@@ -106,7 +105,7 @@ causas interagem entre si.
 |Baixa|6|[Notificar usuários][notificar-usuarios]|Funcionalidade não tão relevante, que seria interessante para os usuários do sistema, porém não é vital para o funcionamento deste.|Want|
 
 
-## 3. Referencial Teórico
+## 5. Referencial Teórico
 
 GUNDA, S. G. Requirements engineering: Elicitation techniques. Trollhättan, Suécia,
 p. 38, 2008.
