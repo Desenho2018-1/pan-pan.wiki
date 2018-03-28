@@ -1,3 +1,8 @@
+﻿# **Histórico de edição**
+| Autor | Data |   
+| ----- | ----- |
+| Rodrigo Oliveira | 27/03 |
+
 # Feature 1.7 - Manter Usuário
 ## Critérios de Aceitação:
 
