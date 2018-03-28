@@ -6,16 +6,16 @@
 
 # 1. Introdução
 
-Na grande maioria das metodologias, o cronograma é um artefato de atualização prioritária dentro do projeto. Pode ser interpretado como uma forma de se medir a execução do projeto, ou seja, se esta cumpre o tempo previsto no planejamento gerencial. Assim sendo, se o cronograma é estável e está sendo cumprido com rigor, temos que o projeto tem um andamento correto, consequentemente indicando o sucesso do projeto, o que obviamente deve respeitar o balanceamento de tempo, custo e prazo. 
-De maneira que, este documento tem como objetivo explicitar as técnicas e os papéis envolvidos na produção do cronograma do projeto, assim como quais serão as atividades realizadas e os artefatos produzidos.
+Em boa parte das metodologias, o gerenciamento do tempo é um processo importante, que visa garantir que o projeto será finalizado em um tempo determinado. Assim sendo, se o cronograma é estável e está sendo cumprido com rigor, temos que o projeto tem um andamento correto, consequentemente indicando o sucesso do projeto, o que obviamente deve respeitar o balanceamento de tempo, custo e prazo. 
+De maneira que, este documento tem como objetivo explicitar as técnicas e as políticas envolvidos no gerenciamento do projeto, assim como quais serão as atividades realizadas e os artefatos produzidos.
 
 # 2. Processo
 
-Como destacado no [Processo do Projeto](https://github.com/Desenho2018-1/pan-pan/wiki/Processo), o projeto se inicia com uma fase de pré-planejamento. O principal objetivo desta fase é descrever como o projeto será gerenciado e como os requisitos serão elicitados. Nesta fase também, é feito o **cronograma do projeto**.
+Como destacado no [Processo do Projeto](https://github.com/Desenho2018-1/pan-pan/wiki/Processo), o projeto se inicia com uma fase de pré-planejamento. O principal objetivo desta fase é descrever como o projeto será gerenciado e como os requisitos serão elicitados. Nesta fase também, é feito o **plano de gerenciamento de tempo** do projeto.
 
-[Koppensteiner & Udo, 2009](https://www.pmi.org/learning/library/agile-guide-planning-agile-approach-6837) definem que  o cronograma é produzido após a coleta e priorização de todos os requisitos técnicos e requisitos de negócio. Com esses requisitos em mente, a equipe do projeto faz uma estimativa grosseira do custo e da duração do projeto. Os autores também definem a produção do cronograma como um processo iterativo já que o nível de incerteza no início é demasiadamente grande. 
+[Koppensteiner & Udo, 2009](https://www.pmi.org/learning/library/agile-guide-planning-agile-approach-6837) definem que o cronograma é produzido após a coleta e priorização de todos os requisitos técnicos e requisitos de negócio. Com esses requisitos em mente, a equipe do projeto faz uma estimativa grosseira do custo e da duração do projeto. Os autores também definem a produção do cronograma como um processo iterativo já que o nível de incerteza no início é demasiadamente grande. 
 
-Pensando nestas características, o cronograma do projeto **Nome do Projeto** será construido também de maneira iterativa. As medidas de custo não serão consideradas, já que o projeto será produzido durante o tempo da disciplina acadêmica de [Arquitetura e Desenho de Software](), por alunos da Universidade de Brasília.
+Pensando nestas características, o controle do tempo **Pan-Pan** será construido também de maneira iterativa. As medidas de custo não serão consideradas, já que o projeto será produzido durante o tempo da disciplina acadêmica de [Arquitetura e Desenho de Software](), por alunos da Universidade de Brasília.
 
 Abaixo está o processo que será utilizado para o planejamento do projeto em relação ao tempo, em uma de suas iterações. Na seção seguinte, são descritas as atividades deste processo e os artefatos envolvidos.
 
