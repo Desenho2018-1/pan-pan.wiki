@@ -7,18 +7,18 @@
 | Roger Lenke | 26/03 |
 | Álax Alves | 26/03 |
 | Roger Lenke | 28/03 |
+| Matheus Joranhezon | 28/03|
 
 # Épico 01 - Gerenciamento da banda
 
 ![](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/e01.png)
 
-## Feature 1.1 - Gerenciamento de contatos
-Critérios de aceitação:
-- Criação de contatos por gerente de contas;
-- Atualização de contatos por gerente de contas;
-- Exclusão de contatos por gerente de contas;
-- Visualização de lista de contatos de gerente de contas;
-- Atribuição de contatos a gerente de contas.
+## Feature 1.1 - Manter usuários
+Critério de aceitação
+- Criação de uma conta de usuário;
+- Alteração de uma conta de usuário;
+- Desativação de uma conta de usuário;
+- Visualizar uma conta de usuário.
 
 ## Feature 1.2 - Manter Banda
 Critérios de aceitação:
@@ -56,13 +56,6 @@ Critério de aceitação:
 - Criação de notificação para o usuário;
 - Alerta de notificação para o usuário;
 - Exclusão de notificação pelo usuário.
-
-## Feature 1.7 - Manter usuários
-Critério de aceitação
-- Criação de uma conta de usuário;
-- Alteração de uma conta de usuário;
-- Desativação de uma conta de usuário;
-- Visualizar uma conta de usuário
 
 
 ## 2. MoSCoW
