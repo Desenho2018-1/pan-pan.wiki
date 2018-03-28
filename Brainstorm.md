@@ -1,6 +1,11 @@
 # **Histórico de edição**
 | Autor | Data |   
 | ----- | ----- |
+| Roger Lenke | 14/03 |
+| Josué Nascimento | 14/03 |
+| Pablo Diego | 15/03 |
+| Josué Nascimento | 15/03 |
+| Rodrigo Oliveira | 15/03 |
 | Roger Lenke | 28/03 |
 
 ## 1. Sessão de Brainstorm
