@@ -35,15 +35,11 @@ A aplicação do grupo do 5w1h pode ser encontrada [aqui](https://github.com/Des
 
 ## 2. Sessão de Brainstorm
 
-_Brainstorming_ é uma dinâmica em grupo, usada em várias empresas, start-ups, projetos e etc como uma técnica para resolver problemas específicos, para desenvolver novas ideias ou projetos, para juntar informação e para estimular o pensamento criativo. É um processo bastante comum realizado em sessões, onde um grupo de pessoas se reúne e expressa seus pensamentos e ideias para que possam chegar a um consenso ou até mesmo novos conceitos, gerando ideias inovadoras.
 
-Se utilizando desta técnica, além de utilizarmos para alinhamento da equipe em relação as funcionalidade que irão compor o sistema, foi realizado um _brainstorming_ em duas etapas.
-
-Primeiramente  todos os membros presentes durante a sessão dão sugestões sobre possíveis funcionalidades para compor o sistema e em um segundo momento procuramos priorizar as funcionalidades com o que é considerado de maior relevância, selecionando as que farão parte do sistema e serão implementadas.
-
-Os resultados do brainstorn realizados pelo grupo podem ser encontrados [aqui]()
 
 ### 2.1 Geração de Ideias
+
+Aqui encontra-se descrito quais foram as ideias levantadas a cerca do projeto e quais a equipe em conjunto presumiu ser de mais valor ao projeto.
 
 As seguintes funcionalidades foram abordadas durante a geração de ideias:
 
@@ -70,6 +66,22 @@ As seguintes funcionalidades foram abordadas durante a geração de ideias:
 * Divisão de grana<br/>
 * Catálogo de instrumentos da banda<br/>
 * Gerenciamento do evento<br/>
+
+Ideia abordadas como relevantes
+
+* Cadastro de banda<br/>
+* Cadastro de membros<br/>
+* Marcação de ensaios com dia/horário<br/>
+* Marcar eventos<br/>
+* Separar o setlist de acordo com o tempo de show<br/>
+* Separar o repertório (setlist) para cada evento<br/>
+* Separar o setlist de acordo com o tempo de show<br/>
+* Disponibilizar documentos/cifra/letra/áudio de músicas<br/>
+* Quadro de anotações/lembretes<br/>
+* Sistema de notificações (feed)<br/>
+* Área da banda, similar a uma organização no git<br/>
+* Gerenciar membros da banda<br/>
+
 
 ## 3. Diagrama de Causa e Efeito
 
