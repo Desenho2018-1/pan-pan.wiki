@@ -61,7 +61,7 @@ O MoSCoW é uma técnica de classicação e priorização de requisitos  na qual
 
 No contexto da disciplina aplicaremos essa técnica essencialmente porem não exclusivamente a a priorização das features do projeto, para direcionar a equipe de uma forma mais precisa possível para evitar "achismos" durante a priorização evitando assim priorizar pontos requisitos do projeto de forma equivocada, atrapalhando assim o processo de desenvolvimento e comprometendo a entrega no prazo estabelecido na disciplina.
 
-A priorização realizada com o Moscow pode ser encontrada no [Documento de Requisitos do Projeto][doc-requisitos].
+A priorização realizada com o Moscow pode ser encontrada no [Documento de Requisitos do Projeto][requisitos].
 
 ## 1.5 RichPicture
 
@@ -113,7 +113,7 @@ BABOK®
 
 [brainstorm]:https://github.com/Desenho2018-1/pan-pan/wiki/Brainstorm
 [5w1h]:https://github.com/Desenho2018-1/pan-panis/wiki/5W1H
-[prototipo]:
-[doc-requisitos]:https://github.com/Desenho2018-1/pan-pan/wiki/Requisitos-do-Projeto#2-moscow
+[requisitos]:https://github.com/Desenho2018-1/pan-pan/wiki/Requisitos-do-Projeto#2-moscow
 [rich-picture]:https://github.com/Desenho2018-1/pan-pan/wiki/Rich-Picture
 [nfr]:https://github.com/Desenho2018-1/pan-pan/wiki/NFR
+[prototipo]:  
