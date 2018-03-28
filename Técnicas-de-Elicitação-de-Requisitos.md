@@ -14,21 +14,8 @@
 | Rodrigo Oliveira | 26/03 |
 | Josué Nascimento | 27/03 |
 
-## Mas o que é Elicitação?
-
-### Contextualizando...
-
-O dicionário nos diz que _Elicitar_ consiste em descobrir, tornar explícito, obter o máximo de informações para o conhecimento do objeto em questão. De modo que, cabe a elicitação, em conjunto a outras técnicas, a tarefa de identificar os fatos que compõem os requisitos do sistema, de forma a prover o mais correto e mais completo entendimento do que é demandado daquele _software_.
-
-### Elicitação
-
-'A Elicitação de Requisitos é uma fase muito importante em qualquer projeto de desenvolvimento de software, pois se elaborada de maneira incorreta, todo o projeto estará comprometido. É importante, pois é nesse momento que identificamos e definimos a estratégia de desenvolvimento do software.' - Thiago Pereira, iMasters.
-
-### Elicitação no contexto do projeto
-
-Tomando como base a importância da Elicitação de Requisitos descrita no tópico anterior, como grupo decidimos planejar uma semana de elicitação totalmente incremental e maleável, o que infere que poderão haver alterações e que o time estará disposto a abraçar essas alterações.
-
 # Resultados
+
 
 ## 1. 5W1
 A aplicação do grupo do 5w1h pode ser encontrada [aqui](https://github.com/Desenho2018-1/pan-pan/wiki/5W1H)
@@ -104,8 +91,13 @@ Para priorização das <i>Features<i/> dentro do projeto utilizamos o MoSCoW, pa
 |Média|5|[Manter Setlist][manter-setlist]|Funcionalidade importante. O gerenciamento das setlists nos eventos que a banda irá participar agrega um valor considerável ao sistema, sendo extremamente importante para o gerenciamento da banda como um todo.|Should Have|
 |Baixa|6|[Notificar usuários][notificar-usuarios]|Funcionalidade não tão relevante, que seria interessante para os usuários do sistema, porém não é vital para o funcionamento deste.|Want|
 
+## 5. NFR 
 
-## 5. Referencial Teórico
+O NFR elaborado pode ser acessado [aqui](https://github.com/Desenho2018-1/pan-pan/wiki/NFR)
+
+Para gerência
+
+## 6. Referencial Teórico
 
 GUNDA, S. G. Requirements engineering: Elicitation techniques. Trollhättan, Suécia,
 p. 38, 2008.
