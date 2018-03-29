@@ -6,6 +6,7 @@
 |Josué Nascimento |25/03|
 |Josué Nascimento |26/03|
 |Rodrigo Oliveira |26/03|
+|Josué Nascimento |29/03|
 
 # Introdução
 
@@ -60,6 +61,7 @@ O Scaled Agile Framework (SAFe®) ajuda as empresas a enfrentar os desafios sign
 
 * <b>RoadMap:</b> É um cronograma baseado nas features do projeto, onde se é possivel mapear o tempo de execução de cada featura levando em consideração a duração do projeto. Na disciplna utilizaremos a o RoadMap para gerencia o projeto com base nas feature em função do tempo do projeto.
 * <b>Níveis de Requisito:</b> Utilizaremos os níveis de requisito apresentados pelo SAFe (Épico -> Feature -> História), para uma melhor rastreabilidade e consequentemente um melhor gerenciamento dos requisitos do projeto.
+* <b>Spikes:</b> Representam atividades onde membros da equipe devem ganhar conhecimento para realizar atividades a a que eles foram propostas
 
 # Kanban
 
