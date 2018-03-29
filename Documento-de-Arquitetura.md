@@ -47,7 +47,7 @@ A modelagem e o desenho da estrutura do projeto **Pan Pan** é feita com diferen
 
 * Diagrama de Caso de Uso: O diagrama de casos de uso é um diagrama que ajuda na comunicação entre os membros da equipe de desenvolvimento e o cliente, demonstrando os cenários nos quais os atores irão interagir com o sistema. O diagrama de caso de uso pode ser encontrado [aqui][caso-de-uso].
 * Diagrama de Classes: O diagrama de classes é um diagrama que tem como objetivo mapear de maneira clara a estrutura de um sistema, definindo suas classes, seus métodos e seus atributos, assim como as interações que as classes possuem umas com as outras, o que facilita a implementação da funcionalidade no código. Este artefato pode ser encontrado [aqui][classes].
-* Diagrama de Sequência: Justificativa, link.
+* Diagrama de Sequência: O diagrama de sequência é um diagrama que ilustra o ciclo de vida de uma interação entre objetos, permitindo ter uma visão determinística da sequência em que cada ação acontece. Neste projeto teremos um diagrama de sequência para cada critério de aceitação de uma feature. Estes artefatos podem ser encontrados [aqui][sequencia].
 * Diagrama de Pacotes: O diagrama de pacotes é um diagrama cujo objetivo é demonstrar a organização entre os elementos de um projeto. Apesar de ser normalmente utilizado em projetos de média e larga escala, o diagrama de pacotes é útil no projeto **Pan-pan** porque permite a equipe desenhar o sistema pensando em módulos e subsistemas. O diagrama de pacotes do projeto pode ser encontrado [aqui][pacotes].
 
 [processo]:https://github.com/Desenho2018-1/pan-pan/wiki/Processo
@@ -56,7 +56,7 @@ A modelagem e o desenho da estrutura do projeto **Pan Pan** é feita com diferen
 [doc-requisitos]:https://github.com/Desenho2018-1/pan-pan/wiki/Requisitos-do-Projeto
 [caso-de-uso]:https://github.com/Desenho2018-1/pan-pan/wiki/Caso-de-Uso
 [classes]:
-[sequencia]:
+[sequencia]:https://github.com/Desenho2018-1/pan-pan/wiki/Diagramas-de-Sequ%C3%AAncia
 [pacotes]:
 
 ## 4. Referências
