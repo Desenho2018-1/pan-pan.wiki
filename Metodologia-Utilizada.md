@@ -60,12 +60,17 @@ Scrum é uma metodologia ágil utilzada para gestão de projetos de software, pa
 O Scaled Agile Framework (SAFe®) ajuda as empresas a enfrentar os desafios significativos de desenvolvimento e fornecimento de software e sistemas de classe corporativa no menor lead time sustentável. É uma base de conhecimento on-line, livremente revelada, de padrões de sucesso comprovados, para pessoas que estão construindo os softwares e sistemas mais importantes do mundo. O SAFe sincroniza o alinhamento, a colaboração e a entrega para várias equipes ágeis. Escalável e configurável, o SAFe permite que cada organização o adapte às suas próprias necessidades de negócios.(Safe)
 
 * <b>RoadMap:</b> É um cronograma baseado nas features do projeto, onde se é possivel mapear o tempo de execução de cada featura levando em consideração a duração do projeto. Na disciplna utilizaremos a o RoadMap para gerencia o projeto com base nas feature em função do tempo do projeto.
+
 * <b>Níveis de Requisito:</b> Utilizaremos os níveis de requisito apresentados pelo SAFe (Épico -> Feature -> História), para uma melhor rastreabilidade e consequentemente um melhor gerenciamento dos requisitos do projeto.
+
 * <b>Spikes:</b> Representam atividades onde membros da equipe devem ganhar conhecimento para realizar atividades a a que eles foram propostas, basicamente se remete a incertezas do projeto. No contexto da disciplina esse tipo de mecanismo será utilizado para historias nas quais os membros da equipe encontre necessidade de ficar maior parte do tempo estudando do que realizando a atividade em si, história que forem spikes deverão ter ao seu card no ZenHub a tag spike e também não será exigido que ao final da sprint a história seja entregue mas deveram ser compartilhado o conhecimento adquirido com os membros da equipe caso não seja finalizada.
+
+*<b>Lean Bussines Case: É um templete de como se deve documentar os epicos do projeto, esse templete pode ser encontrado [aqui](https://github.com/Desenho2018-1/pan-pan/wiki/Rastreabilidade-de-Requisitos#12-%C3%89picos-e00) </b> 
+
 
 # Kanban
 
-O Kanban é um estrutura popurlamente usada em desenvolvimento de software ágil, onde os itens do trabalho são representados visualmente em um quadro, conhecido com quadro Kanban. Este quadro que é dividido em comumente em 3 colunas  To-Do, Doing e Done, onde cada uma das colunas representa um estado da atividade durante a elaboração, essas atividade são descritas em cartões (cartões Kanban), nos cartões são designados o que deve ser feito na atividade e quem é o responsável por executar essa atividade. Para a disciplina utilizaremos tanto o Quadro Kanban, quanto os cartões para organização das atividades e mapeamento de quem está as executando.
+O Kanban é um estrutura popularmente usada em desenvolvimento de software ágil, onde os itens do trabalho são representados visualmente em um quadro, conhecido com quadro Kanban. Este quadro que é dividido em comumente em 3 colunas  To-Do, Doing e Done, onde cada uma das colunas representa um estado da atividade durante a elaboração, essas atividade são descritas em cartões (cartões Kanban), nos cartões são designados o que deve ser feito na atividade e quem é o responsável por executar essa atividade. Para a disciplina utilizaremos tanto o Quadro Kanban, quanto os cartões para organização das atividades e mapeamento de quem está as executando.
 Os cartões Kanban serão as Issue utilizadas no ZenHub e deverão ter as seguintes informações:
 
 * Nome.
