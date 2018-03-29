@@ -19,17 +19,17 @@ O processo geral foi baseado no guia para o planejamento ágil de [Koppensteiner
 1. Pré-Planejamento, onde são elicitados a visão do projeto, o roadmap, os requisitos e o custo do projeto.
 2. Planejamento, onde é definido o planejamento das releases e das iterações.
 
-No projeto **Pan Pan**, esse processo base foi adaptado para incluir a fase de **Desenvolvimento**, onde desenvolvimento do projeto durante as iterações são definidos. As fases anteriores também tiveram acrecidas atividades extras para melhor se adaptar às necessidades da equipe. 
+No projeto **Pan Pan**, esse processo base foi adaptado para incluir a fase de **Desenvolvimento**, onde desenvolvimento do projeto durante as iterações são definidos. As fases anteriores também tiveram acrecidas atividades extras para melhor se adaptar às necessidades da equipe.
 
 A imagem abaixo descreve o processo geral, mostrando os subprocessos que o compõem. É importante lembrar que essas fases são iterativas, e alterações nos artefatos produzidos pelas atividades podem ser feitas conforme o necessário.
 
-[[images/processo-pan-pan-2.png]]
+[[images/processo-pan-pan-3.png]]
 
 [Clique aqui para abrir uma versão ampliada do processo](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/processo-pan-pan.png)
 
 ### 2.2 Subprocesso Pré-Planejamento
 
-A fase de pré planejamento é responsável por descrever qual é o objetivo de negócio do projeto, seu custo, e fazer um planejamento de suas atividades a longo prazo. Para o **Pan-Pan**, essa fase também descreve a forma como o planejamento da gerência do projeto será realizado, assim como quais serão os artefatos utilizados para este fim. 
+A fase de pré planejamento é responsável por descrever qual é o objetivo de negócio do projeto, seu custo, e fazer um planejamento de suas atividades a longo prazo. Para o **Pan-Pan**, essa fase também descreve a forma como o planejamento da gerência do projeto será realizado, assim como quais serão os artefatos utilizados para este fim.
 
 A imagem abaixo descreve qual será este processo. As atividades do mesmo serão descritas nos tópicos abaixo.
 
@@ -80,6 +80,7 @@ Abaixo segue a descrição de cada atividade.
 
 |Atividade|Entrada|Saída|Descrição|
 |:--:|:--:|:--:|:--:|
+|Desenvolver Arquitetura do Projeto|:--:|Documento de Arquitetura|Esta atividade tem como objetivo permitir com que a equipe faça um estudo e planeje, em alto nível, qual será a arquitetura do projeto. Esta decisão inclui definir a linguagem de programaçãoa ser utilizada e sua versão, as restrições e limitações de desenvolvimento, e o nível mais alto de arquitetura. Todas estas decisões devem estar presentes no [Documento de Arquitetura][arquitetura]|
 |Planejar Release|Features Priorizadas|Product Backlog, Diagrama de Classes, Diagrama de Caso de Uso|A atividade de Planejar release tem como objetivo tornar específicos quais serão os passos necessários para a implementação de uma **feature** priorizada, descrevendo-as por meio de **Histórias de Usuário**. Uma história de usuário é um pequeno pedaço de uma funcionalidade do usuário descrita utilizando a **voz do usuário**. O conjunto de histórias de usuário que descrevem uma feature formam o artefato conhecido como **Product Backlog**. Além deste artefato, essa atividade também tem como objetivo realizar o planejamento arquitetural da funcionalidade, utiliando o Diagrama de Classes e o Diagrama de Caso de Uso. É importante ressaltar que não serão feitos artefatos diferentes para cada Feature. Ao invés disso, a cada release, uma feature será planejada arquiteturalmente e esse planejamento será integrado aos artefatos já existentes.|
 |Planejar Iteração|Product Backlog|Sprint Backlog|A atividade de **Planejar Iteração** descreve o planejamento das iterações a serem realizadas para o desenvolvimento de uma história de usuário, as **Sprints**. Uma sprint é um período de uma semana na qual os desenvolvedores realizam a codificação necessária para finalizar uma história de usuário. O planejamento desta sprint escolhe quais serão as histórias a serem desenvolvidas neste período de uma semana, assim como a especificação de cada uma das histórias em **Tasks** e **Critérios de Aceitação**, que ajudam os desenvolvedores a saberem qual serão os passos necessários para a finalização de uma história e o que é necessário para que ela seja aceita.|
 |Repriorizar Product Backlog|Product Backlog|--|Esta atividade tem como objetivo indicar a repriorização do Product Backlog, caso a equipe não tenha sido capaz de finalizar todas as histórias de usuário do sprint backlog na sprint que foi finalizada. Essa repriorização é necessária para que a equipe consiga replanejar as suas releases.|
@@ -99,3 +100,4 @@ Abaixo segue a descrição de cada atividade.
 |Revisão da Sprint|--|--|A revisão da sprint é um ritual do [Scrum][scrum] que visa expor todas as funcionalidades e histórias de usuário que foram desenvolvidas naquela iteração, para todos os membros da equipe.|
 
 [scrum]:https://github.com/Desenho2018-1/pan-pan/wiki/Metodologia-Utilizada#scrum
+[arquitetura]:https://github.com/Desenho2018-1/pan-pan/wiki/Documento-de-Arquitetura
