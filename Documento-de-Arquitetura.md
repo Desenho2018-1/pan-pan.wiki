@@ -24,9 +24,9 @@ As restrições de implementação do sistema são:
 
 Uma lista com todos os requisitos do projeto pode ser encontrada no [Documento de Requisitos do Projeto][doc-requisitos]. Os requisitos não funcionas e seu mapeamento apra funcionalidades podem ser encontrados no [NFR][nfr].
 
-3. Representação Arquitetural  
+# 3. Representação Arquitetural  
 
-3.1 Visão Geral
+## 3.1 Visão Geral
 
 * Linguagem de programação utilizada.
 
@@ -35,7 +35,7 @@ O Spring MVC é um framework para a linguagem de programação [Java](java) que 
 * Explicação básica do MVC
 * Arquitetura do Spring MVC.
 
-3.2 Artefatos
+## 3.2 Artefatos
 A modelagem e o desenho da estrutura do projeto **Pan Pan** é feita com diferentes artefatos, com o objetivo de mostrar como a arquitetura se comporta de diferentes perspectivas. Os artefatos que serão utilizados para essa representação são:
 
 * Diagrama de Caso de Uso: Justificativa, link.
