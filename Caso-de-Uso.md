@@ -11,9 +11,7 @@
 
 O diagrama de caso de uso tem por finalidade auxiliar na comunicação entre os membros da equipe de desenvolvimento e o cliente. Ele consistem em um cenario onde demonstra como será a a interação do Ator com o as funcionalidade propostas pelo sistema.
 
-O caso de uso pode ser entendido como uma descrição de uma sequencia de atividades que o ator(agente externo ao sistema) utilizada dos recursos do sistema para realizar uma atividade.
-
-Um caso de uso é a descrição de um conjunto de ações, incluindo variantes, que o sistema realiza para chegar a um resultado de valor observável para um ator (Booch).
+O caso de uso pode ser entendido como uma descrição de uma sequencia de atividades que o ator(agente externo ao sistema) utilizada dos recursos do sistema para realizar uma atividade, cada caso de uso deve descrever uma utilização completa do software. Um caso de uso é a descrição de um conjunto de ações, incluindo variantes, que o sistema realiza para chegar a um resultado de valor observável para um ator (Booch).
 
 
 # 1.1 Diagrama
