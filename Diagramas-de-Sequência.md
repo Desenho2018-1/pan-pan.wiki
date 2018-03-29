@@ -4,7 +4,7 @@
 | Rodrigo Oliveira | 27/03 |
 | Rodrigo Oliveira | 28/03 |
 
-**Obs: Para alterações nos diagramas, criar conta em [visual-paradigm](https://online.visual-paradigm.com/features/uml-tool/) e importar o diagrama que você deseja alterar. Os diagramas ficam na pasta do google drive**
+**Obs: Para alterações nos diagramas, criar conta em [visual-paradigm](https://online.visual-paradigm.com/features/uml-tool/) e importar o diagrama que você deseja alterar. Os diagramas ficam na pasta do google drive.**
 
 # Feature 1.7 - Manter Usuário
 ## Critérios de Aceitação:
