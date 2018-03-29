@@ -4,20 +4,37 @@
 | ----- | ----- |
 |Josué Nascimento|28/03|
 |Roger Lenke | 28/03 |
+|Josué Nascimento|29/03|
 
---
 
-# 1. Diagrama de Caso de Uso
+# 1 Diagrama de Caso de Uso
 
-O diagrama de caso de uso tem por finalidade auxiliar na comunicação entre os membros da equipe de desenvolvimento e o cliente. Ele consiste em um cenário que visa demonstrar como será interação de um ator, seja este o usuário do sistema ou outro papel no contexto do projeto, com as funcionalidades que o sistema possui.
+O diagrama de caso de uso tem por finalidade auxiliar na comunicação entre os membros da equipe de desenvolvimento e o cliente. Ele consistem em um cenario onde demonstra como será a a interação do Ator com o as funcionalidade propostas pelo sistema.
 
-Como descrito no documento de [metodologia](https://github.com/Desenho2018-1/pan-pan/wiki/Metodologia-Utilizada#rational-unified-process-rup) os casos de uso serão utilizados com o objetivo de representar as [features][features] do sistema, de maneira que o ator é o usuário que se cadastra no **Pan-pan** e cada uma das elipses são funcionalidades anteriormente identificadas pela equipe.
+O caso de uso pode ser entendido como uma descrição de uma sequencia de atividades que o ator(agente externo ao sistema) utilizada dos recursos do sistema para realizar uma atividade.
 
-## 1.1 Diagrama
+Um caso de uso é a descrição de um conjunto de ações, incluindo variantes, que o sistema realiza para chegar a um resultado de valor observável para um ator (Booch).
+
+
+# 1.1 Diagrama
 [[images/casodeuso.png]]
 
-## 2. Referências
+Para editar o arquivo devem seguir os seguites passo:
 
-Caso de Uso. Disponível em  http://www.dsc.ufcg.edu.br/~sampaio/cursos/2007.1/Graduacao/SI-II/Uml/diagramas/usecases/usecases.htm . Acesso em 28/03/2018
+<p>
+<i>1. Entre no drive da disciplina<i/><br/>
+<i>2. Acesse baixe o arquivo Caso de Uso<i/><br/>
+<i>3. Importe na ferramenta astah community<i/><br/>
+<p/>
 
-[features]:https://github.com/Desenho2018-1/pan-pan/wiki/Requisitos-do-Projeto
+# 2. Referêncial Bibliografico
+
+Caso de Uso .Disponível em  http://www.dsc.ufcg.edu.br/~sampaio/cursos/2007.1/Graduacao/SI-II/Uml/diagramas/usecases/usecases.htm . Acesso em 28/03/2018
+
+Caso de Uso .Disponível em
+https://www.devmedia.com.br/o-que-e-uml-e-diagramas-de-caso-de-uso-introducao-pratica-a-uml/23408 29/03/2018
+
+G. Booch, J. Rumbaugh, I. Jacobson.
+UML, Guia do Usuário.  2005
+
+M. Fowler. UML Essencial,  2000.
