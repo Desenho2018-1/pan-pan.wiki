@@ -65,7 +65,7 @@ O Scaled Agile Framework (SAFe®) ajuda as empresas a enfrentar os desafios sign
 
 * <b>Spikes:</b> Representam atividades onde membros da equipe devem ganhar conhecimento para realizar atividades a a que eles foram propostas, basicamente se remete a incertezas do projeto. No contexto da disciplina esse tipo de mecanismo será utilizado para historias nas quais os membros da equipe encontre necessidade de ficar maior parte do tempo estudando do que realizando a atividade em si, história que forem spikes deverão ter ao seu card no ZenHub a tag spike e também não será exigido que ao final da sprint a história seja entregue mas deveram ser compartilhado o conhecimento adquirido com os membros da equipe caso não seja finalizada.
 
-*<b>Lean Bussines Case: É um templete de como se deve documentar os epicos do projeto, esse templete pode ser encontrado [aqui](https://github.com/Desenho2018-1/pan-pan/wiki/Rastreabilidade-de-Requisitos#12-%C3%89picos-e00) </b> 
+*<b>Lean Bussines Case:</b>  É um templete de como se deve documentar os epicos do projeto, esse templete pode ser encontrado [aqui](https://github.com/Desenho2018-1/pan-pan/wiki/Rastreabilidade-de-Requisitos#12-%C3%89picos-e00) 
 
 
 # Kanban
