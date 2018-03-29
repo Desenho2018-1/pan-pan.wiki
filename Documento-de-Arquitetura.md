@@ -2,6 +2,7 @@
 | Autor | Data |   
 | ----- | ----- |
 | Roger Lenke | 28/03 |
+| Rodrigo Oliveira | 29/03 |
 
 # 1. Introdução
 
