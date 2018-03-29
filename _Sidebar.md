@@ -13,7 +13,7 @@
 * [Rastreabilidade](https://github.com/Desenho2018-1/pan-pan/wiki/Rastreabilidade-de-Requisitos) 
 * [Processo de Qualidade](https://github.com/Desenho2018-1/pan-pan/wiki/Processo-de-Qualidade)
    * [Medição e Análise](https://github.com/Desenho2018-1/pan-pan/wiki/Medi%C3%A7%C3%A3o-An%C3%A1lise)
-* [Documento de Arquitetura]()
+* [Documento de Arquitetura][arquitetura]
 * [Modelagem do Sistema]()
     * [Diagrama de Classes]()
     * [Diagrama de Pacotes]()
@@ -28,3 +28,4 @@
 
 [brainstorm]:https://github.com/Desenho2018-1/pan-pan/wiki/Brainstorm
 [causa-e-efeito]:https://github.com/Desenho2018-1/pan-pan/wiki/Diagrama-de-Causa-e-Efeito
+[arquitetura]:https://github.com/Desenho2018-1/pan-pan/wiki/Documento-de-Arquitetura
