@@ -39,7 +39,7 @@ O Spring MVC é um framework para Java que tem como objetivo simplificar o desen
 * View, que é a camada onde é implementado a interface com a qual o usuário irá interagir.
 * Controller, que é a camada onde é implementada a lógica do sistema, fazendo a comunicação entre as duas outras camadas;
 
-O framework Spring implementa o MVC utilizado...
+O framework Spring em sua forma REST implementa o MVC utilizando a camada model para abstrair os recursos da API e ao invés de usar a camada view para exibir dados com html reponse, ele utiliza a camada controller para lidar com as HTTP requests e fornecer dados em formatos padrões para serem consumidos por uma aplicação client-side que lida com a exibição desses dados como bem desejar.
 
 * Arquitetura do Spring MVC.
 
