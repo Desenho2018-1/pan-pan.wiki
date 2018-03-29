@@ -8,7 +8,7 @@
 
 O diagrama de caso de uso tem por finalidade auxiliar na comunicação entre os membros da equipe de desenvolvimento e o cliente. Ele consistem em um cenario onde demonstra como será a a interação do Ator com o as funcionalidade propostas pelo sistema.
 
-Como descrito no documento de metodologia usaremos os casos de uso para representar as features do sistema, onde o ator é o usuário que se cadastra ao sistema e cada uma das elipses são as featureas anteriormente identificadas pela equipe.
+Como descrito no documento de [metodologia](https://github.com/Desenho2018-1/pan-pan/wiki/Metodologia-Utilizada#rational-unified-process-rup) usaremos os casos de uso para representar as features do sistema, onde o ator é o usuário que se cadastra ao sistema e cada uma das elipses são as featureas anteriormente identificadas pela equipe.
 
 ## 1.1 Diagrama
 [[images/casodeuso.png]]
