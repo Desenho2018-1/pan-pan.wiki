@@ -28,25 +28,42 @@ Uma lista com todos os requisitos do projeto pode ser encontrada no [Documento d
 
 ## 3.1 Visão Geral
 
+O projeto será implementado utilizando a linguagem de programação [Java](java), com um viés para o desenvolvimento Web. Para facilitar este desenvolvimento, será utilizado o framework Spring.
+
 * Linguagem de programação utilizada.
 
-O Spring MVC é um framework para a linguagem de programação [Java](java) que tem como objetivo simplificar o desenvolvimento web nesta linguagem, introduzindo componentes prontos e implementando o padrão _Model-View-Controller_.
+O Spring MVC é um framework para Java que tem como objetivo simplificar o desenvolvimento web nesta linguagem, introduzindo componentes prontos e implementando o padrão _Model-View-Controller_. Este padrão visa separar e organizar os elementos do sistema em três camadas diferentes:
 
-* Explicação básica do MVC
+* Model, que é a camada onde são descritos os modelos de dados que serão utilizados no sistema.
+* View, que é a camada onde é implementado a interface com a qual o usuário irá interagir.
+* Controller, que é a camada onde é implementada a lógica do sistema, fazendo a comunicação entre as duas outras camadas;
+
+O framework Spring implementa o MVC utilizado...
+
 * Arquitetura do Spring MVC.
 
 ## 3.2 Artefatos
 A modelagem e o desenho da estrutura do projeto **Pan Pan** é feita com diferentes artefatos, com o objetivo de mostrar como a arquitetura se comporta de diferentes perspectivas. Os artefatos que serão utilizados para essa representação são:
 
-* Diagrama de Caso de Uso: Justificativa, link.
-* Diagrama de Classes: Justificativa, link.
+* Diagrama de Caso de Uso: O diagrama de casos de uso é um diagrama que ajuda na comunicação entre os membros da equipe de desenvolvimento e o cliente, demonstrando os cenários nos quais os atores irão interagir com o sistema. O diagrama de caso de uso pode ser encontrado [aqui][caso-de-uso].
+* Diagrama de Classes: O diagrama de classes é um diagrama que tem como objetivo mapear de maneira clara a estrutura de um sistema, definindo suas classes, seus métodos e seus atributos, assim como as interações que as classes possuem umas com as outras, o que facilita a implementação da funcionalidade no código. Este artefato pode ser encontrado [aqui][classes].
 * Diagrama de Sequência: Justificativa, link.
-* Diagrama de Pacotes: Justificativa, link.
+* Diagrama de Pacotes: O diagrama de pacotes é um diagrama cujo objetivo é demonstrar a organização entre os elementos de um projeto. Apesar de ser normalmente utilizado em projetos de média e larga escala, o diagrama de pacotes é útil no projeto **Pan-pan** porque permite a equipe desenhar o sistema pensando em módulos e subsistemas. O diagrama de pacotes do projeto pode ser encontrado [aqui][pacotes].
 
 [processo]
 [java]:https://www.oracle.com/java/index.html
 [nfr]:https://github.com/Desenho2018-1/pan-pan/wiki/NFR
 [doc-requisitos]:https://github.com/Desenho2018-1/pan-pan/wiki/Requisitos-do-Projeto
 [caso-de-uso]:https://github.com/Desenho2018-1/pan-pan/wiki/Caso-de-Uso
+[classes]:
 [sequencia]:
 [pacotes]:
+
+## 4. Referências
+
+  UML Class Diagram Tutorial. https://www.lucidchart.com/pages/uml-class-diagram
+  Package Diagram. https://www.uml-diagrams.org/package-diagrams.html
+  Web MVC Framework. https://docs.spring.io/spring/docs/3.2.x/spring-framework-reference/html/mvc.html
+  Spring Web MVC. https://docs.spring.io/spring/docs/current/spring-framework-reference/web.html
+  MVC Framework - Introduction.
+  https://www.tutorialspoint.com/mvc_framework/mvc_framework_introduction.htm
