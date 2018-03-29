@@ -16,13 +16,13 @@ Em orientação a objetos classes são representações de objetos. Um objeto de
 
 As modelagens no projeto pan-pan seguirão o seguinte processo:
 
-<b>Priorização de história de usuário:<b/> A equipe irá  priorizar a historia de acordo com a definição do PO do projeto.
+<b>Priorização de história de usuário:</b> A equipe irá  priorizar a historia de acordo com a definição do PO do projeto.
 
-<b>Desenvolvimento da história de usuário:<b/> A historia será desenvolvida dentro do tempo da sprint pelo componente ou componentes pertencentes a equipe de desenvolvimento.
+<b>Desenvolvimento da história de usuário:</b> A historia será desenvolvida dentro do tempo da sprint pelo componente ou componentes pertencentes a equipe de desenvolvimento.
 
-<b>Testar historia:<b/> Todas novas classes e métodos criados durante o desenvolvimento deverão ser testados afim de verificar a qualidade do produto em desenvolvimento.
+<b>Testar historia:</b> Todas novas classes e métodos criados durante o desenvolvimento deverão ser testados afim de verificar a qualidade do produto em desenvolvimento.
 
-<b>Atualizar diagrama:<b/> As novas classes que foram criadas no desenvolvimento e as classes que foram modificadas durante o desenvolvimento deverão ser representadas/atualizadas no diagrama de classes do projeto.
+<b>Atualizar diagrama:</b> As novas classes que foram criadas no desenvolvimento e as classes que foram modificadas durante o desenvolvimento deverão ser representadas/atualizadas no diagrama de classes do projeto.
 
 
 ## 2 Diagrama de classe 
