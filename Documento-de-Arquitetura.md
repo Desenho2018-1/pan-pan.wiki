@@ -56,8 +56,8 @@ A modelagem e o desenho da estrutura do projeto **Pan Pan** é feita com diferen
 [nfr]:https://github.com/Desenho2018-1/pan-pan/wiki/NFR
 [doc-requisitos]:https://github.com/Desenho2018-1/pan-pan/wiki/Requisitos-do-Projeto
 [caso-de-uso]:https://github.com/Desenho2018-1/pan-pan/wiki/Caso-de-Uso
-[classes]:
 [sequencia]:https://github.com/Desenho2018-1/pan-pan/wiki/Diagramas-de-Sequ%C3%AAncia
+[classes]:
 [pacotes]:
 
 ## 4. Referências
