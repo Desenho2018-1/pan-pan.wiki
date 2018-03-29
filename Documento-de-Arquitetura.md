@@ -62,10 +62,10 @@ A modelagem e o desenho da estrutura do projeto **Pan Pan** é feita com diferen
 
 ## 4. Referências
 
-  UML Class Diagram Tutorial. https://www.lucidchart.com/pages/uml-class-diagram
-  Package Diagram. https://www.uml-diagrams.org/package-diagrams.html
-  Web MVC Framework. https://docs.spring.io/spring/docs/3.2.x/spring-framework-reference/html/mvc.html
-  Spring Web MVC. https://docs.spring.io/spring/docs/current/spring-framework-reference/web.html
-  Spring REST. https://spring.io/guides/gs/rest-service/
-  MVC Framework - Introduction.
-  https://www.tutorialspoint.com/mvc_framework/mvc_framework_introduction.htm
+  UML Class Diagram Tutorial. https://www.lucidchart.com/pages/uml-class-diagram<br/>
+  Package Diagram. https://www.uml-diagrams.org/package-diagrams.html<br/>
+  Web MVC Framework. https://docs.spring.io/spring/docs/3.2.x/spring-framework-reference/html/mvc.html<br/>
+  Spring Web MVC. https://docs.spring.io/spring/docs/current/spring-framework-reference/web.html<br/>
+  Spring REST. https://spring.io/guides/gs/rest-service/<br/>
+  MVC Framework - Introduction.<br/>
+  https://www.tutorialspoint.com/mvc_framework/mvc_framework_introduction.htm<br/>
