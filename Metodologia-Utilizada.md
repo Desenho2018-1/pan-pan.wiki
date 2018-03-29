@@ -61,7 +61,7 @@ O Scaled Agile Framework (SAFe®) ajuda as empresas a enfrentar os desafios sign
 
 * <b>RoadMap:</b> É um cronograma baseado nas features do projeto, onde se é possivel mapear o tempo de execução de cada featura levando em consideração a duração do projeto. Na disciplna utilizaremos a o RoadMap para gerencia o projeto com base nas feature em função do tempo do projeto.
 * <b>Níveis de Requisito:</b> Utilizaremos os níveis de requisito apresentados pelo SAFe (Épico -> Feature -> História), para uma melhor rastreabilidade e consequentemente um melhor gerenciamento dos requisitos do projeto.
-* <b>Spikes:</b> Representam atividades onde membros da equipe devem ganhar conhecimento para realizar atividades a a que eles foram propostas
+* <b>Spikes:</b> Representam atividades onde membros da equipe devem ganhar conhecimento para realizar atividades a a que eles foram propostas, basicamente se remete a incertezas do projeto. No contexto da disciplina esse tipo de mecanismo será utilizado para historias nas quais os membros da equipe encontre necessidade de ficar maior parte do tempo estudando do que realizando a atividade em si, história que forem spikes deverão ter ao seu card no ZenHub a tag spike e também não será exigido que ao final da sprint a história seja entregue mas deveram ser compartilhado o conhecimento adquirido com os membros da equipe caso não seja finalizada.
 
 # Kanban
 
