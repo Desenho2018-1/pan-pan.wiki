@@ -23,7 +23,7 @@ No projeto **Pan Pan**, esse processo base foi adaptado para incluir a fase de *
 
 A imagem abaixo descreve o processo geral, mostrando os subprocessos que o compõem. É importante lembrar que essas fases são iterativas, e alterações nos artefatos produzidos pelas atividades podem ser feitas conforme o necessário.
 
-[[images/processo-pan-pan-3.png]]
+[[images/processo-pan-pan-4.png]]
 
 [Clique aqui para abrir uma versão ampliada do processo](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/processo-pan-pan.png)
 
@@ -80,6 +80,7 @@ Abaixo segue a descrição de cada atividade.
 
 |Atividade|Entrada|Saída|Descrição|
 |:--:|:--:|:--:|:--:|
+|Planejar Roadmap do Projeto|Features|Roadmap|A atividade de planejar o roadmap do projeto tem como objetivo permitir a equipe que realize um planejamento de quando as features do projeto serão executadas e de qual será a duração do projeto. Esta atividade recebe as features como entradas para produzir o **Roadmap**. O **Roadmap** é um artefato do SAFe que representa um planejamento do projeto ao longo prazo. No **Pan-pan**, o Roadmap pode ser encontrado na página de [milestones do projeto][milestone].
 |Desenvolver Arquitetura do Projeto|--|Documento de Arquitetura|Esta atividade tem como objetivo permitir com que a equipe faça um estudo e planeje, em alto nível, qual será a arquitetura do projeto. Esta decisão inclui definir a linguagem de programaçãoa ser utilizada e sua versão, as restrições e limitações de desenvolvimento, e o nível mais alto de arquitetura. Todas estas decisões devem estar presentes no [Documento de Arquitetura][arquitetura]|
 |Planejar Release|Features Priorizadas|Product Backlog, Diagrama de Classes, Diagrama de Caso de Uso|A atividade de Planejar release tem como objetivo tornar específicos quais serão os passos necessários para a implementação de uma **feature** priorizada, descrevendo-as por meio de **Histórias de Usuário**. Uma história de usuário é um pequeno pedaço de uma funcionalidade do usuário descrita utilizando a **voz do usuário**. O conjunto de histórias de usuário que descrevem uma feature formam o artefato conhecido como **Product Backlog**. Além deste artefato, essa atividade também tem como objetivo realizar o planejamento arquitetural da funcionalidade, utiliando o Diagrama de Classes e o Diagrama de Caso de Uso. É importante ressaltar que não serão feitos artefatos diferentes para cada Feature. Ao invés disso, a cada release, uma feature será planejada arquiteturalmente e esse planejamento será integrado aos artefatos já existentes.|
 |Planejar Iteração|Product Backlog|Sprint Backlog|A atividade de **Planejar Iteração** descreve o planejamento das iterações a serem realizadas para o desenvolvimento de uma história de usuário, as **Sprints**. Uma sprint é um período de uma semana na qual os desenvolvedores realizam a codificação necessária para finalizar uma história de usuário. O planejamento desta sprint escolhe quais serão as histórias a serem desenvolvidas neste período de uma semana, assim como a especificação de cada uma das histórias em **Tasks** e **Critérios de Aceitação**, que ajudam os desenvolvedores a saberem qual serão os passos necessários para a finalização de uma história e o que é necessário para que ela seja aceita.|
@@ -101,3 +102,4 @@ Abaixo segue a descrição de cada atividade.
 
 [scrum]:https://github.com/Desenho2018-1/pan-pan/wiki/Metodologia-Utilizada#scrum
 [arquitetura]:https://github.com/Desenho2018-1/pan-pan/wiki/Documento-de-Arquitetura
+[milestone]:https://github.com/Desenho2018-1/pan-pan/milestones
