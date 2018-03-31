@@ -48,10 +48,10 @@ O framework Spring em sua forma REST implementa o MVC utilizando a camada model 
 ## 3.2 Artefatos
 A modelagem e o desenho da estrutura do projeto **Pan Pan** é feita com diferentes artefatos, com o objetivo de mostrar como a arquitetura se comporta de diferentes perspectivas. Os artefatos que serão utilizados para essa representação são:
 
-* Diagrama de Caso de Uso: O diagrama de casos de uso é um diagrama que ajuda na comunicação entre os membros da equipe de desenvolvimento e o cliente, demonstrando os cenários nos quais os atores irão interagir com o sistema. O diagrama de caso de uso pode ser encontrado [aqui][caso-de-uso].
-* Diagrama de Classes: O diagrama de classes é um diagrama que tem como objetivo mapear de maneira clara a estrutura de um sistema, definindo suas classes, seus métodos e seus atributos, assim como as interações que as classes possuem umas com as outras, o que facilita a implementação da funcionalidade no código. Este artefato pode ser encontrado [aqui][classes].
-* Diagrama de Sequência: O diagrama de sequência é um diagrama que ilustra o ciclo de vida de uma interação entre objetos, permitindo ter uma visão determinística da sequência em que cada ação acontece. Neste projeto teremos um diagrama de sequência para cada critério de aceitação de uma feature. Estes artefatos podem ser encontrados [aqui][sequencia].
-* Diagrama de Pacotes: O diagrama de pacotes é um diagrama cujo objetivo é demonstrar a organização entre os elementos de um projeto. Apesar de ser normalmente utilizado em projetos de média e larga escala, o diagrama de pacotes é útil no projeto **Pan-pan** porque permite a equipe desenhar o sistema pensando em módulos e subsistemas. O diagrama de pacotes do projeto pode ser encontrado [aqui][pacotes].
+* <b>Diagrama de Caso de Uso:</b> O diagrama de casos de uso é um diagrama que ajuda na comunicação entre os membros da equipe de desenvolvimento e o cliente, demonstrando os cenários nos quais os atores irão interagir com o sistema. O diagrama de caso de uso pode ser encontrado [aqui][caso-de-uso].
+* <b>Diagrama de Classes:</b> O diagrama de classes é um diagrama que tem como objetivo mapear de maneira clara a estrutura de um sistema, definindo suas classes, seus métodos e seus atributos, assim como as interações que as classes possuem umas com as outras, o que facilita a implementação da funcionalidade no código. Este artefato pode ser encontrado [aqui](https://github.com/Desenho2018-1/pan-pan/wiki/Caso-de-Uso).
+* <b>Diagrama de Sequência:</b> O diagrama de sequência é um diagrama que ilustra o ciclo de vida de uma interação entre objetos, permitindo ter uma visão determinística da sequência em que cada ação acontece. Neste projeto teremos um diagrama de sequência para cada critério de aceitação de uma feature. Estes artefatos podem ser encontrados [aqui](https://github.com/Desenho2018-1/pan-pan/wiki/Diagramas-de-Sequ%C3%AAncia).
+* <b>Diagrama de Pacotes:</b> O diagrama de pacotes é um diagrama cujo objetivo é demonstrar a organização entre os elementos de um projeto. Apesar de ser normalmente utilizado em projetos de média e larga escala, o diagrama de pacotes é útil no projeto **Pan-pan** porque permite a equipe desenhar o sistema pensando em módulos e subsistemas. O diagrama de pacotes do projeto pode ser encontrado (aqui)[https://github.com/Desenho2018-1/pan-pan/wiki/Diagrama-de-Pacotes].
 
 [processo]:https://github.com/Desenho2018-1/pan-pan/wiki/Processo
 [java]:https://www.oracle.com/java/index.html
@@ -67,10 +67,10 @@ A modelagem e o desenho da estrutura do projeto **Pan Pan** é feita com diferen
 
 As tecnologias que serãoo utilizadas no projeto serão as seguintes
 
-* Java : Linguagem de programação que será utilizada para elaboração do backend da aplicação, por ser uma linguagem puramente moldada no paradigma de Orientação a Objetos acaba por ser um excelente escolha para ser aplicada no projeto pan pan no contexto da disciplina de desenho de software. 
-* Spring : É um dos frameworks java mais utilizado no mercado, esse framework implementa um grande numero de funções como como injeção de dependência, persistência de dados permitindo assim mais facilidade para o desenvolvimento do projeto, além de ser desenvolvido em cima do padrão de projeto front controller que um padrão que trata todas as solicitações web de uma aplicação roteando para ações ou comando específicos. 
-* Mysql : Banco de dados relacional que será responsável por persistir os dados da aplicação. 
-* React : uma biblioteca javascrit declarativa baseada em componentes, cujo o objetivo é permitir a construção de interfaces de usuário.
+* <b>Java :</b> Linguagem de programação que será utilizada para elaboração do backend da aplicação, por ser uma linguagem puramente moldada no paradigma de Orientação a Objetos acaba por ser um excelente escolha para ser aplicada no projeto pan pan no contexto da disciplina de desenho de software. 
+* <b>Spring :</b> É um dos frameworks java mais utilizado no mercado, esse framework implementa um grande numero de funções como como injeção de dependência, persistência de dados permitindo assim mais facilidade para o desenvolvimento do projeto, além de ser desenvolvido em cima do padrão de projeto front controller que um padrão que trata todas as solicitações web de uma aplicação roteando para ações ou comando específicos. 
+* <b>Mysql :</b> Banco de dados relacional que será responsável por persistir os dados da aplicação. 
+* <b>React :</b> uma biblioteca javascrit declarativa baseada em componentes, cujo o objetivo é permitir a construção de interfaces de usuário.
 ## 5. Referências
 
   UML Class Diagram Tutorial. https://www.lucidchart.com/pages/uml-class-diagram<br/>
