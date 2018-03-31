@@ -83,17 +83,17 @@ O monitoramento e o controle de todas as atividades do projeto será feito somen
 
 #### 7.1.1 Definir milestone
 
-O planejamento do Projeto **Pan Pan** será realizado por **milestones**. Uma milestone é um marco no ciclo de vida de um projeto. Ela indica em qual ponto no projeto haverá uma mudança de fase, uma grande entrega, ou outro evento importante.
+O planejamento do Projeto **Pan Pan** será realizado por **milestones**, que representarão **releases** num **roadmap**. Uma milestone é um marco no ciclo de vida de um projeto. Ela indica em qual ponto no projeto haverá uma mudança de fase, uma grande entrega, ou outro evento importante. A página de [milestones do projeto][milestones] representará, no **Pan-Pan**, um **roadmap**, que é o planejamento a longo prazo das entredas de um projeto. Mais informações sobre o artefato **roadmap** podem ser encontradas na página das [metodologias utilizadas][metodologia].
 
 Neste projeto, as **milestones** são definidas de acordo com o [Plano de Ensino da Disciplina de Arquitetura e Desenho de Softwaare](https://aprender.ead.unb.br/mod/resource/view.php?id=46155). Novas milestones podem ser criadas de acordo com mudanças neste plano de ensino, ou de acordo com novas demandas da equipe.
 
 #### 7.1.2 Definir atividades da milestone
 
-Esta atividade tem como objetivo escolher quais serão as atividades que vão ser realizadas no prazo de uma milestone. A escolha destas atividades se dará com a **demanda de artefatos** ou de acordo com o **product backlog**.
+Esta atividade tem como objetivo escolher quais serão as atividades que vão ser realizadas no prazo de uma milestone. A escolha destas atividades se dará com a **demanda de artefatos** ou de acordo com as [Features do Projeto][doc-requisitos]..
 
-A **demanda de artefatos** está mais ligada a fase de planejamento de um projeto. Ela descreve quais são os artefatos exigidos pelo [Plano de Ensino](), ou artefatos que a equipe de projeto acha necessário ter. Um **artefato** é um conjunto de informações auto-descritivas e concretas que auxiliam a um gerente de projeto a gerenciar esse mesmo projeto ([Nigam & Caswell, 2003](https://dl.acm.org/citation.cfm?id=1014805)). Exemplos de artefatos são os planos de gerenciamento, o documento de requisitos, ou mesmo este cronograma.
+A **demanda de artefatos** está ligada a fase de planejamento de um projeto. Ela descreve quais são os artefatos exigidos pelo [Plano de Ensino](), ou artefatos que a equipe de projeto acha necessário ter. Um **artefato** é um conjunto de informações auto-descritivas e concretas que auxiliam a um gerente de projeto a gerenciar esse mesmo projeto ([Nigam & Caswell, 2003](https://dl.acm.org/citation.cfm?id=1014805)). Exemplos de artefatos são os planos de gerenciamento, o documento de requisitos, ou mesmo este cronograma.
 
-O **product backlog** é o conjunto de histórias de usuário, ou funcionalidades, que serão realizadas no prazo de uma milestone. Mais informações sobre o **product backlog** podem ser encontradas em []().
+Uma **feature** é uma funcionalidade que o usuário poderá realizar no sistema. As features do **Pan-Pan** serão concluídas por meio da realização de **Histórias de Usuário**, que serão implementadas pela equipe para entregar o valor da feature.
 
 #### 7.1.3 Priorizar atividades da milestone
 
@@ -104,17 +104,17 @@ As atividades da milestone devem ser priorizadas, de maneira que sempre sejam co
 
 As atividades que agregarem mais valor para o cliente do projeto serão alocadas prioritariamente em relação às atividades que são mais importantes para a equipe. É importante saber que **está estrutura de priorização pode mudar de acordo com a dependência entre atividades, ou de acordo com novas entregas adicionadas ao [Plano de Ensino]()**.
 
+Para a priorização das **features**, foi utilizado o método Moscow. Este método e sua aplicação podem ser encontrados no [Documento de Engenharia de Requisitos][requisitos] e no [Documento de Requisitos do Projeto][doc-requisitos].
+
 A decisão da importância de uma atividade é papel do [Product Owner]().
 
-#### 7.1.4 Alocar no Roadmap
+#### 7.1.4 Desenvolver Atividades da Milestone
 
-Caso a atividade priorizada na milestone seja uma  **funcionalidade**, ela será alocada no [Roadmap](). O Roadmap é um artefato do [SAFE]() que é um cronograma e uma previsão de quando cada feature será finalizada.
+A atividade de desenvolver atividades da milestone indica que os membros da equipe devem realizar as atividades da milestone em ordem de priorização, de maneira a sempre realizar o que é mais importante no momento. É importante perceber que as atividades podem ser feitas em paralelo, para que o conteúdo da milestone seja finalizado o mais rápido possível.
 
-#### 7.1.5 Definir Deadline
+Outro fator importante a se perceber é a necessidade da **atualização do kanban** no desenvolvimento e finalização de uma atividade da milestone. Isto é importante porque é pelo kanban que será feito o controle das tarefas do projeto, assim como o controle do fluxo de atividades e a identificação de qual o estado de cada atividade causa maior gargalo.
 
-Caso a atividade priorizada na milestone esteja relacionada a produção de um artefato, este terá uma **deadline** definida para a sua entrega. Isso acontece porque a equipe entende que a produção de artefatos deve ser **independente de sprints**, já que a maior parte dos artefatos será produzida na fase de pré-planejamento, onde não existem sprints.
-
-As deadlines para a produção de um artefato serão definidas de maneira arbitrária pelos membros da equipe, assim como a escolha do membro que irá produzí-lo.
+Uma explicação de como funciona o **kanban** e seu contexto no projeto pode ser encontrada no [Documento de Metodologias do Projeto][metodologia].
 
 ## 8. Referências
 * PMI. *Um guia do conhecimento em gerenciamento de projetos.* Guia PMBOK® 5a. ed. - EUA: Project Management Institute, 2013
