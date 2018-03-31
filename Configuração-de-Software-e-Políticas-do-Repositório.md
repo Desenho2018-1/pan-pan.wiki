@@ -108,7 +108,7 @@ As atividades que agregarem mais valor para o cliente do projeto serão alocadas
 
 Para a priorização das **features**, foi utilizado o método Moscow. Este método e sua aplicação podem ser encontrados no [Documento de Engenharia de Requisitos][requisitos] e no [Documento de Requisitos do Projeto][doc-requisitos].
 
-A decisão da importância de uma atividade é papel do [Product Owner]().
+A decisão da importância de uma atividade é papel do [Product Owner](https://github.com/Desenho2018-1/pan-pan/wiki/Metodologia-Utilizada#scrum).
 
 #### 7.1.4 Desenvolver Atividades da Milestone
 
@@ -122,3 +122,7 @@ Uma explicação de como funciona o **kanban** e seu contexto no projeto pode se
 * PMI. *Um guia do conhecimento em gerenciamento de projetos.* Guia PMBOK® 5a. ed. - EUA: Project Management Institute, 2013
 
 * **PlataformaJogosUnB**. Plano de Gerenciamento de Configuração de Software. Disponível em <[https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o-de-Software](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o-de-Software)>
+
+[metodologia]:https://github.com/Desenho2018-1/pan-panis/wiki/Metodologia-Utilizada
+[requisitos]:https://github.com/Desenho2018-1/pan-pan/wiki/Engenharia-de-Requisitos
+[doc-requisitos]:https://github.com/Desenho2018-1/pan-pan/wiki/Requisitos-do-Projeto
