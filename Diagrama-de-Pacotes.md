@@ -12,5 +12,7 @@ No projeto pan-pan a arquitetura existente para elaborar a diagramação de paco
 
 [[images/diagramaPacotes.png]]
 
+Para eventuais atualizações do diagrama será utilizado o seguinte processo descrito [aqui](https://github.com/Desenho2018-1/pan-pan/wiki/Diagrama-de-classe#11-gerenciamento-de-diagrama%C3%A7%C3%A3o-de-classe)
+
 ## 2. Referencial teorico
 Diagrama de pacotes .Disponível em https://web.fe.up.pt/~jpf/teach/POO/pacotes.pdf acessado em 31/03/2018
