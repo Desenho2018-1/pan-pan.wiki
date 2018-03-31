@@ -4,6 +4,7 @@
 | Roger Lenke | 28/03 |
 | Rodrigo Oliveira | 29/03 |
 | Roger Lenke | 31/03 |
+|Josué Nascimento|31/03|
 
 # 1. Introdução
 
@@ -62,7 +63,15 @@ A modelagem e o desenho da estrutura do projeto **Pan Pan** é feita com diferen
 [pacotes]:
 [plano-de-ensino]:https://aprender.ead.unb.br/mod/resource/view.php?id=46155
 
-## 4. Referências
+## 4. Tecnologias utilizadas 
+
+As tecnologias que serãoo utilizadas no projeto serão as seguintes
+
+* Java : Linguagem de programação que será utilizada para elaboração do backend da aplicação, por ser uma linguagem puramente moldada no paradigma de Orientação a Objetos acaba por ser um excelente escolha para ser aplicada no projeto pan pan no contexto da disciplina de desenho de software. 
+* Spring : É um dos frameworks java mais utilizado no mercado, esse framework implementa um grande numero de funções como como injeção de dependência, persistência de dados permitindo assim mais facilidade para o desenvolvimento do projeto, além de ser desenvolvido em cima do padrão de projeto front controller que um padrão que trata todas as solicitações web de uma aplicação roteando para ações ou comando específicos. 
+* Mysql : Banco de dados relacional que será responsável por persistir os dados da aplicação. 
+* React : Uma biblioteca JavaScrit utilizada para construção de paginas web 
+## 5. Referências
 
   UML Class Diagram Tutorial. https://www.lucidchart.com/pages/uml-class-diagram<br/>
   Package Diagram. https://www.uml-diagrams.org/package-diagrams.html<br/>
