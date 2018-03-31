@@ -19,7 +19,7 @@ O processo geral foi baseado no guia para o planejamento ágil de [Koppensteiner
 1. Pré-Planejamento, onde são elicitados a visão do projeto, o roadmap, os requisitos e o custo do projeto.
 2. Planejamento, onde é definido o planejamento das releases e das iterações.
 
-No projeto **Pan Pan**, esse processo base foi adaptado para incluir a fase de **Desenvolvimento**, onde desenvolvimento do projeto durante as iterações são definidos. As fases anteriores também tiveram acrecidas atividades extras para melhor se adaptar às necessidades da equipe.
+No projeto **Pan Pan**, esse processo base foi adaptado para incluir a fase de **Desenvolvimento**, onde desenvolvimento do projeto durante as iterações é detalhado. As fases anteriores também tiveram acrecidas atividades extras para melhor se adaptar às necessidades da equipe.
 
 A imagem abaixo descreve o processo geral, mostrando os subprocessos que o compõem. É importante lembrar que essas fases são iterativas, e alterações nos artefatos produzidos pelas atividades podem ser feitas conforme o necessário.
 
