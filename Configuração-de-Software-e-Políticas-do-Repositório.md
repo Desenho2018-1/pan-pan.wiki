@@ -7,6 +7,8 @@
 |25/03|Pablo Diego|
 |26/03|Álax Alves|
 |27/03|Roger Lenke|
+|31/03|Roger Lenke|
+
 
 ## 1. Introdução
 Neste documento, será descrito o planejamento dos principais itens relevantes em relação a Gerência de Configuração do Projeto. Objetiva-se por meio deste, definir as Políticas de Configuração do projeto, que serão utilizadas ao longo do desenvolvimento e manutenção do mesmo. 
