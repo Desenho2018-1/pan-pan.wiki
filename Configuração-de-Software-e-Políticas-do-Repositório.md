@@ -123,6 +123,7 @@ Uma explicação de como funciona o **kanban** e seu contexto no projeto pode se
 
 * **PlataformaJogosUnB**. Plano de Gerenciamento de Configuração de Software. Disponível em <[https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o-de-Software](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o-de-Software)>
 
+[milestones]:https://aprender.ead.unb.br/mod/resource/view.php?id=46155
 [metodologia]:https://github.com/Desenho2018-1/pan-panis/wiki/Metodologia-Utilizada
 [requisitos]:https://github.com/Desenho2018-1/pan-pan/wiki/Engenharia-de-Requisitos
 [doc-requisitos]:https://github.com/Desenho2018-1/pan-pan/wiki/Requisitos-do-Projeto
