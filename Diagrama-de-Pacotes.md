@@ -1,0 +1,7 @@
+# 1. Diagrama de Pacotes
+Pacotes são conjuntos de elementos agrupados, esses elementos podendo ser classes, interfaces e até mesmo outros pacotes, os elementos que são semanticamente relacionados compõem os pacotes. Os diagramas de pacotes representam uma visão macro dos componentes do projeto, onde é possível observar a existência dos relacionamentos existentes no projeto.
+No projeto pan-pan a arquitetura existente para elaborar a diagramação de pacotes é descrita [aqui](https://github.com/Desenho2018-1/pan-pan/wiki/Documento-de-Arquitetura#3-representa%C3%A7%C3%A3o-arquitetural), partindo desta arquitetura temos o seguinte diagrama:
+
+[[images/diagramaPacotes.png]]
+
+## 2. Referencial teorico 
