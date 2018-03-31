@@ -3,6 +3,7 @@
 | ----- | ----- |
 | Roger Lenke | 28/03 |
 | Rodrigo Oliveira | 29/03 |
+| Roger Lenke | 31/03 |
 
 # 1. Introdução
 
@@ -59,6 +60,7 @@ A modelagem e o desenho da estrutura do projeto **Pan Pan** é feita com diferen
 [sequencia]:https://github.com/Desenho2018-1/pan-pan/wiki/Diagramas-de-Sequ%C3%AAncia
 [classes]:
 [pacotes]:
+[plano-de-ensino]:https://aprender.ead.unb.br/mod/resource/view.php?id=46155
 
 ## 4. Referências
 
