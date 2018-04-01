@@ -4,6 +4,7 @@
 | Josué Nascimento | 29/03 |
 | Matheus Joranhezon | 31/03 |
 | Matheus Joranhezon | 01/04 |
+| Matheus Joranhezon | 01/04 |
 
 
 # 1. Diagrama de classe
@@ -31,8 +32,8 @@ As modelagens no projeto pan-pan seguirão o seguinte processo:
 
 Abaixo é possível observar o diagrama de classe do projeto:
 
-[[images/DiagramaClasse.png]]
-[[images/DiagramaClasseController.png]]
+[[images/DiagramaClasse2.0.png]]
+
 
 ## 3. Referencial teórico
 
