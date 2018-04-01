@@ -5,6 +5,7 @@
 | Matheus Joranhezon | 31/03 |
 | Matheus Joranhezon | 01/04 |
 | Matheus Joranhezon | 01/04 |
+| Rodrigo Oliveira | 01/04 |
 
 
 # 1. Diagrama de classe
