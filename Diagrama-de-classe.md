@@ -33,7 +33,7 @@ As modelagens no projeto pan-pan seguirão o seguinte processo:
 
 Abaixo é possível observar o diagrama de classe do projeto:
 
-[[images/DiagramaController]]
+[[images/DiagramaController.png]]
 
 
 ## 3. Referencial teórico
