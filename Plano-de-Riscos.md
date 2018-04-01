@@ -26,6 +26,8 @@ Os riscos podem ser categorizados da seguinte forma:
 
 A estrutura análitica de riscos serve como um guia para auxiliar na análise do contexto mostrando as principais categorias em que se encaixam os riscos do projeto. Essas categorias estão listadas acima, além disso a EAR terá subcategorias que especificam os riscos do projeto.
 
+![](http://oi64.tinypic.com/33nfdoh.jpg)
+
 ### 3. Análise SWOT(Forças, Fraquezas, Oportunidades e Ameaças)
 
 O _SWOT_ é uma importante ferramenta de gerenciamento utilizada para recolher dados que caracterizam o ambiente interno e externo da equipe possibilitando uma macro visualização de problemas e riscos ao projeto.
