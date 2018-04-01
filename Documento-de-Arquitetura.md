@@ -29,7 +29,16 @@ Uma lista com todos os requisitos do projeto pode ser encontrada no [Documento d
 
 # 3. Representação Arquitetural  
 
-## 3.1 Visão Geral
+## 3.1. Tecnologias utilizadas 
+
+As tecnologias que serãoo utilizadas no projeto serão as seguintes
+
+* <b>Java :</b> Linguagem de programação que será utilizada para elaboração do backend da aplicação, por ser uma linguagem puramente moldada no paradigma de Orientação a Objetos acaba por ser um excelente escolha para ser aplicada no projeto pan pan no contexto da disciplina de desenho de software. 
+* <b>Spring :</b> É um dos frameworks java mais utilizado no mercado, esse framework implementa um grande numero de funções como como injeção de dependência, persistência de dados permitindo assim mais facilidade para o desenvolvimento do projeto, além de ser desenvolvido em cima do padrão de projeto front controller que um padrão que trata todas as solicitações web de uma aplicação roteando para ações ou comando específicos. 
+* <b>Mysql :</b> Banco de dados relacional que será responsável por persistir os dados da aplicação. 
+* <b>React :</b> uma biblioteca javascrit declarativa baseada em componentes, cujo o objetivo é permitir a construção de interfaces de usuário.
+
+## 3.2 Visão Geral
 
 O projeto **Pan-pan** será implementado com uma arquitetura similar ao modelo **cliente-servidor**. Neste modelo, o cliente é o lado do sistema que usufrui os serviços oferecidos pelo servidor. Neste projeto, a separação entre estes dois módulos se dará pela construção separada de um módulo **front-end**, que tem como objetivo organizar a parte apresentacional do sistema, enquanto o módulo **back-end** implementará as funcionalidades.
 
@@ -39,9 +48,9 @@ O módulo **back-end** será implementado na linguagem de programação [Java](j
 
 O Spring MVC é um framework para Java que tem como objetivo simplificar o desenvolvimento web nesta linguagem, introduzindo componentes prontos e implementando o padrão _Model-View-Controller_. Este padrão visa separar e organizar os elementos do sistema em três camadas diferentes:
 
-* Model, que é a camada onde são descritos os modelos de dados que serão utilizados no sistema.
-* View, que é a camada onde é implementado a interface com a qual o usuário irá interagir.
-* Controller, que é a camada onde é implementada a lógica do sistema, fazendo a comunicação entre as duas outras camadas;
+* <b>Model:</b> que é a camada onde são descritos os modelos de dados que serão utilizados no sistema.
+* <b>View:</b> que é a camada onde é implementado a interface com a qual o usuário irá interagir.
+* <b>Controller:</b> que é a camada onde é implementada a lógica do sistema, fazendo a comunicação entre as duas outras camadas;
 
 O framework Spring em sua forma REST implementa o MVC utilizando a camada model para abstrair os recursos da API. Ao invés de usar a camada view para exibir dados com html reponse, ele utiliza a camada controller para lidar com as HTTP requests e fornecer dados em formatos padrões para serem consumidos por uma aplicação client-side que lida com a exibição desses dados como bem desejar.
 
@@ -63,15 +72,7 @@ A modelagem e o desenho da estrutura do projeto **Pan Pan** é feita com diferen
 [pacotes]:
 [plano-de-ensino]:https://aprender.ead.unb.br/mod/resource/view.php?id=46155
 
-## 4. Tecnologias utilizadas 
-
-As tecnologias que serãoo utilizadas no projeto serão as seguintes
-
-* <b>Java :</b> Linguagem de programação que será utilizada para elaboração do backend da aplicação, por ser uma linguagem puramente moldada no paradigma de Orientação a Objetos acaba por ser um excelente escolha para ser aplicada no projeto pan pan no contexto da disciplina de desenho de software. 
-* <b>Spring :</b> É um dos frameworks java mais utilizado no mercado, esse framework implementa um grande numero de funções como como injeção de dependência, persistência de dados permitindo assim mais facilidade para o desenvolvimento do projeto, além de ser desenvolvido em cima do padrão de projeto front controller que um padrão que trata todas as solicitações web de uma aplicação roteando para ações ou comando específicos. 
-* <b>Mysql :</b> Banco de dados relacional que será responsável por persistir os dados da aplicação. 
-* <b>React :</b> uma biblioteca javascrit declarativa baseada em componentes, cujo o objetivo é permitir a construção de interfaces de usuário.
-## 5. Referências
+## 4. Referências
 
   UML Class Diagram Tutorial. https://www.lucidchart.com/pages/uml-class-diagram<br/>
   Package Diagram. https://www.uml-diagrams.org/package-diagrams.html<br/>
