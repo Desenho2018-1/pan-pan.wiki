@@ -4,7 +4,7 @@
 | Álax Alves | 26/03 |
 | Álax Alves | 01/04 |
 
-## 1. Introdução
+### 1. Introdução
 
 Este plano tem como finalidade identificar os possíveis riscos de um projeto para que eles sejam priorizados e para determinar que medidas devem ser tomadas caso qualquer um dos deles aconteçam. Tendo mapeado os riscos do projeto é possível reduzir a probabilidade de acontecerem riscos negativos e aumentar a de riscos positivos, tendo em mente que esse planejamento não é pontual, ou seja, ocorre durante todo o projeto.
 
@@ -20,9 +20,9 @@ Os riscos podem ser categorizados da seguinte forma:
 
 **Organizacionais** - Recursos organizacionais envolvem dependências do projeto, tais como finanças e priorizações.
 
-**Gerência do Projeto** - Esses riscos como o próprio nome diz se ligam a questões de gerenciamento como estimativas, controle e comunicação.
+**Gerênciamento** - Esses riscos se ligam a questões de gerencia de projeto como estimativas, controle e comunicação.
 
-### 2.1. Estrutura Analítica de Riscos (EAR)
+#### 2.1. Estrutura Analítica de Riscos (EAR)
 
 A estrutura análitica de riscos serve como um guia para auxiliar na análise do contexto mostrando as principais categorias em que se encaixam os riscos do projeto. Essas categorias estão listadas acima, além disso a EAR terá subcategorias que especificam os riscos do projeto.
 
@@ -85,11 +85,11 @@ Esta ferramenta de forma geral é um quadro onde são listados internamente for�
   </tr>
 </table>
 
-## 4. Registro dos Riscos
+### 4. Registro dos Riscos
 
 Os riscos do projeto até o momento devem ser encarados unicamente como **negativos**.
 
-### 4.1. Documentação dos Riscos
+#### 4.1. Documentação dos Riscos
 
 | ID | Se | por conta | o impacto será | Categoria EAR |
 |:--:|:--:|:---------:|:--------------:|:-------------:|
@@ -106,7 +106,8 @@ Os riscos do projeto até o momento devem ser encarados unicamente como **negati
 
 
 ### 5. Interpretação dos Riscos
-## 5.1. Análise Quantitativa dos Riscos
+
+#### 5.1. Análise Quantitativa dos Riscos
 
 Significa analisar numericamente o efeito dos riscos identificados nos objetivos do projeto. Os riscos vão ser quantificados em relação a **impacto**, **probabilidade** e **prioridade**.
 
@@ -120,7 +121,7 @@ Os riscos então devem ser classificados usando a seguinte escala:
 
 A classificação de cada risco deve ser feita pela equipe para atribuir o valor correto a cada risco, com base na experiência do time.
 
-### 5.2. Quantificação do Impacto
+#### 5.2. Quantificação do Impacto
 
 Para quantificação do impacto a equipe deve levar em conta as seguintes variáveis: **custo**, **tempo**, **escopo** e **qualidade**.
 
@@ -134,7 +135,7 @@ A tabela abaixo deve ser usada como referência:
 | **Alto** | de 61% a 80% |
 | **Muito Alto** | Acima de 80% |
 
-### 5.3. Quantificação da Probabilidade
+#### 5.3. Quantificação da Probabilidade
 
 Já para analisar a probabilidade de ocorrência de um risco a seguinte tabela deve ser usada:
 
@@ -146,7 +147,7 @@ Já para analisar a probabilidade de ocorrência de um risco a seguinte tabela d
 | **Alta** | de 51% a 60% |
 | **Muito Alta** | de 61% a 70% |
 
-### 5.4. Quantificação da Prioridade
+#### 5.4. Quantificação da Prioridade
 
 Já a prioridade deve ser quantificada da seguinte forma:
 
@@ -168,7 +169,7 @@ A priorização dos riscos se baseia totalmente na experiência dos integrantes 
 | **Alta** | 15 ~ 19 |
 | **Muito Alta** | 20 ~ 25 |
 
-5.5 Tabela Final 
+#### 5.5 Tabela Final 
 
 |ID|Impacto|Probabilidade|Prioridade|Estratégia|Responsável| Monitoramento |Resposta|
 |--- |--- |--- |--- |--- |--- |--- |--- |
@@ -184,11 +185,11 @@ A priorização dos riscos se baseia totalmente na experiência dos integrantes 
 |RN10|Muito Alto|Média|Alta|Mitigar|Augusto |Verificar a entrega dos pacotes de trabalho definidos pela equipe para a sprint|Garantir a dispersão do conhecimento aplicando pareamento de forma objetiva e lúcida e evitar dívidas técnicas|
 
 
-## 6. Planejamento de Resposta dos Riscos
+### 6. Planejamento de Resposta dos Riscos
 
 Responder aos riscos significa aumentar as oportunidades e reduzir as ameaças ao projeto.
 
-### 6.1. Riscos
+#### 6.1. Riscos
 
 Caso seja necessário utilizar alguma abordagem pela equipe de gerenciamento, ela deve ser documentada de forma sucinta.
 
@@ -210,14 +211,14 @@ Mitigar o risco é uma resposta em que a equipe do projeto age para reduzir a pr
 
 A aceitação é a resposta ao risco em que a equipe decide não agir para diminuir a ocorrência do risco. Essa abordagem é aplicada quando não é possível ou economicamente inviável evitar, diminuir ou transferir o risco.
 
-## 7. Controle dos Riscos
+### 7. Controle dos Riscos
 
 Controlar os riscos consiste em oferecer uma resposta a eles. Para isso, a equipe decidiu implementar um modelo de reuniões, de modo a organizar o fluxo de trabalho, explorar e eliminar os riscos.
 
-### 7.1. Reuniões
+#### 7.1. Reuniões
 
 Para monitorar e gerenciar os riscos adequadamente, serão realizadas reuniões periódicas remotamente, tendo em vista que a maioria dos membros estejam presentes. O tempo e a atenção devem ser alocados de acordo com o estado de cada risco. Esta prática irá resultar numa melhora na gerência de riscos, por fornecer um monitoramento mais frequente.
 
-## 8. Referências
+### 8. Referências
 
  - PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013.
