@@ -18,7 +18,8 @@ Critério de aceitação
 - Criação de uma conta de usuário;
 - Alteração de uma conta de usuário;
 - Desativação de uma conta de usuário;
-- Visualizar uma conta de usuário.
+- Visualizar uma conta de usuário;
+- Login de um usuário.
 
 ## Feature 1.2 - Manter Banda
 Critérios de aceitação:
