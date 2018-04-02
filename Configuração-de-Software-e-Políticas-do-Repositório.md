@@ -8,6 +8,7 @@
 |26/03|Álax Alves|
 |27/03|Roger Lenke|
 |31/03|Roger Lenke|
+|01/04|Josué Nascimento|
 
 
 ## 1. Introdução
@@ -72,6 +73,9 @@ Branches de Histórias de Usuário devem seguir a convenção `cammel case` e us
 
 ### 5.5 Padrões para Correções e Configuração
 Seguindo o padrão para as branchs de correção de algum defeito ou configuração de ferramentas novas, o padrão para nomenclatura será `FIX_[NomeDaCorreçãoOuConfiguracao]`
+
+### 5.6 Padrões para tasks referentes a Histórias de Usuario
+Branches de Histórias de Usuário devem seguir a convenção `cammel case` e usar o prefixo `US`. Exemplo: `TK_[NomeDaTKEmCamelCase]`.
 
 ## 6. Repositório de documentação
 O repositório de documentação é encontrado na [wiki](https://github.com/Desenho2018-1/pan-pan/wiki) do projeto. Seu objetivo é armazenar a documentação proveniente do projeto, bem como, as práticas adotadas pela equipe de desenvolvimento. Este repositório segue especificações semelhantes ao repositório de código. Os commits devem seguir o mesmo padrão. Porém, os documentos devem ser mantidos na branch master e não há instruções a respeito da criações de novas branches.
