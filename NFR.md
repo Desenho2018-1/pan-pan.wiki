@@ -6,6 +6,7 @@
 | Álax Alves | 26/03 |
 |Josué Nascimento|27/03|
 |Fabíola Fleury|01/04|
+|Fabíola Fleury|03/04|
 
 # 1. NFR Framework
 
