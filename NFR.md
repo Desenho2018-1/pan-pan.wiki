@@ -13,12 +13,17 @@ Para identificação dos requisitos não funcionais segue o NFR Framework do pro
 
 Abaixo as versões desenvolvidas:
 
-## Versão atual
+## Versão 2.0 (atual)
+
+![NFR Graph](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/nfr_2.jpeg)
+
+[Clique para ampliar a imagem](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/nfr_2.jpeg)
+
+## Versão 1.0 (anterior)
 
 ![NFR Graph](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/nfr_framework.jpeg)
 
 [Clique para ampliar a imagem](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/nfr_framework.jpeg)
-
 
 #  Legenda:<br/>
 
