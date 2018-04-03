@@ -94,7 +94,7 @@ Os riscos do projeto até o momento devem ser encarados unicamente como **negati
 
 | ID | Se | por conta | o impacto será | Categoria EAR |
 |:--:|:--:|:---------:|:--------------:|:-------------:|
-| RN01 | O cliente não aprovar a solução | não atender as necessidades do cliente. | Qualidade |
+| RN01 | O cliente não aprovar a solução | motivos diversos | não atender as suas necessidades. | Qualidade |
 | RN02 | Houverem problemas na comunicação da equipe | da equipe ser numerosa | dificuldade no gerenciamento. | Gerenciamento do projeto |
 | RN03 | Um membro da equipe desistir da disciplina | de motivos diversos | enfraquecimento do desenvolvimento da aplicação. | Organizacionais |
 | RN04 | Um membro da equipe ficar ausente | de motivos diversos | enfraquecimento temporário do desenvolvimento da aplicação. | Organizacionais |
