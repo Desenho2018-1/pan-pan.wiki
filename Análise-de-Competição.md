@@ -6,7 +6,7 @@
 
 # Introdução
 
-Este documento possui como objetivo analisar um produto já estabelecido no mercado que propõe o gerenciamento de bandas e discutir, as diferenças da nossa proposta, o pan pan, bem como vantagens e desvantagens de cada ferramenta. Assim, cria-se justifica-se a criação da solução para o cliente, em oposição a utilizar um produto já existente.
+Este documento possui como objetivo analisar um produto já estabelecido no mercado que propõe o gerenciamento de bandas e discutir, as diferenças da nossa proposta, o pan pan, bem como vantagens e desvantagens de cada ferramenta. Assim, cria-se justificava para solução específica para o cliente, em oposição a utilizar um produto já existente.
 
 # [gestãodebandas.com.br (GB.)](https://gestaodebandas.com.br/)
 
