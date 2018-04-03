@@ -20,11 +20,12 @@
     * [Diagrama de Pacotes](https://github.com/Desenho2018-1/pan-pan/wiki/Diagrama-de-Pacotes)
     * [Diagrama de Caso de Uso](https://github.com/Desenho2018-1/pan-pan/wiki/Caso-de-Uso)
     * [Diagramas de Sequência](https://github.com/Desenho2018-1/pan-pan/wiki/Diagramas-de-Sequ%C3%AAncia) 
-* [Padrões de Projeto Utilizados]()
-### Framework
-* [Proposta]()
-* [Especificação]()
-* [Manual de Utilização]()
+
+[//]:* [Padrões de Projeto Utilizados]()
+[//]:### Framework
+[//]:* [Proposta]()
+[//]:* [Especificação]()
+[//]:* [Manual de Utilização]()
 
 
 [brainstorm]:https://github.com/Desenho2018-1/pan-pan/wiki/Brainstorm
