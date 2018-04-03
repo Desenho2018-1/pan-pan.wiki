@@ -7,7 +7,13 @@
 | Roger Lenke | 26/03 |
 | Álax Alves | 26/03 |
 | Roger Lenke | 28/03 |
-| Matheus Joranhezon | 28/03|
+| Matheus Joranhezon | 28/03 |
+| Pablo Diego | 02/04 |
+
+# Visão geral do projeto
+Pan Pan é uma aplicação web para gerenciamento de bandas musicais. Neste cenário é comum termos grupos formados por duas ou mais pessoas, com diversas músicas, cifras, arquivos e documentos para armazenar e compartilhar entre os membros. Além da organização de uma agenda em comum para shows e ensaios, que precisam de um setlist definido, porém nem sempre é fácil separar o repertório já ensaiado e preparado, das novas sugestões de músicas.
+
+Com estes problemas em mente, o Pan Pan busca solucionar alguns problemas e facilitar a gerência de uma banda para os seus membros, mantendo tudo que é necessário em um só lugar onde todos da banda podem acessar e participar.  
 
 # Épico 01 - Gerenciamento da banda
 
