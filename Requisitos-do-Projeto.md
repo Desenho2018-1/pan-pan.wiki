@@ -18,22 +18,22 @@ Com estes problemas em mente, o Pan Pan busca solucionar alguns problemas e faci
 
 # Épico 01 - Gerenciamento da banda
 
-![](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/e01.png)
+![E01](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/e01.png)
 
 # Épico Habilitador 01 - Usabilidade do sistema
 
-![](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/eh01.png)
+![EH01](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/eh01.png)
 
 # Épico Habilitador 02 - Segurança do sistema
 
-![](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/eh02.png)
+![EH02](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/eh02.png)
 
 # Épico Habilitador 03 - Manutenibilidade do sistema
 
-![](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/eh03.png)
+![EH03](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/eh03.png)
 
 ## Feature 1.1 - Manter usuários
-Critério de aceitação
+Critérios de aceitação
 - Criação de uma conta de usuário;
 - Alteração de uma conta de usuário;
 - Desativação de uma conta de usuário;
@@ -57,7 +57,7 @@ Critérios de aceitação:
 - Vinculação de setlist a uma banda.
 
 ## Feature 1.4 - Manter Ensaio
-Critério de aceitação:
+Critérios de aceitação:
 - Criação de ensaio;
 - Atualização de ensaio;
 - Exclusão de ensaio;
@@ -65,18 +65,35 @@ Critério de aceitação:
 - Vinculação de ensaio a uma banda.
 
 ## Feature 1.5 - Manter Documentos Relevantes Para Banda
-Critério de aceitação:
+Critérios de aceitação:
 - Criação de documento relevante para banda;
 - Atualização de documento relevante para banda;
 - Exclusão de documento relevante para banda;
 - Visualização de lista de documentos relevantes para banda.
 
 ## Feature 1.6 - Notificar usuários
-Critério de aceitação:
+Critérios de aceitação:
 - Criação de notificação para o usuário;
 - Alerta de notificação para o usuário;
 - Exclusão de notificação pelo usuário.
 
+## Feature Habilitadora 1.1 - Identidade visual da plataforma
+Critérios de aceitação:
+- Paleta de cores;
+- Logotipo da plataforma.
+
+## Feature Habilitadora 1.2 - Avaliar o cumprimento das Heurísticas de Nielsen
+Critérios de aceitação:
+- Visibilidade do estado do sistema
+- Equivalência entre o sistema e o mundo real
+- Liberdade e controle do usuário
+- Consistência e padrões
+- Prevenção de erro
+- Reconhecer ao invés de relembrar
+- Flexibilidade e eficiência de uso
+- Estética e design minimalista
+- Auxiliar usuários a reconhecer, diagnosticar e recuperar ações erradas
+- Ajuda e documentação
 
 ## 2. MoSCoW
 
