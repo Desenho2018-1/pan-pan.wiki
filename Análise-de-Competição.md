@@ -33,3 +33,11 @@ A plataforma pan pan apresenta-se como resposta para **bandas amadoras que não 
 Foca-se então em resolver as adversidades tratadas no [diagrama de causa e efeito](https://github.com/Desenho2018-1/pan-pan/wiki/Diagrama-de-Causa-e-Efeito). 
 
 Os problemas são de caráter interno da organização da banda, ligados principalmente a gerenciamento de tempo e conteúdo, atentando-se que são os principais fatores a serem analisados, já que os integrantes das bandas possuem outras prioridades além da música.
+
+# Conclusão
+
+As duas ferramentas apesar de proporem o gerenciamento de bandas, atendem duas personas diferentes:
+* Músicos profissionais que possuem bandas amadoras
+* Músicos que possuem bandas amadoras como hobby
+
+Além disso, a nossa proposta se diferencia por ser uma solução _open source_ e gratuita.
