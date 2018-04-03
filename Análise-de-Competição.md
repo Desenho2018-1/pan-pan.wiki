@@ -24,4 +24,10 @@ Assim, como descrito no site, é propostas soluções para que **bandas amadoras
 
 # pan pan
 
-![](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/logo_panpan.jpg)
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/logo_panpan.jpg" width="300">
+</p>
+
+A plataforma pan pan apresenta-se como resposta para **bandas amadoras que não tem pretensão de expansão no mercado**, isto é, são bandas que existem em caráter de hobby. Por consequência, os desafios enfrentados por estas bandas são diferentes daqueles que a ferramenta [(GB.)](https://github.com/Desenho2018-1/pan-pan/wiki/An%C3%A1lise-de-Competi%C3%A7%C3%A3o/_edit#gest%C3%A3odebandascombr-gb) apresenta.
+Foca-se então em resolver os problemas tratados no [diagrama de causa e efeito](https://github.com/Desenho2018-1/pan-pan/wiki/Diagrama-de-Causa-e-Efeito). 
+Os problemas são de caráter interno da organização da banda, ligados principalmente a gerenciamento de tempo e conteúdo, atentando-se que são os principais fatores a serem analisados, já que os integrantes das bandas possuem outras prioridades além da música.
