@@ -119,7 +119,7 @@ Critérios de aceitação:
 - Criação de folha de estilo
 - Cumprimento da folha de estilo
 
-## Feature Habilitadora 3.3 - Qualidade de código
+## Feature Habilitadora 3.4 - Qualidade de código
 Critérios de aceitação:
 - Criação do GQM
 - Cumprimento do GQM
