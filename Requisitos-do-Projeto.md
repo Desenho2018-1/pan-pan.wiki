@@ -95,6 +95,35 @@ Critérios de aceitação:
 - Auxiliar usuários a reconhecer, diagnosticar e recuperar ações erradas
 - Ajuda e documentação
 
+## Feature Habilitadora 2.1 - Privacidade do usuário
+Critérios de aceitação:
+- Sistema de autenticação do usuário
+- Criptação dos dados do usuário
+
+## Feature Habilitadora 2.2 - Confidencialidade dos dados da banda
+Critérios de aceitação:
+- Apenas membros da banda podem visualizar os dados dela
+
+## Feature Habilitadora 3.1 - Modularização do código
+Critérios de aceitação:
+- Os _pull requests_ devem ser avaliados em relação ao cumprimento do paradigma da linguagem
+- Os padrões de projeto definidos devem ser aplicados
+
+## Feature Habilitadora 3.2 - Rastreabilidade de requisitos
+Critérios de aceitação:
+- Deve-se usar o zenhub para rastrear os épicos para features e histórias, e conectá-las a _pull requests_ para rastrear diretamente em código
+- Os requisitos documentados na wiki devem ser facilmente rastreáveis para código
+
+## Feature Habilitadora 3.3 - Padronização de código
+Critérios de aceitação:
+- Criação de folha de estilo
+- Cumprimento da folha de estilo
+
+## Feature Habilitadora 3.3 - Qualidade de código
+Critérios de aceitação:
+- Criação do GQM
+- Cumprimento do GQM
+
 ## 2. MoSCoW
 
 Para priorização das <i>Features</i> dentro do projeto utilizamos o Moscow. O funcionamento desta técnica pode ser encontrado no [Documento de Engenharia de Requisitos][doc-requisitos]
