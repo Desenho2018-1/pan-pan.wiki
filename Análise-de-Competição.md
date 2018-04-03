@@ -32,7 +32,7 @@ A plataforma pan pan apresenta-se como resposta para **bandas amadoras que não 
 
 Foca-se então em resolver as adversidades tratadas no [diagrama de causa e efeito](https://github.com/Desenho2018-1/pan-pan/wiki/Diagrama-de-Causa-e-Efeito). 
 
-Os problemas são de caráter interno da organização da banda, ligados principalmente a gerenciamento de tempo e conteúdo, atentando-se que são os principais fatores a serem analisados, já que os integrantes das bandas possuem outras prioridades além da música.
+Os problemas são de caráter interno da organização da banda, ligados principalmente a gerenciamento de tempo e conteúdo, atentando-se que são os principais fatores que causa problema no gerenciamento de bandas que os integrantes das banda possuem outras prioridades além da música.
 
 # Conclusão
 
