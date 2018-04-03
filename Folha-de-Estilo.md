@@ -1,15 +1,6 @@
 <!DOCTYPE html>
 <html>
 <head>
-<meta http-equiv="content-type" content="text/html; charset=UTF-8">
-<title>Google Java Style Guide</title>
-<link rel="stylesheet" type="text/css" href="javaguide.css">
-<script language="javascript" src="include/styleguide.js"></script>
-<link rel="shortcut icon" type="image/x-icon" href="https://www.google.com/favicon.ico" />
-<script src="https://cdn.rawgit.com/google/code-prettify/master/loader/run_prettify.js"></script>
-</head>
-<body onload="initStyleGuide();">
-<div id="content">
 <h1>Google Java Style Guide</h1>
 <div class="vertical_toc" id="tocDiv"></div>
 
