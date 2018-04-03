@@ -9,6 +9,7 @@
   * [Diagrama de Causa e Efeito][causa-e-efeito]
   * [NFR](https://github.com/Desenho2018-1/pan-pan/wiki/NFR)
   * [Rich Picture](https://github.com/Desenho2018-1/pan-pan/wiki/Rich-Picture)
+  * [Análise de Competição](https://github.com/Desenho2018-1/pan-pan/wiki/An%C3%A1lise-de-Competi%C3%A7%C3%A3o)
 * [Requisitos do Projeto](https://github.com/Desenho2018-1/pan-pan/wiki/Requisitos-do-Projeto)  
 * [Rastreabilidade](https://github.com/Desenho2018-1/pan-pan/wiki/Rastreabilidade-de-Requisitos) 
 * [Processo de Qualidade](https://github.com/Desenho2018-1/pan-pan/wiki/Processo-de-Qualidade)
