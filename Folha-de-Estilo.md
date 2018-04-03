@@ -1,8 +1,6 @@
-<!DOCTYPE html>
-<html>
-<head>
 <h1>Google Java Style Guide</h1>
-<div class="vertical_toc" id="tocDiv"></div>
+
+O software deverá se implementado utilizado a linguagem Java. Portanto, esta folha de estilo foi totalmente baseada no Google Java, que é um artefato de convenções de código para Java. Abaixo seguem as diretrizes:
 
 <div class="main_body">
 
@@ -17,8 +15,6 @@ formatting, but other types of conventions or coding standards as well. However,
 focuses primarily on the <strong>hard-and-fast rules</strong> that we follow universally, and
 avoids giving <em>advice</em> that isn't clearly enforceable (whether by human or tool).
 </p>
-
-
 
 <h3 id="s1.1-terminology">1.1 Terminology notes</h3>
 
