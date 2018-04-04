@@ -62,7 +62,9 @@ O Spring MVC é um framework para Java que tem como objetivo simplificar o desen
 
 O framework Spring em sua forma REST implementa o MVC utilizando a camada model para abstrair os recursos da API. Ao invés de usar a camada view para exibir dados com html reponse, ele utiliza a camada controller para lidar com as HTTP requests e fornecer dados em formatos padrões para serem consumidos por uma aplicação client-side que lida com a exibição desses dados como bem desejar.
 
-## 3.2 Artefatos
+No Spring MVC a solução implmentada é totalmente simples onde a controller é normalmente responsável por preparar e mapear as models com dados e selecionar um nome de visualização. No mvc a model é uma interface Map, que permite a abstração completa da tecnologia de visualização. Você pode integrar-se diretamente a tecnologias de renderização baseadas em models. para mais informações sobre o funcionamento do spring MVC clicar [aqui](https://docs.spring.io/spring/docs/3.2.x/spring-framework-reference/html/mvc.html)
+
+## 3.3 Artefatos
 A modelagem e o desenho da estrutura do projeto **Pan Pan** é feita com diferentes artefatos, com o objetivo de mostrar como a arquitetura se comporta de diferentes perspectivas. Os artefatos que serão utilizados para essa representação são:
 
 * <b>Diagrama de Caso de Uso:</b> O diagrama de casos de uso é um diagrama que ajuda na comunicação entre os membros da equipe de desenvolvimento e o cliente, demonstrando os cenários nos quais os atores irão interagir com o sistema. O diagrama de caso de uso pode ser encontrado [aqui][caso-de-uso].
