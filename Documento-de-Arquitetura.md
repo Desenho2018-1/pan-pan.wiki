@@ -5,6 +5,7 @@
 | Rodrigo Oliveira | 29/03 |
 | Roger Lenke | 31/03 |
 |Josué Nascimento|31/03|
+|Josué Nascimento|04/04|
 
 # 1. Introdução
 
@@ -22,21 +23,27 @@ A arquitetura do projeto Pan-Pan foi pensada e criada com os seguintes objetivos
 
 As restrições de implementação do sistema são:
 
-1.
-2.
+1. O desenvolvimento Arquitetural do projeto pan-pan, deve ser modularizada, a ponto de permitir que o sistema possa vir ser um framework
+
 
 Uma lista com todos os requisitos do projeto pode ser encontrada no [Documento de Requisitos do Projeto][doc-requisitos]. Os requisitos não funcionas e seu mapeamento apra funcionalidades podem ser encontrados no [NFR][nfr].
 
 # 3. Representação Arquitetural  
 
-## 3.1. Tecnologias utilizadas
-
-As tecnologias que serãoo utilizadas no projeto serão as seguintes
+As tecnologias que serão utilizadas no projeto serão as seguintes
 
 * <b>Java :</b> Linguagem de programação que será utilizada para elaboração do backend da aplicação, por ser uma linguagem puramente moldada no paradigma de Orientação a Objetos acaba por ser um excelente escolha para ser aplicada no projeto pan pan no contexto da disciplina de desenho de software.
 * <b>Spring :</b> É um dos frameworks java mais utilizado no mercado, esse framework implementa um grande numero de funções como como injeção de dependência, persistência de dados permitindo assim mais facilidade para o desenvolvimento do projeto, além de ser desenvolvido em cima do padrão de projeto front controller que um padrão que trata todas as solicitações web de uma aplicação roteando para ações ou comando específicos.
 * <b>Mysql :</b> Banco de dados relacional que será responsável por persistir os dados da aplicação.
 * <b>React :</b> uma biblioteca javascrit declarativa baseada em componentes, cujo o objetivo é permitir a construção de interfaces de usuário.
+
+<b>Versões das tecnologias</b>
+|Tecnologia|Versão|
+| ----- | ----- |
+|Java||
+|React|16.2|
+|Sprint||
+|Mysql|5.0|
 
 ## 3.2 Visão Geral
 
