@@ -6,8 +6,8 @@
 | Matheus Joranhezon | 01/04 |
 | Matheus Joranhezon | 01/04 |
 | Rodrigo Oliveira | 01/04 |
-| Matheus Joranhezon | 01/04 |
-
+| Matheus Joranhezon | 04/04 |
+| Matheus Joranhezon | 04/04 |
 
 # 1. Diagrama de classe
 
@@ -34,7 +34,7 @@ As modelagens no projeto pan-pan seguirão o seguinte processo:
 
 Abaixo é possível observar o diagrama de classe do projeto:
 
-[[images/DiagramaClasse3.0.png]]
+[[images/DiagramaClasse3.1.png]]
 
 
 ## 3. Referencial teórico
