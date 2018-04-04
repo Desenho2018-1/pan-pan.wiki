@@ -40,9 +40,9 @@ As tecnologias que serão utilizadas no projeto serão as seguintes
 <b>Versões das tecnologias</b>
 |Tecnologia|Versão|
 | ----- | ----- |
-|Java||
+|Java|00|
 |React|16.2|
-|Sprint||
+|Sprint|00|
 |Mysql|5.0|
 
 ## 3.2 Visão Geral
