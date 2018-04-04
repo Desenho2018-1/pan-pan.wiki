@@ -8,6 +8,7 @@
 | Rodrigo Oliveira | 01/04 |
 | Matheus Joranhezon | 04/04 |
 | Pablo Diego | 04/04 |
+|Josué Nascimento|04/04|
 
 # 1. Diagrama de classe
 
