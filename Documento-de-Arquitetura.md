@@ -29,13 +29,13 @@ Uma lista com todos os requisitos do projeto pode ser encontrada no [Documento d
 
 # 3. Representação Arquitetural  
 
-## 3.1. Tecnologias utilizadas 
+## 3.1. Tecnologias utilizadas
 
 As tecnologias que serãoo utilizadas no projeto serão as seguintes
 
-* <b>Java :</b> Linguagem de programação que será utilizada para elaboração do backend da aplicação, por ser uma linguagem puramente moldada no paradigma de Orientação a Objetos acaba por ser um excelente escolha para ser aplicada no projeto pan pan no contexto da disciplina de desenho de software. 
-* <b>Spring :</b> É um dos frameworks java mais utilizado no mercado, esse framework implementa um grande numero de funções como como injeção de dependência, persistência de dados permitindo assim mais facilidade para o desenvolvimento do projeto, além de ser desenvolvido em cima do padrão de projeto front controller que um padrão que trata todas as solicitações web de uma aplicação roteando para ações ou comando específicos. 
-* <b>Mysql :</b> Banco de dados relacional que será responsável por persistir os dados da aplicação. 
+* <b>Java :</b> Linguagem de programação que será utilizada para elaboração do backend da aplicação, por ser uma linguagem puramente moldada no paradigma de Orientação a Objetos acaba por ser um excelente escolha para ser aplicada no projeto pan pan no contexto da disciplina de desenho de software.
+* <b>Spring :</b> É um dos frameworks java mais utilizado no mercado, esse framework implementa um grande numero de funções como como injeção de dependência, persistência de dados permitindo assim mais facilidade para o desenvolvimento do projeto, além de ser desenvolvido em cima do padrão de projeto front controller que um padrão que trata todas as solicitações web de uma aplicação roteando para ações ou comando específicos.
+* <b>Mysql :</b> Banco de dados relacional que será responsável por persistir os dados da aplicação.
 * <b>React :</b> uma biblioteca javascrit declarativa baseada em componentes, cujo o objetivo é permitir a construção de interfaces de usuário.
 
 ## 3.2 Visão Geral
@@ -51,6 +51,7 @@ O Spring MVC é um framework para Java que tem como objetivo simplificar o desen
 * <b>Model:</b> que é a camada onde são descritos os modelos de dados que serão utilizados no sistema.
 * <b>View:</b> que é a camada onde é implementado a interface com a qual o usuário irá interagir.
 * <b>Controller:</b> que é a camada onde é implementada a lógica do sistema, fazendo a comunicação entre as duas outras camadas;
+[[images/mvc.jpg]]
 
 O framework Spring em sua forma REST implementa o MVC utilizando a camada model para abstrair os recursos da API. Ao invés de usar a camada view para exibir dados com html reponse, ele utiliza a camada controller para lidar com as HTTP requests e fornecer dados em formatos padrões para serem consumidos por uma aplicação client-side que lida com a exibição desses dados como bem desejar.
 
