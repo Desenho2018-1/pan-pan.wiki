@@ -7,7 +7,7 @@
 |Josué Nascimento |26/03|
 |Rodrigo Oliveira |26/03|
 |Josué Nascimento |29/03|
-
+|Josué Nascimento|04/04|
 # Introdução
 
 Para construção do processo utilizado pela equipe durante a disciplina, foram estudadas diversas abordagens de desenvolvimento de _software_ para que fosse possível a seleção de atividades e artefatos que sejam congruentes ao contexto referido a disciplina de Arquitetura e Desenho de _Software_. Logo, o processo apresenta-se com uma abordagem mista, com características tanto de metodologias ágeis quanto de tradicionais. A seguir, são explicadas sucintamente as abordagens consultadas.
@@ -52,7 +52,7 @@ Scrum é uma metodologia ágil utilzada para gestão de projetos de software, pa
 
 * <b>Daily Scrum:</b> São reunião realizadas diariamente entre os membros da equipe de desenvolvimento, afim de conscientizar a equipe do que cada membro realizou no dia anterior. Para a disciplina, essas reuniões serão realizadas presencialmente as segundas e sextas e de forma remota no outros dias.
 
-
+* <b>Plannig Poker:</b> Forma utilizada para mensurar a dificuldade das histórias, sendo utilizada sendo empregado valores para elas segundo a serie de fibonacci: 0, ½, 1, 2, 3, 5, 8, 13, 21. No contexto da disciplina de Desenho de software utilizaremos os seguintes pontos para as historias 1, 2, 3, 5, 8, 13, 21
 
 # Scaled Agile Framework (SAFe)
 
