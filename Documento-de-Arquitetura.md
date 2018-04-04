@@ -37,7 +37,7 @@ As tecnologias que serão utilizadas no projeto serão as seguintes
 * <b>Mysql :</b> Banco de dados relacional que será responsável por persistir os dados da aplicação.
 * <b>React :</b> uma biblioteca javascrit declarativa baseada em componentes, cujo o objetivo é permitir a construção de interfaces de usuário.
 
-<b>Versões das tecnologias</b>
+<b>Versões das tecnologias</b><br/>
 |Tecnologia|Versão|
 | ----- | ----- |
 |Java|00|
