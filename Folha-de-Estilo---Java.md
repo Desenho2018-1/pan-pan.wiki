@@ -2,10 +2,11 @@
 | Autor | Data |   
 | ----- | ----- |
 | Álax Alves | 03/04 |
+| Álax Alves | 05/04 |
 
 <h1>Google Java Style Guide</h1>
 
-O software deverá se implementado utilizado a linguagem Java. Portanto, esta folha de estilo foi totalmente baseada no Google Java, que é um artefato de convenções de código para Java. Abaixo seguem as diretrizes:
+O pan-pan API deverá ser implementado utilizado a linguagem Java. Portanto, esta folha de estilo foi totalmente baseada no Google Java, que é um artefato de convenções de código para Java. Abaixo seguem as diretrizes:
 
 <div class="main_body">
 
