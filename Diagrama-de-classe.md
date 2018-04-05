@@ -38,7 +38,7 @@ Abaixo é possível observar o diagrama de classe do projeto:
 [[images/DiagramaClasse3.1.png]]
 ### Versão 2.0
 [[https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/DiagramaClasse4.jpg]]</br>
-[clique aqui para ambliar a imagem](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/DiagramaClasse4.jpg)
+[clique aqui para ampliar a imagem](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/DiagramaClasse4.jpg)
 
 ## 3. Referencial teórico
 
