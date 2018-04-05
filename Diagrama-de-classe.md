@@ -9,6 +9,7 @@
 | Matheus Joranhezon | 04/04 |
 | Pablo Diego | 04/04 |
 |Josué Nascimento|04/04|
+|Hugo Carvalho|05/04|
 
 # 1. Diagrama de classe
 
@@ -37,8 +38,9 @@ Abaixo é possível observar o diagrama de classe do projeto:
 ### Versão 1.0
 [[images/DiagramaClasse3.1.png]]
 ### Versão 2.0
-[[https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/DiagramaClasse4.jpg]]</br>
-[clique aqui para ampliar a imagem](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/DiagramaClasse4.jpg)
+[![Foo](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/DiagramaClasse4.jpg)](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/DiagramaClasse4.jpg)
+### Versão 3.0
+[![Foo](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/DiagramaClasse4.jpg)](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/DiagramaClassev3.0.png)
 
 ## 3. Referencial teórico
 
