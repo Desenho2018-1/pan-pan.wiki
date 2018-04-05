@@ -38,7 +38,7 @@ Por conta da [milestone][pc1], os membros da equipe concordaram em dividir as at
 
 Todos estes aspectos, fizeram com que a equipe distribuísse tasks de uma história crítica entre os desenvolvedores. Uma task é a unidade mínima de um requisito, o que significa que ela descreve a história de usuário em passos a serem realizados para sua conclusão. Desta maneira, ao final da sprint, espera-se que o trabalho possa ser paralelizado e que não existam grandes dependências para a sprint 2. A história escolhida foi a [#31 - Criar Conta][#31], já que um usuário do sistema precisa criar uma conta para poder ter disponíveis às funcionalidades que do Pan-Pan.
 
-Para a pontuação, foi utilizada a técnica de [Planning Poker][planning poker]. Neste planejamento, foi decidido pela equipe que um ponto seria equivalente à uma hora de trabalho.
+Para a pontuação, foi utilizada a técnica de [Planning Poker][planning-poker]. Neste planejamento, foi decidido pela equipe que um ponto seria equivalente à uma hora de trabalho.
 
 ## 3. Histórias da _Sprint_
 
