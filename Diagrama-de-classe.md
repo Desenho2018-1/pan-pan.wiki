@@ -40,7 +40,7 @@ Abaixo é possível observar o diagrama de classe do projeto:
 ### Versão 2.0
 [![Foo](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/DiagramaClasse4.jpg)](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/DiagramaClasse4.jpg)
 ### Versão 3.0
-[![Foo](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/DiagramaClasse4.jpg)](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/DiagramaClassev3.0.png)
+[![Foo](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/DiagramaClassev3.0.png)](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/DiagramaClassev3.0.png)
 
 ## 3. Referencial teórico
 
