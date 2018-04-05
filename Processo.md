@@ -24,7 +24,7 @@ No projeto **Pan Pan**, esse processo base foi adaptado para incluir a fase de *
 
 A imagem abaixo descreve o processo geral, mostrando os subprocessos que o compõem. É importante lembrar que essas fases são iterativas, e alterações nos artefatos produzidos pelas atividades podem ser feitas conforme o necessário.
 
-[[images/processo-pan-pan-5.png]]
+[[images/processo-pan-pan-6.png]]
 
 [Clique aqui para abrir uma versão ampliada do processo](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/processo-pan-pan.png)
 
