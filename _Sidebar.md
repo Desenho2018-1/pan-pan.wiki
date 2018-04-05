@@ -31,3 +31,7 @@
 
 ### Sprints
  * Sprint 1  
+    * [Planejamento][sp1-plan]
+    * Resultados
+
+[sp1-plan]:https://github.com/Desenho2018-1/pan-pan/wiki/Planejamento-Sprint-1
