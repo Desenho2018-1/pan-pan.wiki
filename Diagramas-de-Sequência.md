@@ -10,9 +10,9 @@
 # Feature 1.7 - Manter Usuário
 ## Critérios de Aceitação:
 
-* [Criação de uma conta de usuário - V1](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/sequence_diagram_1.png)
-* [Criação de uma conta de usuário - V2](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/user_register_v2.png)
-* [Alteração de uma conta de usuário](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/sequence_diagram_2.png)
-* [Desativação de uma conta de usuário](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/sequence_diagram_3.png)
-* [Visualizar uma conta de usuário](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/sequence_diagram_4.png)
+* [Criação de uma conta de usuário - V1](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/diagramaSequencia/sequence_diagram_1.png)
+* [Criação de uma conta de usuário - V2](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/diagramaSequencia/user_register_v2.png)
+* [Alteração de uma conta de usuário](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/diagramaSequencia/sequence_diagram_2.png)
+* [Desativação de uma conta de usuário](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/diagramaSequencia/sequence_diagram_3.png)
+* [Visualizar uma conta de usuário](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/diagramaSequencia/sequence_diagram_4.png)
 
