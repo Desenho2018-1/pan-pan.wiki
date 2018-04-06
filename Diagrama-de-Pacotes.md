@@ -5,6 +5,7 @@
 |Josué Nascimento|31/03|
 |Pablo Diego|02/04|
 |Pablo Diego|04/04|
+|Pablo Diego|05/04|
 
 
 
@@ -15,10 +16,11 @@ No projeto Pan-Pan a arquitetura existente para elaborar a diagramação de paco
 No contexto do projeto Pan Pan utilizaremos um diagrama de pacotes para representar a visão arquitetural demonstrando os fluxos onde as camadas(pacotes) se comunicam e se relacionam. 
 partindo da arquitetura anteriormente descrita observa-se a diagramação:
 
-### Versão 1
-[[images/diagramaPacotes.png]]
-### Versão 2
-[[https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/DiagramaPacotes2.jpg]]
+### Versão 1.0
+[[images/diagramaPacote/diagramaPacotes.jpg]]
+### Versão 2.0
+[[images/diagramaPacote/diagramaPacotes2.jpg]]
+
 De acordo com a descrição dada acima, espera-se que não existam modificações radicais na arquitetura deste diagrama, pois este trás uma visão macro dos relacionamentos, porém para eventuais atualizações do diagrama será utilizado o seguinte processo descrito [aqui](https://github.com/Desenho2018-1/pan-pan/wiki/Diagrama-de-classe#11-gerenciamento-de-diagrama%C3%A7%C3%A3o-de-classe)
 
 ## 2. Referencial teórico
