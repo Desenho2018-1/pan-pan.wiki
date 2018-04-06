@@ -36,12 +36,11 @@ As modelagens no projeto pan-pan seguirão o seguinte processo:
 
 Abaixo é possível observar o diagrama de classe do projeto:
 ### Versão 1.0
-[[images/DiagramaClasse3.1.png]]
+[[images/diagramaClasse/diagramaClasse1.png]]
 ### Versão 2.0
-[![Foo](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/DiagramaClasse4.jpg)](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/DiagramaClasse4.jpg)
+[[images/diagramaClasse/diagramaClasse2_5.png]]
 ### Versão 3.0
-[![Foo](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/DiagramaClassev3.0.png)](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/DiagramaClassev3.0.png)
-
+[[images/diagramaClasse/diagramaClasse3.jpg]]
 ## 3. Referencial teórico
 
 Agile Modeling. http://www.agilemodeling.com/artifacts/classDiagram.htm acessado em 29/03/2018
