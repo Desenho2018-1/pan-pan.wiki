@@ -8,9 +8,9 @@
 | Rodrigo Oliveira | 01/04 |
 | Matheus Joranhezon | 04/04 |
 | Pablo Diego | 04/04 |
-|Josué Nascimento|04/04|
-|Hugo Carvalho|05/04|
-
+|Josué Nascimento| 04/04 |
+|Hugo Carvalho| 05/04 |
+|Pablo Diego | 05/04 |
 # 1. Diagrama de classe
 
 Diagramas de classe são principalmente utilizados representar sistemas orientados a objetos. Nesses diagramas é possível representar, métodos e atributos de uma classe além das suas relações com co outras classes (herança,associação e agregação).
