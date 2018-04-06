@@ -111,7 +111,7 @@ Abaixo segue a descrição de cada atividade.
 
 O processo de gestão de mudanças tem como objetivo controlar quais são as ações a serem tomadas caso seja encontrado um novo requisito ou demanda no projeto. A maior parte das atividades deste processo tem como objetivo o retorno a um dos processos superiores.
 
-[[images/processo-mudancas]]
+[[images/subprocess-mudanca.png]]
 
 Abaixo segue a descrição de cada atividade.
 
