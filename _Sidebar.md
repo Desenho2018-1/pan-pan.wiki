@@ -1,38 +1,33 @@
-### Gerência de Projeto
-* [Metodologia Utilizada](https://github.com/Desenho2018-1/pan-panis/wiki/Metodologia-Utilizada)
-  * [Processo](https://github.com/Desenho2018-1/pan-pan/wiki/Processo)
-* [Plano de Riscos](https://github.com/Desenho2018-1/pan-pan/wiki/Plano-de-Riscos)
-* [Folha de Estilo - Java](https://github.com/Desenho2018-1/pan-pan/wiki/Folha-de-Estilo---Java)
-* [Folha de Estilo - ReactJS](https://github.com/Desenho2018-1/pan-pan/wiki/Folha-de-Estilo---ReactJS)
-* [Configuração de Software e Políticas de Repositório](https://github.com/Desenho2018-1/pan-pan/wiki/Configura%C3%A7%C3%A3o-de-Software-e-Pol%C3%ADticas-do-Reposit%C3%B3rio)   
-* [Engenharia de Requisitos](https://github.com/Desenho2018-1/pan-pan/wiki/Engenharia-de-Requisitos)
-  * [5W1H](https://github.com/Desenho2018-1/pan-panis/wiki/5W1H)  
-  * [Brainstorm][brainstorm]
-  * [Diagrama de Causa e Efeito][causa-e-efeito]
-  * [NFR](https://github.com/Desenho2018-1/pan-pan/wiki/NFR)
-  * [Rich Picture](https://github.com/Desenho2018-1/pan-pan/wiki/Rich-Picture)
-  * [Análise de Competição](https://github.com/Desenho2018-1/pan-pan/wiki/An%C3%A1lise-de-Competi%C3%A7%C3%A3o)
-* [Requisitos do Projeto](https://github.com/Desenho2018-1/pan-pan/wiki/Requisitos-do-Projeto)  
-* [Rastreabilidade](https://github.com/Desenho2018-1/pan-pan/wiki/Rastreabilidade-de-Requisitos) 
-* [Processo de Qualidade](https://github.com/Desenho2018-1/pan-pan/wiki/Processo-de-Qualidade)
-   * [Medição e Análise](https://github.com/Desenho2018-1/pan-pan/wiki/Medi%C3%A7%C3%A3o-An%C3%A1lise)
-* [Protótipo](https://marvelapp.com/43hbbj3)
-* [Documento de Arquitetura][arquitetura]
+### :necktie: Gerência de Projeto
+* :bookmark_tabs: [Metodologia Utilizada](https://github.com/Desenho2018-1/pan-panis/wiki/Metodologia-Utilizada)
+  * :bar_chart: [Processo](https://github.com/Desenho2018-1/pan-pan/wiki/Processo)
+* :bookmark_tabs: [Plano de Riscos](https://github.com/Desenho2018-1/pan-pan/wiki/Plano-de-Riscos)
+* :page_facing_up: [Folha de Estilo - Java](https://github.com/Desenho2018-1/pan-pan/wiki/Folha-de-Estilo---Java)
+* :page_facing_up: [Folha de Estilo - ReactJS](https://github.com/Desenho2018-1/pan-pan/wiki/Folha-de-Estilo---ReactJS)
+* :bookmark_tabs: [Configuração de Software e Políticas de Repositório](https://github.com/Desenho2018-1/pan-pan/wiki/Configura%C3%A7%C3%A3o-de-Software-e-Pol%C3%ADticas-do-Reposit%C3%B3rio)   
+* :thumbsup: [Engenharia de Requisitos](https://github.com/Desenho2018-1/pan-pan/wiki/Engenharia-de-Requisitos)
+  * chart_with_upwards_trend: [5W1H](https://github.com/Desenho2018-1/pan-panis/wiki/5W1H)  
+  * :interrobang: [Brainstorm](https://github.com/Desenho2018-1/pan-pan/wiki/Brainstorm)
+  * :chart_with_upwards_trend: [Diagrama de Causa e Efeito](https://github.com/Desenho2018-1/pan-pan/wiki/Diagrama-de-Causa-e-Efeito)
+  * :chart_with_upwards_trend: [NFR](https://github.com/Desenho2018-1/pan-pan/wiki/NFR)
+  * :chart_with_upwards_trend: [Rich Picture](https://github.com/Desenho2018-1/pan-pan/wiki/Rich-Picture)
+  * :chart_with_upwards_trend: [Análise de Competição](https://github.com/Desenho2018-1/pan-pan/wiki/An%C3%A1lise-de-Competi%C3%A7%C3%A3o)
+* :bookmark_tabs: [Requisitos do Projeto](https://github.com/Desenho2018-1/pan-pan/wiki/Requisitos-do-Projeto)  
+* :bookmark_tabs: [Rastreabilidade](https://github.com/Desenho2018-1/pan-pan/wiki/Rastreabilidade-de-Requisitos) 
+* :bookmark_tabs: [Processo de Qualidade](https://github.com/Desenho2018-1/pan-pan/wiki/Processo-de-Qualidade)
+   * :bar_chart: [Medição e Análise](https://github.com/Desenho2018-1/pan-pan/wiki/Medi%C3%A7%C3%A3o-An%C3%A1lise)
+* :skull: [Protótipo](https://marvelapp.com/43hbbj3)
+* :bookmark_tabs: [Documento de Arquitetura](https://github.com/Desenho2018-1/pan-pan/wiki/Documento-de-Arquitetura)
 
-### Modelagem do Sistema
-* [Diagrama de Classes](https://github.com/Desenho2018-1/pan-pan/wiki/Diagrama-de-classe)
-* [Diagrama de Pacotes](https://github.com/Desenho2018-1/pan-pan/wiki/Diagrama-de-Pacotes)
-* [Diagrama de Caso de Uso](https://github.com/Desenho2018-1/pan-pan/wiki/Caso-de-Uso)
-* [Diagramas de Sequência](https://github.com/Desenho2018-1/pan-pan/wiki/Diagramas-de-Sequ%C3%AAncia) 
+### :paperclip: Modelagem do Sistema
+* :chart_with_upwards_trend: [Diagrama de Classes](https://github.com/Desenho2018-1/pan-pan/wiki/Diagrama-de-classe)
+* :chart_with_upwards_trend: [Diagrama de Pacotes](https://github.com/Desenho2018-1/pan-pan/wiki/Diagrama-de-Pacotes)
+* :chart_with_upwards_trend: [Diagrama de Caso de Uso](https://github.com/Desenho2018-1/pan-pan/wiki/Caso-de-Uso)
+* :chart_with_upwards_trend: [Diagramas de Sequência](https://github.com/Desenho2018-1/pan-pan/wiki/Diagramas-de-Sequ%C3%AAncia) 
 
-
-[brainstorm]:https://github.com/Desenho2018-1/pan-pan/wiki/Brainstorm
-[causa-e-efeito]:https://github.com/Desenho2018-1/pan-pan/wiki/Diagrama-de-Causa-e-Efeito
-[arquitetura]:https://github.com/Desenho2018-1/pan-pan/wiki/Documento-de-Arquitetura
-
-### Sprints
- * Sprint 1  
-    * [Planejamento][sp1-plan]
-    * Resultados
+### :checkered_flag: Sprints
+ * :white_check_mark: Sprint 1
+    * :memo: [Planejamento][sp1-plan]
+    * :1st_place_medal: Resultados
 
 [sp1-plan]:https://github.com/Desenho2018-1/pan-pan/wiki/Planejamento-Sprint-1
