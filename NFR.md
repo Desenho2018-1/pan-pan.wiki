@@ -7,14 +7,20 @@
 |Josué Nascimento|27/03|
 |Fabíola Fleury|01/04|
 |Fabíola Fleury|03/04|
+|Fabíola Fleury|07/04|
 
 # 1. NFR Framework
 
 Para identificação dos requisitos não funcionais segue o NFR Framework do projeto.
 
 Abaixo as versões desenvolvidas:
+## Versão 3.0 (atual)
 
-## Versão 2.0 (atual)
+![NFR Graph](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/nfr_3.jpeg)
+
+[Clique para ampliar a imagem](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/nfr_3.jpeg)
+
+## Versão 2.0 (anterior)
 
 ![NFR Graph](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/nfr_2.jpeg)
 
