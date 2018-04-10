@@ -6,6 +6,7 @@
 | Roger Lenke | 31/03 |
 |Josué Nascimento|31/03|
 |Josué Nascimento|04/04|
+|Fabíola Fleury|10/04|
 
 # 1. Introdução
 
@@ -53,9 +54,9 @@ As tecnologias que serão utilizadas no projeto serão as seguintes
 
 O projeto **Pan-pan** será implementado com uma arquitetura similar ao modelo **cliente-servidor**. Neste modelo, o cliente é o lado do sistema que usufrui os serviços oferecidos pelo servidor. Neste projeto, a separação entre estes dois módulos se dará pela construção separada de um módulo **front-end**, que tem como objetivo organizar a parte apresentacional do sistema, enquanto o módulo **back-end** implementará as funcionalidades.
 
-O módulo **front-end** será implementado com a utilização do [React][react], uma biblioteca javascrit declarativa baseada em componentes, cujo o objetivo é permitir a construção de interfaces de usuário.
+O módulo **front-end** será implementado com a utilização do **React**, uma biblioteca javascript declarativa baseada em componentes, cujo o objetivo é permitir a construção de interfaces de usuário.
 
-O módulo **back-end** será implementado na linguagem de programação [Java](java), com um viés para o desenvolvimento Web. Para facilitar este desenvolvimento, será utilizado o framework Spring.
+O módulo **back-end** será implementado na linguagem de programação **Java**, com um viés para o desenvolvimento Web. Para facilitar este desenvolvimento, será utilizado o framework Spring.
 
 O Spring MVC é um framework para Java que tem como objetivo simplificar o desenvolvimento web nesta linguagem, introduzindo componentes prontos e implementando o padrão _Model-View-Controller_. Este padrão visa separar e organizar os elementos do sistema em três camadas diferentes:
 
@@ -75,6 +76,7 @@ A modelagem e o desenho da estrutura do projeto **Pan Pan** é feita com diferen
 * <b>Diagrama de Classes:</b> O diagrama de classes é um diagrama que tem como objetivo mapear de maneira clara a estrutura de um sistema, definindo suas classes, seus métodos e seus atributos, assim como as interações que as classes possuem umas com as outras, o que facilita a implementação da funcionalidade no código. Este artefato pode ser encontrado [aqui](https://github.com/Desenho2018-1/pan-pan/wiki/Caso-de-Uso).
 * <b>Diagrama de Sequência:</b> O diagrama de sequência é um diagrama que ilustra o ciclo de vida de uma interação entre objetos, permitindo ter uma visão determinística da sequência em que cada ação acontece. Neste projeto teremos um diagrama de sequência para cada critério de aceitação de uma feature. Estes artefatos podem ser encontrados [aqui](https://github.com/Desenho2018-1/pan-pan/wiki/Diagramas-de-Sequ%C3%AAncia).
 * <b>Diagrama de Pacotes:</b> O diagrama de pacotes é um diagrama cujo objetivo é demonstrar a organização entre os elementos de um projeto. Apesar de ser normalmente utilizado em projetos de média e larga escala, o diagrama de pacotes é útil no projeto **Pan-pan** porque permite a equipe desenhar o sistema pensando em módulos e subsistemas. O diagrama de pacotes do projeto pode ser encontrado [aqui](https://github.com/Desenho2018-1/pan-pan/wiki/Diagrama-de-Pacotes).
+* <b>Diagrama de Colaboração:</b> O diagrama de colaboração é um diagrama cujo objetivo é demonstrar como os objetos interagem entre si.a organização entre os elementos de um projeto. O diagrama de colaboração do projeto pode ser encontrado [aqui](https://github.com/Desenho2018-1/pan-pan/wiki/Diagramas-de-Colabora%C3%A7%C3%A3o).
 
 [processo]:https://github.com/Desenho2018-1/pan-pan/wiki/Processo
 [java]:https://www.oracle.com/java/index.html
