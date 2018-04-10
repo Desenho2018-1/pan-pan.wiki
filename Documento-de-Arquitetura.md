@@ -26,7 +26,7 @@ As restrições de implementação do sistema são:
 1. O desenvolvimento Arquitetural do projeto pan-pan, deve ser modularizada, a ponto de permitir que o sistema possa vir ser um framework
 
 
-Uma lista com todos os requisitos do projeto pode ser encontrada no [Documento de Requisitos do Projeto][doc-requisitos]. Os requisitos não funcionas e seu mapeamento apra funcionalidades podem ser encontrados no [NFR][nfr].
+Uma lista com todos os requisitos do projeto pode ser encontrada no [Documento de Requisitos do Projeto][doc-requisitos]. Os requisitos não funcionas e seu mapeamento para funcionalidades podem ser encontrados no [NFR][nfr].
 
 # 3. Representação Arquitetural  
 
