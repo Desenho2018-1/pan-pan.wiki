@@ -35,7 +35,7 @@ As tecnologias que serão utilizadas no projeto serão as seguintes
 * <b>Java :</b> Linguagem de programação que será utilizada para elaboração do backend da aplicação, por ser uma linguagem puramente moldada no paradigma de Orientação a Objetos acaba por ser um excelente escolha para ser aplicada no projeto pan pan no contexto da disciplina de desenho de software.
 * <b>Spring :</b> É um dos frameworks java mais utilizado no mercado, esse framework implementa um grande numero de funções como como injeção de dependência, persistência de dados permitindo assim mais facilidade para o desenvolvimento do projeto, além de ser desenvolvido em cima do padrão de projeto front controller que um padrão que trata todas as solicitações web de uma aplicação roteando para ações ou comando específicos.
 * <b>Mysql :</b> Banco de dados relacional que será responsável por persistir os dados da aplicação.
-* <b>React :</b> uma biblioteca javascrit declarativa baseada em componentes, cujo o objetivo é permitir a construção de interfaces de usuário.
+* <b>React :</b> uma biblioteca javascript declarativa baseada em componentes, cujo o objetivo é permitir a construção de interfaces de usuário.
 
 <b>Versões das tecnológias Utilizadas</b></br>
 
