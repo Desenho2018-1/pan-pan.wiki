@@ -16,7 +16,7 @@
   * :chart_with_upwards_trend: [Diagrama de Causa e Efeito](https://github.com/Desenho2018-1/pan-pan/wiki/Diagrama-de-Causa-e-Efeito)
   * :chart_with_upwards_trend: [NFR](https://github.com/Desenho2018-1/pan-pan/wiki/NFR)
   * :chart_with_upwards_trend: [Rich Picture](https://github.com/Desenho2018-1/pan-pan/wiki/Rich-Picture)
-  * :chart_with_upwards_trend: [Análise de Competição](https://github.com/Desenho2018-1/pan-pan/wiki/An%C3%A1lise-de-Competi%C3%A7%C3%A3o)
+  * :chart_with_upwards_trend: [Análise de Concorrência](https://github.com/Desenho2018-1/pan-pan/wiki/An%C3%A1lise-de-Concorr%C3%AAncia)
 * :bookmark_tabs: [Requisitos do Projeto](https://github.com/Desenho2018-1/pan-pan/wiki/Requisitos-do-Projeto)  
 * :bookmark_tabs: [Rastreabilidade](https://github.com/Desenho2018-1/pan-pan/wiki/Rastreabilidade-de-Requisitos) 
 * :bookmark_tabs: [Processo de Qualidade](https://github.com/Desenho2018-1/pan-pan/wiki/Processo-de-Qualidade)
