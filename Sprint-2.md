@@ -6,11 +6,11 @@
 
 **Duração**: 5 dias
 
-**Pontos Planejados**: 8
+**Pontos Planejados**: 29
 
 **Pontos Adicionais**: 0
 
-**Pontos Totais**: 8
+**Pontos Totais**: 29
 
 -------
 
