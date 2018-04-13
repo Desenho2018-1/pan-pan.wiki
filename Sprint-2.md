@@ -1,8 +1,8 @@
 **Número da Sprint**: 1
 
-**Data de Início**: 01/04/2018
+**Data de Início**: 05/04/2018
 
-**Data de Término**: 05/04/2018
+**Data de Término**: 13/04/2018
 
 **Duração**: 5 dias
 
