@@ -14,9 +14,17 @@ A divisão de uma história muito grande em suas tasks foi uma ótima escolha, p
 
 O curto tempo da sprint foi uma escolha ruim, já que as atividades tiveram de ser realizadas com pouco tempo hábil para polimento. Desta maneira, não foi possível realizar a coleta de métricas de acordo com o definido no [Plano de Medição][plano de medição], tampouco realizar testes unitários no que foi desenvolvido. Outro fator negativo é o Front-End, que está desorganizado no que tange às páginas e aos estilos de cada componente.
 
+Além disto, a equipe não foi capaz de realizar os rituais de maneira correta. Portanto, não foram realizados a retrospectiva e a revisão da sprint com todos os integrantes. Além disto, não foram realizadas Daily Meetings.
+
 ## 2.3. Como melhorar?
 ### 2.3.1. Must Have
 
 * Ter sprints com duração correta.
 * Realizar as atividades planejadas, como a coleta das métricas.
 * Realizar testes unitários nas funcionalidades.
+
+### 2.3.2 Nice to Have
+
+* Realizar Daily Meetings.
+* Realizar todos os rituais.
+* Melhor feedback entre os membros.
