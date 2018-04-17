@@ -1,10 +1,10 @@
-**Número da Sprint**: 1
+**Número da Sprint**: 2
 
 **Data de Início**: 05/04/2018
 
 **Data de Término**: 13/04/2018
 
-**Duração**: 5 dias
+**Duração**: 8 dias
 
 **Pontos Planejados**: 29
 
@@ -33,7 +33,7 @@
 ## 2. Planejamento
 
 Após a primeira sprint reduzida devido a milestone do primeiro ponto de controle, para essa sprint foram planejadas as primeiras historias de forma que todo o grupo possa trabalhar no desenvolvimento do trabalho,
-para essa sprint é importante ressaltar que os componentes d grupo não tem total domínio das tecnologias,
+para essa sprint é importante ressaltar que os componentes do grupo não tem total domínio das tecnologias,
 então é esperado  que de certo modo as historias não sejam complementam concluídas até o final da sprint,
 caso isso realmente aconteça a equipe irá avaliar durante o review, a situação da história e sendo relatado se
 nos seus debitos ela será aceita ou não.
