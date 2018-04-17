@@ -28,3 +28,5 @@ Além disto, a equipe não foi capaz de realizar os rituais de maneira correta. 
 * Realizar Daily Meetings.
 * Realizar todos os rituais.
 * Melhor feedback entre os membros.
+
+[plano de medição]:https://github.com/Desenho2018-1/pan-pan/wiki/Medi%C3%A7%C3%A3o-An%C3%A1lise
