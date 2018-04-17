@@ -2,7 +2,7 @@
 
 ## 1.1 O que foi feito?
 
-Mesmo com o curto período de tempo da sprint, todas as tasks planejadas foram finalizadas e integradas à branch principal do projeto.
+As tasks [#41 - Criar página para criação de conta][#41] e [#43 - Enviar email de confirmação de cadastro para o usuário][#43] foram finalizadas e integradas com sucesso à branch principal. A task [#42 - Criar estrutura para cadastrar o usuário no banco de dados e salvá-lo][#42] foi integrada porém só foi concluída parcialmente, de maneira que é considerada **dívida** para a próxima sprint.
 
 # 2. Retrospectiva
 
@@ -29,4 +29,7 @@ Além disto, a equipe não foi capaz de realizar os rituais de maneira correta. 
 * Realizar todos os rituais.
 * Melhor feedback entre os membros.
 
-[plano de medição]:https://github.com/Desenho2018-1/pan-pan/wiki/Medi%C3%A7%C3%A3o-An%C3%A1lise
+[plano de medição]:https://github.com/Desenho2018-1/pan-pan/wiki/Medi%C3%A7%C3%A3o-An%C3%A1lise  
+[#41]:https://github.com/Desenho2018-1/pan-pan/issues/41  
+[#42]:https://github.com/Desenho2018-1/pan-pan/issues/42  
+[#43]:https://github.com/Desenho2018-1/pan-pan/issues/43  
