@@ -39,3 +39,6 @@
 * :white_check_mark: **Sprint 2**
     * :memo: [Planejamento](https://github.com/Desenho2018-1/pan-pan/wiki/Sprint-2)
     * :1st_place_medal: [Resultados](https://github.com/Desenho2018-1/pan-pan/wiki/Resultado-Sprint-2)
+* :white_check_mark: **Sprint 3**
+    * :memo: [Planejamento](https://github.com/Desenho2018-1/pan-pan/wiki/Planejamento-Sprint-3)
+    * :1st_place_medal: [Resultados](https://github.com/Desenho2018-1/pan-pan/wiki/Planejamento-Sprint-3)
