@@ -21,11 +21,6 @@ Pan Pan! é uma aplicação web desenvolvida por estudantes do curso de Engenhar
 ## Colaboradores
 Farão parte como consultores do projeto, um monitor, que terá como papel revisar a documentação e orientar a equipe a cumprir as tarefas com sucesso e uma professora que terá como papel avaliar os artefatos criados assim como direcionar e orientar a equipe a tomar as decisões que levem o projeto a obter sucesso dentro das metas estabelecidas.
 
-### Monitor
-| Nome | E-mail | GitHub |
-| ---- | ------ | ------ |
-| monitor | e-mail do monitor | Git do Monitor |
-
 ### Professora Orientadora
 | Nome | E-mail | GitHub |
 | ---- | ------ | ------ |
