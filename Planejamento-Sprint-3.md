@@ -6,11 +6,11 @@
 
 **Duração**: 6 dias
 
-**Pontos Planejados**: 0
+**Pontos Planejados**: 18
 
 **Pontos Adicionais**: 0
 
-**Pontos Totais**: 0
+**Pontos Totais**: 18
 
 -------
 
@@ -26,7 +26,7 @@
 
 ## 1. Papéis
 
-**Scrum Master**: Roger Lenke 
+**Scrum Master**: Josué Nascimento 
 
 **Product Owner**: Pablo Diego
 
@@ -43,3 +43,4 @@ Outro objetivo desta sprint é corrigir a arquitetura do **backend** do projeto,
 TODO: 
 Login;
 Atualizar diagramas para corrigir a arquitetura do REST.
+Configurar ambiente de teste e qualidade.
