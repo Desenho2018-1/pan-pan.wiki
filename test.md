@@ -31,8 +31,8 @@
 	<a href="test.html">test.html</a><br>
 	├── <a href="test.html/node_modules/">node_modules</a><br>
 	├── <a href="test.html/public/">public</a><br>
-	└── <a href="test.html/src/">src</a><br>
-	&nbsp;&nbsp;&nbsp; ├── <a href="#xablau">bandCreation</a><br>
+	└── <a href="#xablau">src</a><br>
+	&nbsp;&nbsp;&nbsp; ├── <a href="">bandCreation</a><br>
 	&nbsp;&nbsp;&nbsp; ├── <a href="test.html/src/base/">base</a><br>
 	&nbsp;&nbsp;&nbsp; ├── <a href="test.html/src/labelsPage/">labelsPage</a><br>
 	&nbsp;&nbsp;&nbsp; ├── <a href="test.html/src/pageHeader/">pageHeader</a><br>
