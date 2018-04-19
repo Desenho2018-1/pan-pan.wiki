@@ -7,7 +7,7 @@
 * :page_facing_up: [Folha de Estilo - ReactJS](https://github.com/Desenho2018-1/pan-pan/wiki/Folha-de-Estilo---ReactJS)
 * :bookmark_tabs: [Configuração de Software e Políticas de Repositório](https://github.com/Desenho2018-1/pan-pan/wiki/Configura%C3%A7%C3%A3o-de-Software-e-Pol%C3%ADticas-do-Reposit%C3%B3rio)   
 * :bookmark_tabs: [Documento de Arquitetura](https://github.com/Desenho2018-1/pan-pan/wiki/Documento-de-Arquitetura)
-* :bookmark_tabs: [Estrutura de Pastas - FrontEnd](https://github.com/Desenho2018-1/pan-pan/wiki/Estrutura-de-pastas---FrontEnd/_edit)
+* :bookmark_tabs: [Estrutura de Pastas - FrontEnd](https://github.com/Desenho2018-1/pan-pan/wiki/Estrutura-de-pastas---FrontEnd/)
 
 ### :computer: Requisitos
 
