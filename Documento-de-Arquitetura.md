@@ -7,6 +7,7 @@
 |Josué Nascimento|31/03|
 |Josué Nascimento|04/04|
 |Fabíola Fleury|10/04|
+|Roger Lenke | 19/04 |
 
 # 1. Introdução
 
@@ -24,21 +25,21 @@ A arquitetura do projeto Pan-Pan foi pensada e criada com os seguintes objetivos
 
 As restrições de implementação do sistema são:
 
-1. O desenvolvimento Arquitetural do projeto pan-pan, deve ser modularizada, a ponto de permitir que o sistema possa vir ser um framework
+1. O desenvolvimento Arquitetural do projeto pan-pan, deve ser modularizado, a ponto de permitir que o sistema possa vir ser um framework
 
 
 Uma lista com todos os requisitos do projeto pode ser encontrada no [Documento de Requisitos do Projeto][doc-requisitos]. Os requisitos não funcionas e seu mapeamento para funcionalidades podem ser encontrados no [NFR][nfr].
 
 # 3. Representação Arquitetural  
 
-As tecnologias que serão utilizadas no projeto serão as seguintes
+As tecnologias a serem utilizadas para o desenvolvimento do **Pan-Pan** estão descritas abaixo.
 
-* <b>Java :</b> Linguagem de programação que será utilizada para elaboração do backend da aplicação, por ser uma linguagem puramente moldada no paradigma de Orientação a Objetos acaba por ser um excelente escolha para ser aplicada no projeto pan pan no contexto da disciplina de desenho de software.
-* <b>Spring :</b> É um dos frameworks java mais utilizado no mercado, esse framework implementa um grande numero de funções como como injeção de dependência, persistência de dados permitindo assim mais facilidade para o desenvolvimento do projeto, além de ser desenvolvido em cima do padrão de projeto front controller que um padrão que trata todas as solicitações web de uma aplicação roteando para ações ou comando específicos.
+* <b>Java :</b> A linguagem _Java_ será a linguagem de programação utilizada utilizada para a produção de uma _API REST_, que irá ser utilizada pela aplicação numa arquitetura cliente-servidor (a arquitetura completa será explicada mais adiante). A escolha desta linguagem se dá pelo fato de ser moldada no paradigma de Orientação a Objetos, sendo uma excelente escolha para ser aplicada no projeto no contexto da disciplina de desenho de software.
+* <b>Spring :</b> O framework _Spring_ é um dos mais populares do mercado no que se refere ao uso do _Java_. Este framework implementa um grande numero de funções e facilidades para o desenvolvimento, como como injeção de dependência e persistência de dados, permitindo assim um foco maior no problema a ser solucionado, ao invés de um foco na tecnologia que está sendo utilizada. Além disto, o framework é desenvolvido em cima do padrão Grasp _Controller_, que transfere as responsabilidades de controlar os eventos do sistema para uma classe não relacionada com a interface.
 * <b>Mysql :</b> Banco de dados relacional que será responsável por persistir os dados da aplicação.
-* <b>React :</b> uma biblioteca javascript declarativa baseada em componentes, cujo o objetivo é permitir a construção de interfaces de usuário.
+* <b>React :</b> Uma biblioteca escrita em _javascript_, baseada em componentes, cujo o objetivo é permitir a construção de interfaces de usuário.
 
-<b>Versões das tecnológias Utilizadas</b></br>
+<b>Versões das tecnologias Utilizadas</b></br>
 
 
 
