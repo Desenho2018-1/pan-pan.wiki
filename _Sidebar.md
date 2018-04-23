@@ -44,5 +44,5 @@
     * :memo: [Planejamento](https://github.com/Desenho2018-1/pan-pan/wiki/Planejamento-Sprint-3)
     * :1st_place_medal: [Resultados](https://github.com/Desenho2018-1/pan-pan/wiki/Resultado-Sprint-3)
 * :white_check_mark: **Sprint 4**
-    * :memo: Planejamento
+    * :memo: [Planejamento](https://github.com/Desenho2018-1/pan-pan/wiki/Planejamento-Sprint-4)
     * :1st_place_medal: Resultados
