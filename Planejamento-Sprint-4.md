@@ -47,3 +47,15 @@ Esta sprint foca-se em agregar valor ao cliente, e também a aplicar os padrões
 * [Visualizar uma conta de usuário](https://github.com/Desenho2018-1/pan-pan/issues/34)
 
   * Eu, como usuário, desejo poder visualizar o meu perfil e o de outros usuários para ver suas informações e entrar em contato.
+
+* [Criação de Música](https://github.com/Desenho2018-1/pan-pan/issues/77)
+
+  * Eu, como usuário, desejo criar músicas no sistema Pan-Pan para poder organizar o que será tocado pela minha banda.
+
+* [Adicionar membros à banda](https://github.com/Desenho2018-1/pan-pan/issues/80)
+
+  * Eu, como membro de banda, desejo adicionar membros à minha banda no sistema Pan-Pan para que eles possam acessar informações da banda.
+
+* [Notificação para usuários](https://github.com/Desenho2018-1/pan-pan/issues/79)
+
+  * Eu, como usuário, desejo receber notificações no sistema Pan-Pan para controlar minhas datas e convites.
