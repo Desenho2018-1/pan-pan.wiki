@@ -15,7 +15,7 @@
   * :chart_with_upwards_trend: [5W1H](https://github.com/Desenho2018-1/pan-panis/wiki/5W1H)  
   * :interrobang: [Brainstorm](https://github.com/Desenho2018-1/pan-pan/wiki/Brainstorm)
   * :chart_with_upwards_trend: [Diagrama de Causa e Efeito](https://github.com/Desenho2018-1/pan-pan/wiki/Diagrama-de-Causa-e-Efeito)
-  * :chart_with_upwards_trend: [NFR](https://github.com/Desenho2018-1/pan-pan/wiki/NFR)
+  * :thought_balloon: [NFR](https://github.com/Desenho2018-1/pan-pan/wiki/NFR)
   * :chart_with_upwards_trend: [Rich Picture](https://github.com/Desenho2018-1/pan-pan/wiki/Rich-Picture)
   * :chart_with_upwards_trend: [Análise de Concorrência](https://github.com/Desenho2018-1/pan-pan/wiki/An%C3%A1lise-de-Concorr%C3%AAncia)
 * :bookmark_tabs: [Requisitos do Projeto](https://github.com/Desenho2018-1/pan-pan/wiki/Requisitos-do-Projeto)  
@@ -31,6 +31,11 @@
 * :chart_with_upwards_trend: [Diagrama de Caso de Uso](https://github.com/Desenho2018-1/pan-pan/wiki/Caso-de-Uso)
 * :chart_with_upwards_trend: [Diagramas de Sequência](https://github.com/Desenho2018-1/pan-pan/wiki/Diagramas-de-Sequ%C3%AAncia)
 * :chart_with_upwards_trend: [Diagramas de Colaboração](https://github.com/Desenho2018-1/pan-pan/wiki/Diagramas-de-Colabora%C3%A7%C3%A3o)
+
+### :bookmark_tabs: Padrões de Projeto
+
+* :chart_with_upwards_trend: [GRASP](https://github.com/Desenho2018-1/pan-pan/wiki/GRASP)
+* :chart_with_upwards_trend: [GoF](https://github.com/Desenho2018-1/pan-pan/wiki/GoF)
 
 ### :checkered_flag: Sprints
 
