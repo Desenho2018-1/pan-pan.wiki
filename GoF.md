@@ -19,7 +19,7 @@ Este padrão é utilizado para estruturação de dados que possuam hierarquia pa
 
 ### Implementação no Projeto Pan Pan!
 
-No nosso contexto, temos a classe música e uma música pode ser um medley, isto é, várias músicas combinadas em uma só, que são tocadas encadeadas em um show, sem mudança da harmonia.
+No nosso contexto, temos a classe música e uma música pode ser um medley, isto é, várias músicas combinadas em uma só que é tocada encadeadas em um show, sem mudança da harmonia entre as "submúsicas" que compõe o medley.
 
 ![Estrutura do padrão no nosso projeto]()
 
