@@ -24,6 +24,20 @@ No nosso contexto, temos a classe música e uma música pode ser um medley, isto
 ![Estrutura do padrão no nosso projeto](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/CompositeDiagram.png)
 
 
+## Observer
+O Observer define uma dependência entre objetos de modo que quando um objeto muda o estado, todos seus dependentes são notificados e atualizados automaticamente. Permite que objetos interessados sejam avisados da mudança de estado ou outros eventos ocorrendo num outro objeto.
+### Estrutura genérica do padrão
+### Implementação no Projeto Pan Pan!
+Para a implementação das notificações em relação a atividade de uma banda, foi utilizado o padrão Observer entre os membros(Observers) e banda (Observable) que estejam interessados em receber as notificações das atividades executadas dentro da banda.
+
+## Prototype
+É um padrão criacional que permite a criação de novos objetos a partir de um modelo original ou chamado protótipo que é clonado.
+
+### Estrutura genérica do padrão
+
+### Implementação no Projeto Pan Pan!
+As notificações do sistema são criadas pela banda de acordo com a sua atividade, porém, para manter um estado de visualização individual de cada membro da banda durante a utilização da página, é necessario o armazenamento de notificações por usuário. Dessa forma, a notificação criada pela banda é clonada para todos os usuários interessados nas notificações e salvos no banco.
+
 # Referências
 
 Gamma, E. (2009). Padrões de Projetos: Soluções Reutilizáveis. Bookman editora.
