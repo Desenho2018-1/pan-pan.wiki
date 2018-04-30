@@ -21,7 +21,7 @@ Este padrão é utilizado para estruturação de dados que possuam hierarquia pa
 
 No nosso contexto, temos a classe música e uma música pode ser um medley, isto é, várias músicas combinadas em uma só que é tocada encadeadas em um show, sem mudança da harmonia entre as "submúsicas" que compõe o medley.
 
-![Estrutura do padrão no nosso projeto]()
+![Estrutura do padrão no nosso projeto](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/CompositeDiagram.png)
 
 
 # Referências
