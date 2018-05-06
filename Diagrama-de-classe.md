@@ -11,6 +11,8 @@
 |Josué Nascimento| 04/04 |
 |Hugo Carvalho| 05/04 |
 |Pablo Diego | 05/04 |
+|Fabíola Fleury | 06/05 |
+
 # 1. Diagrama de classe
 
 Diagramas de classe são principalmente utilizados representar sistemas orientados a objetos. Nesses diagramas é possível representar, métodos e atributos de uma classe além das suas relações com co outras classes (herança,associação e agregação).
@@ -35,12 +37,17 @@ As modelagens no projeto pan-pan seguirão o seguinte processo:
 ## 2 Diagrama de classe 
 
 Abaixo é possível observar o diagrama de classe do projeto:
-### Versão 1.0
-[[images/diagramaClasse/diagramaClasse1.png]]
-### Versão 2.0
-[[images/diagramaClasse/diagramaClasse2_5.png]]
+### Versão atual
+Clique [aqui](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/diagramaClasse/diagramaClasse6.png) para ampliar
+[[images/diagramaClasse/diagramaClasse6.png]]
+
+
 ### Versão 3.0
 [[images/diagramaClasse/diagramaClasse3.jpg]]
+### Versão 2.0
+[[images/diagramaClasse/diagramaClasse2_5.png]]
+### Versão 1.0
+[[images/diagramaClasse/diagramaClasse1.png]]
 ## 3. Referencial teórico
 
 Agile Modeling. http://www.agilemodeling.com/artifacts/classDiagram.htm acessado em 29/03/2018
