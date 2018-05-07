@@ -10,9 +10,9 @@
 | Pablo Diego | 04/04 |
 |Josué Nascimento| 04/04 |
 |Hugo Carvalho| 05/04 |
-|Pablo Diego | 05/04 |
-|Fabíola Fleury | 06/05 |
-|Fabíola Fleury | 06/05 |
+|Pablo Diego | 24/04 |
+|Fabíola Fleury | 29/04 |
+|Fabíola Fleury | 03/05 |
 
 # 1. Diagrama de classe
 
