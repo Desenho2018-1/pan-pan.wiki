@@ -55,15 +55,21 @@ As tecnologias a serem utilizadas para o desenvolvimento do **Pan-Pan** estão d
 
 O projeto **Pan-pan** será implementado com uma arquitetura similar ao modelo **cliente-servidor**. Neste modelo, o cliente é o lado do sistema que usufrui os serviços oferecidos pelo servidor. Neste projeto, a separação entre estes dois módulos se dará pela construção separada de um módulo **front-end**, que tem como objetivo organizar a parte apresentacional do sistema, enquanto o módulo **back-end** implementará as funcionalidades.
 
-O módulo **front-end** será implementado com a utilização do **React**, que permite a criação de componentes para a construção da interface.
+O módulo **front-end** será implementado com a utilização do **React**, que permite a criação de componentes para a construção da interface de forma reaproveitável.
 
-O módulo **back-end** será implementado na linguagem de programação **Java**, com um viés para o desenvolvimento Web. Para facilitar este desenvolvimento, será utilizado o framework Spring.
+O módulo **back-end** será implementado na linguagem de programação **Java**, com um viés para o desenvolvimento Web. Para facilitar este desenvolvimento, será utilizado o framework Spring Boot.
 
-O Spring MVC é um framework para Java que tem como objetivo simplificar o desenvolvimento web nesta linguagem, introduzindo componentes prontos e implementando o padrão _Model-View-Controller_. Este padrão visa separar e organizar os elementos do sistema em três camadas diferentes:
-
-* <b>Model:</b> que é a camada onde são descritos os modelos de dados que serão utilizados no sistema.
-* <b>View:</b> que é a camada onde é implementado a interface com a qual o usuário irá interagir.
-* <b>Controller:</b> que é a camada onde é implementada a lógica do sistema, fazendo a comunicação entre as duas outras camadas;
+O Spring Boot é um framework para Java que tem como objetivo simplificar o desenvolvimento web nesta linguagem, introduzindo componentes prontos e realizando a injeção de dependências, que diminui o acoplamento entre as classes do sistema.  
+Temos então no software as seguintes partes:  
+* Frontend
+* * **Pages**: São a interface de comunicação com o usuário, as páginas da aplicação
+* * **Components**: Módulos reaproveitáveis entre as páginas da aplicação. 
+* * **Actions**:  Responsáveis pelo envio de informação para armazenamento.
+* * **Reducers**: Responsável por atualizar o storage da aplicação após atualização das actions 
+* Backend 
+* * <b>Model:</b> que é a camada onde são descritos os modelos de dados que serão utilizados no sistema.
+* * <b>Repository:</b> Classes responsáveis por realizar os acessos ao banco de dados e fornecer uma interface de Criação, Leitura, Remoção e Atualização de objetos (CRUD).
+* * <b>Controller:</b> Responsável por fornecer acesso a métodos mais complexos que CRUD ou que necessitem de acesso a várias repositories
 [[images/architecture.png]]
 
 O framework Spring em sua forma REST implementa o MVC utilizando a camada model para abstrair os recursos da API. Ao invés de usar a camada view para exibir dados com html reponse, ele utiliza a camada controller para lidar com as HTTP requests e fornecer dados em formatos padrões para serem consumidos por uma aplicação client-side que lida com a exibição desses dados como bem desejar.
