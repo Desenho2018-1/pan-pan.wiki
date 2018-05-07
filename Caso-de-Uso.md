@@ -5,7 +5,7 @@
 |Josué Nascimento|28/03|
 |Roger Lenke | 28/03 |
 |Josué Nascimento|29/03|
-
+|Fabíola Fleury|23/04|
 
 # 1 Diagrama de Caso de Uso
 
@@ -15,6 +15,12 @@ O caso de uso pode ser entendido como uma descrição de uma sequencia de ativid
 
 
 # 1.1 Diagrama
+
+## Versão 2.0 (atual)
+
+[[images/casodeuso2.png]]
+
+## Versão 1.0 (anterior)
 [[images/casodeuso.png]]
 
 Para editar o arquivo devem seguir os seguites passo:
