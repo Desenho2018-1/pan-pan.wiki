@@ -38,7 +38,7 @@ As modelagens no projeto pan-pan seguirão o seguinte processo:
 ## 2 Diagrama de classe 
 
 Abaixo é possível observar o diagrama de classe do projeto:
-### Versão
+### Versão Atual
 Clique [aqui](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/diagramaClasse/diagramaClasse8.png) para ampliar
 [[images/diagramaClasse/diagramaClasse8.png]]
 
