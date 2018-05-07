@@ -72,7 +72,7 @@ Temos então no software as seguintes partes:
 * * <b>Controller:</b> Responsável por fornecer acesso a métodos mais complexos que CRUD ou que necessitem de acesso a várias repositories
 [[images/architecture.png]]
 
-O framework Spring em sua forma REST implementa o MVC utilizando a camada model para abstrair os recursos da API. Ao invés de usar a camada view para exibir dados com html reponse, ele utiliza a camada controller para lidar com as HTTP requests e fornecer dados em formatos padrões para serem consumidos por uma aplicação client-side que lida com a exibição desses dados como bem desejar.
+O framework Spring em sua forma REST implementa o MVC utilizando a camada repository para abstrair os recursos da API. Ao invés de usar a camada view para exibir dados com html reponse, ele utiliza a camada repository para lidar com as HTTP requests e fornecer dados em formatos padrões para serem consumidos por uma aplicação client-side que lida com a exibição desses dados como bem desejar.
 
 No Spring MVC a solução implementada é simplificada, de maneira que a controller é normalmente responsável por preparar e mapear as models com dados e selecionar um nome de visualização. No _MVC_, a _model _é uma interface da classe _Map_, que permite a abstração completa da tecnologia utilizada na _view_. Desta maneira, é possível fazer a _view_ utilizando frameworks diferentes. Você pode integrar-se diretamente a tecnologias de renderização baseadas em models. para mais informações sobre o funcionamento do spring MVC clicar [aqui](https://docs.spring.io/spring/docs/3.2.x/spring-framework-reference/html/mvc.html)
 
