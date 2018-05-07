@@ -4,8 +4,8 @@
 | ----- | ----- |
 | Fabíola Fleury | 26/04 |
 | Fabíola Fleury | 28/04 |
-| Pablo Diego | 31/04|
-| Pablo Diego | 03/04|
+| Pablo Diego | 30/04|
+| Pablo Diego | 03/05|
 
 # Introdução
 
