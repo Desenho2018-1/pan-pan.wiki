@@ -13,6 +13,10 @@ O diagrama de colaboração é utilizado para mostrar como os objetos interagem 
 [[images/diagramaColaboracao/diagramaColaboracaoConfirmacaoEmail.jpg]]
 [Clique aqui para ampliar a imagem](https://github.com/Desenho2018-1/pan-pan/wiki/images/diagramaColaboracao/diagramaColaboracaoConfirmacaoEmail.jpg)
 
+## Diagrama Login
+[[images/diagramLogin.png]]  
+[Clique aqui para ampliar a imagem](https://github.com/Desenho2018-1/pan-pan/wiki/images/diagramLogin.png)
+
 ## Diagrama Criar Banda
 [[images/diagramCreateBand.png]]
 [Clique aqui para Ampliar](https://github.com/Desenho2018-1/pan-pan/wiki/images/diagramCreateBand.png)  
