@@ -12,6 +12,7 @@
 |Hugo Carvalho| 05/04 |
 |Pablo Diego | 05/04 |
 |Fabíola Fleury | 06/05 |
+|Fabíola Fleury | 06/05 |
 
 # 1. Diagrama de classe
 
