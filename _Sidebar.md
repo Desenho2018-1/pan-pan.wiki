@@ -4,6 +4,7 @@
   * :bar_chart: [Processo](https://github.com/Desenho2018-1/pan-pan/wiki/Processo)
 * :bookmark_tabs:  [Plano de Gerenciamento do Projeto](https://github.com/Desenho2018-1/pan-pan/wiki/Plano-de-Gerenciamento-do-Projeto)
 * :bookmark_tabs: [Plano de Riscos](https://github.com/Desenho2018-1/pan-pan/wiki/Plano-de-Riscos)
+* :bookmark_tabs: [Plano de Comunicação](https://github.com/Desenho2018-1/pan-pan/wiki/Plano-de-Comunica%C3%A7%C3%A3o)
 * :page_facing_up: [Folha de Estilo - Java](https://github.com/Desenho2018-1/pan-pan/wiki/Folha-de-Estilo---Java)
 * :page_facing_up: [Folha de Estilo - ReactJS](https://github.com/Desenho2018-1/pan-pan/wiki/Folha-de-Estilo---ReactJS)
 * :bookmark_tabs: [Configuração de Software e Políticas de Repositório](https://github.com/Desenho2018-1/pan-pan/wiki/Configura%C3%A7%C3%A3o-de-Software-e-Pol%C3%ADticas-do-Reposit%C3%B3rio)   
