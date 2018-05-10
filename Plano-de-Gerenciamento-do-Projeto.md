@@ -4,27 +4,27 @@
 | Fabíola Fleury| 10/05 |
 
 
-# Introdução
+# Introdução (matheus)
 
 Este plano tem como objetivo a visão geral de execução, controle, monitoramento e encerramento do projeto.
 
-# Definições
+# Definições (matheus)
 
-# Ciclo de vida do projeto
+# Ciclo de vida do projeto (fabíola)
 
-# Escopo
+# Escopo (fabíola)
 ## Documentos de apoio (kanban, issue etc)
 
-# Linhas de base
+# Linhas de base (matheus)
 
-# Planos auxiliares
+# Planos auxiliares (fabíola)
 
 * Plano de Qualidade
 * Plano de Gerenciamento de Tempo ("releases do git")
 * Políticas do Repositório
-* Plano de comunicação
+* Plano de comunicação (fabíola)
 
-# Partes interessadas
+# Partes interessadas (matheus)
 
 # Referências 
 
