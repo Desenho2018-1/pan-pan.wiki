@@ -30,6 +30,7 @@ com data em 21/05/2018, e o segundo ponto de controle, em 15/06/2018.
 
 * [Plano de Qualidade](https://github.com/Desenho2018-1/pan-pan/wiki/Medi%C3%A7%C3%A3o-An%C3%A1lise)
 * [Plano de Gerenciamento de Tempo ](https://github.com/Desenho2018-1/pan-pan/issues?q=is%3Aissue+is%3Aopen)
+
 Como observado no [processo](https://github.com/Desenho2018-1/pan-pan/wiki/Processo) o gerenciamento do tempo é realizado por meio de criação de _milestones_ do github com as _issues_. Na imagem abaixo há uma exemplificação:
 ![image](https://user-images.githubusercontent.com/20935369/39877007-1999f938-544b-11e8-9407-8be9a6cc5c25.png)
 * [Políticas do Repositório](https://github.com/Desenho2018-1/pan-pan/wiki/Configura%C3%A7%C3%A3o-de-Software-e-Pol%C3%ADticas-do-Reposit%C3%B3rio)
