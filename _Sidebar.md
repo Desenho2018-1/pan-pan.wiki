@@ -2,6 +2,7 @@
 
 * :bookmark_tabs: [Metodologia Utilizada](https://github.com/Desenho2018-1/pan-panis/wiki/Metodologia-Utilizada)
   * :bar_chart: [Processo](https://github.com/Desenho2018-1/pan-pan/wiki/Processo)
+* :bookmark_tabs:  [Plano de Gerenciamento do Projeto](https://github.com/Desenho2018-1/pan-pan/wiki/Plano-de-Gerenciamento-do-Projeto)
 * :bookmark_tabs: [Plano de Riscos](https://github.com/Desenho2018-1/pan-pan/wiki/Plano-de-Riscos)
 * :page_facing_up: [Folha de Estilo - Java](https://github.com/Desenho2018-1/pan-pan/wiki/Folha-de-Estilo---Java)
 * :page_facing_up: [Folha de Estilo - ReactJS](https://github.com/Desenho2018-1/pan-pan/wiki/Folha-de-Estilo---ReactJS)
