@@ -28,10 +28,10 @@ com data em 21/05/2018, e o segundo ponto de controle, em 15/06/2018.
 
 # Planos auxiliares (fabíola)
 
-* Plano de Qualidade
+* [Plano de Qualidade](https://github.com/Desenho2018-1/pan-pan/wiki/Medi%C3%A7%C3%A3o-An%C3%A1lise)
 * Plano de Gerenciamento de Tempo ("releases do git")
-* Políticas do Repositório
-* Plano de comunicação (fabíola)
+* [Políticas do Repositório](https://github.com/Desenho2018-1/pan-pan/wiki/Configura%C3%A7%C3%A3o-de-Software-e-Pol%C3%ADticas-do-Reposit%C3%B3rio)
+* [Plano de comunicação](https://github.com/Desenho2018-1/pan-pan/wiki/Plano-de-Comunica%C3%A7%C3%A3o)
 
 # Partes interessadas (matheus)
 
