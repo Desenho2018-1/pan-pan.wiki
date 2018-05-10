@@ -2,13 +2,15 @@
 | Autor | Data |   
 | ----- | ----- |
 | Fabíola Fleury| 10/05 |
+| Matheus Joranhezon| 10/05 |
 
 
-# Introdução (matheus)
+# Visão Geral do Documento
 
-Este plano tem como objetivo a visão geral de execução, controle, monitoramento e encerramento do projeto.
+Este documento apresenta as decisões macros tomadas para o gerenciamento do projeto pan-pan. Encontra-se nesse documento uma visão resumida acerca do escopo do projeto, assim como seu ciclo de vida, deixando claro as linhas de base do projeto e os planos auxiliares utilizados em sua gestão.
 
-# Definições (matheus)
+
+# Definições
 
 # Ciclo de vida do projeto
 
