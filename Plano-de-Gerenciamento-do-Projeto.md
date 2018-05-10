@@ -15,10 +15,10 @@ Este plano tem como objetivo a visão geral de execução, controle, monitoramen
 O ciclo de vida deste projeto é orientado por meio de datas propostas pela disciplina de Arquitetura e Desenho de Software.
 Ele é dividido em duas partes: módulo I e módulo II.
 
-No módulo I, são feitas as definições iniciais do projeto para um escopo definido, seguindo as fases definidas no (processo)[https://github.com/Desenho2018-1/pan-pan/wiki/Processo], o pré-planejamento, o planejamento e o desenvolvimento,e o intuito principal é conseguir implementações usando Design Patterns. Este módulo possui duas entregas, o ponto de controle 1, inicial,
+No módulo I, são feitas as definições iniciais do projeto para um escopo definido, seguindo as fases definidas no [processo](https://github.com/Desenho2018-1/pan-pan/wiki/Processo), o pré-planejamento, o planejamento e o desenvolvimento,e o intuito principal é conseguir implementações usando Design Patterns. Este módulo possui duas entregas, o ponto de controle 1, inicial,
 com data em 06/04/2018, e a entrega final no segundo ponto de controle, dia 11/05/2018.
 
-No módulo II, procura-se generalizar a solução proposta no módulo II para realização de tópicos de Arquitetura, realizando assim a implementação de um framework. Também é seguido o (processo)[https://github.com/Desenho2018-1/pan-pan/wiki/Processo], porém a etapa de pré-planejamento não é realizada, tendo em vista que seus artefatos já terão alcançado as linhas de base. Este módulo possui duas entregas, o ponto de controle 1, inicial, 
+No módulo II, procura-se generalizar a solução proposta no módulo II para realização de tópicos de Arquitetura, realizando assim a implementação de um framework. Também é seguido o [processo](https://github.com/Desenho2018-1/pan-pan/wiki/Processo), porém a etapa de pré-planejamento não é realizada, tendo em vista que seus artefatos já terão alcançado as linhas de base. Este módulo possui duas entregas, o ponto de controle 1, inicial, 
 com data em 21/05/2018, e o segundo ponto de controle, em 15/06/2018.
 
 # Escopo (fabíola)
