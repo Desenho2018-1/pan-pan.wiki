@@ -13,7 +13,7 @@ Este plano tem como objetivo a visão geral de execução, controle, monitoramen
 # Ciclo de vida do projeto
 
 O ciclo de vida deste projeto é orientado por meio de datas propostas pela disciplina de Arquitetura e Desenho de Software.
-Ele é dividido em duas partes: módulo I e módulo II.
+Ele é dividido em duas partes: módulo I e módulo II. Além disso, o desenvolvimento do projeto é orientado pelo processo que foi modelado, acordado e descrito pela equipe.
 
 No módulo I, são feitas as definições iniciais do projeto para um escopo definido, seguindo as fases definidas no [processo](https://github.com/Desenho2018-1/pan-pan/wiki/Processo), o pré-planejamento, o planejamento e o desenvolvimento,e o intuito principal é conseguir implementações usando Design Patterns. Este módulo possui duas entregas, o ponto de controle 1, inicial,
 com data em 06/04/2018, e a entrega final no segundo ponto de controle, dia 11/05/2018.
@@ -22,11 +22,16 @@ No módulo II, procura-se generalizar a solução proposta no módulo II para re
 com data em 21/05/2018, e o segundo ponto de controle, em 15/06/2018.
 
 # Escopo (fabíola)
+
+O escopo do projeto pode ser resumido em criar um sistema para gerenciamento de grupos musicais independentes, que não possuem produtores. Este é documentado e definido da forma definida [aqui](https://github.com/Desenho2018-1/pan-pan/wiki/Rastreabilidade-de-Requisitos).
+
 ## Documentos de apoio (kanban, issue etc)
 
 # Linhas de base (matheus)
 
 # Planos auxiliares
+
+Os planos presentes foram aqueles tidos como importantes para o contexto e organização da equipe de projeto. Não foram feitos planos como o de aquisições e o de custos, por não se encaixarem a nossa realidade, tendo em vista que todas as bibliotecas, ferramentas e frameworks são fruto de software livre e o nosso produto também.
 
 * [Plano de Qualidade](https://github.com/Desenho2018-1/pan-pan/wiki/Medi%C3%A7%C3%A3o-An%C3%A1lise)
 * [Plano de Gerenciamento de Tempo ](https://github.com/Desenho2018-1/pan-pan/issues?q=is%3Aissue+is%3Aopen)
