@@ -25,3 +25,7 @@
 * [Atualização de dados de uma banda - V1](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/diagramaSequencia/update_band_v1.png)
 * [Exclusão de uma banda - V1](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/diagramaSequencia/exclude_band_v1.png)
 * [Listar todas bandas - V1](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/diagramaSequencia/list_bands_v1.png)
+
+# Feature 1.3 - Manter Setlist
+## Critérios de Aceitação:
+* [Criar setlist - V1](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/diagramaSequencia/create_setlist_v1.png)
