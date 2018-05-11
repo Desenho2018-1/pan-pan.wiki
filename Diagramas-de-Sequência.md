@@ -21,3 +21,4 @@
 ## Critérios de Aceitação:
 
 * [Criação de uma banda - V1](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/diagramaSequencia/create_band_v1.png)
+* [Adição de membros em uma banda - V1](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/diagramaSequencia/add_member_v1.png)
