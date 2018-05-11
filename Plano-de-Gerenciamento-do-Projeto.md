@@ -54,6 +54,10 @@ Como observado no [processo](https://github.com/Desenho2018-1/pan-pan/wiki/Proce
 
 # Partes interessadas
 
+* Stakeholders: Professora da disciplina de Desenho e Arquitetura de Software;
+* Desenvolvedores: Equipe de desenvolvimento da aplicação pan-pan;
+* Usuários: Membros de bandas que utilizarão a plataforma.
+
 # Referências 
 
 Duncan, W. R. (1996). A guide to the project management body of knowledge.
