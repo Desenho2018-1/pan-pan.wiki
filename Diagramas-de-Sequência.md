@@ -5,6 +5,7 @@
 | Rodrigo Oliveira | 28/03 |
 | Rodrigo Oliveira | 05/04 |
 | Fabíola Fleury | 22/04 |
+| Rodrigo Oliveira | 11/05 |
 
 **Obs: Para alterações nos diagramas, criar conta em [visual-paradigm](https://online.visual-paradigm.com/features/uml-tool/) e importar o diagrama que você deseja alterar. Os diagramas ficam na pasta do google drive.**
 
