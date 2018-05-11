@@ -8,7 +8,6 @@ Pan Pan! é uma aplicação web desenvolvida por estudantes do curso de Engenhar
 ## Equipe
 | Nome | E-mail | GitHub |
 | ---- | ------ | ------ |
-| Augusto Vilarins | augusto.vilarins@gmail.com | [@augustovilarins](https://github.com/augustovilarins) |
 | Álax de Carvalho Alves | alaxallves@gmail.com | [@alaxalves](https://github.com/alaxalves) |
 | Fabíola Fleury | fabiola.mfleury@gmail.com | [@fabiolamfleury](https://github.com/fabiolamfleury) |
 | Hugo Neves | hugonvsc@gmail.com | [@hugonxc](https://github.com/hugonxc) |
