@@ -33,7 +33,7 @@
 * :chart_with_upwards_trend: [Diagrama de Caso de Uso](https://github.com/Desenho2018-1/pan-pan/wiki/Caso-de-Uso)
 * :chart_with_upwards_trend: [Diagramas de Sequência](https://github.com/Desenho2018-1/pan-pan/wiki/Diagramas-de-Sequ%C3%AAncia)
 * :chart_with_upwards_trend: [Diagramas de Colaboração](https://github.com/Desenho2018-1/pan-pan/wiki/Diagramas-de-Colabora%C3%A7%C3%A3o)  
-* :char_with_upwards_trend: [Diagrama de Componentes](https://github.com/Desenho2018-1/pan-pan/wiki/Diagrama-de-Componentes)  
+* :chart_with_upwards_trend: [Diagrama de Componentes](https://github.com/Desenho2018-1/pan-pan/wiki/Diagrama-de-Componentes)  
 
 ### :bookmark_tabs: Padrões de Projeto
 
