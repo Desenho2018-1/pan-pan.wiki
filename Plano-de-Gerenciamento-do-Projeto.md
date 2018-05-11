@@ -48,7 +48,7 @@ Como observado no [processo](https://github.com/Desenho2018-1/pan-pan/wiki/Proce
 * [Políticas do Repositório](https://github.com/Desenho2018-1/pan-pan/wiki/Configura%C3%A7%C3%A3o-de-Software-e-Pol%C3%ADticas-do-Reposit%C3%B3rio)
 * [Plano de comunicação](https://github.com/Desenho2018-1/pan-pan/wiki/Plano-de-Comunica%C3%A7%C3%A3o)
 
-# Partes interessadas (matheus)
+# Partes interessadas
 
 # Referências 
 
