@@ -24,3 +24,4 @@
 * [Adição de membros em uma banda - V1](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/diagramaSequencia/add_member_v1.png)
 * [Atualização de dados de uma banda - V1](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/diagramaSequencia/update_band_v1.png)
 * [Exclusão de uma banda - V1](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/diagramaSequencia/exclude_band_v1.png)
+* [Listar todas bandas - V1](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/diagramaSequencia/list_band_v1.png)
