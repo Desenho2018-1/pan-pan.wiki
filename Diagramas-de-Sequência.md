@@ -33,7 +33,7 @@
 * [Excluir setlist - V1](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/diagramaSequencia/exclude_setlist_v1.png)
 * [Listar setlists - V1](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/diagramaSequencia/list_setlists_v1.png)
 
-# Feature 1.3 - Manter Ensaio
+# Feature 1.4 - Manter Ensaio
 ## Critérios de Aceitação:
 * [Criar ensaio - V1](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/diagramaSequencia/create_rehearsal_v1.png)
 * [Atualizar ensaio - V1](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/diagramaSequencia/update_rehearsal_v1.png)
