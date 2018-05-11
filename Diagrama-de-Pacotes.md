@@ -17,10 +17,10 @@ No contexto do projeto Pan Pan utilizaremos um diagrama de pacotes para represen
 partindo da arquitetura anteriormente descrita observa-se a diagramação:
 
 ### Versão 5.0 (atual)
-[[images/diagramaPacote/diagramaPacotes5.jpg]]
+[[images/diagramaPacote/diagramaPacotes5.png]]
 
 ### Versão 4.0 (anterior)
-[[images/diagramaPacote/diagramaPacotes4.jpg]]
+[[images/diagramaPacote/diagramaPacotes4.png]]
 
 ### Versão 3.0 (anterior)
 [[images/diagramaPacote/diagramaPacotes3.jpg]]
