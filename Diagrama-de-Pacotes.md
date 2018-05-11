@@ -7,7 +7,7 @@
 |Pablo Diego|04/04|
 |Pablo Diego|05/04|
 |Fabiola Fleury|10/04|
-
+|Roger Lenke|10/05|
 
 # 1. Diagrama de Pacotes
 Pacotes são conjuntos de elementos agrupados como por exemplo: classes, interfaces e até mesmo outros pacotes de acordo com a semântica. Os diagramas de pacotes representam uma visão macro dos componentes do projeto, sendo bastante utilizados para expressar a arquitetura do projeto, onde é possível verificar os vários relacionamentos entre os domínios do projeto.  
