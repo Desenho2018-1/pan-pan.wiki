@@ -6,7 +6,7 @@
 |Pablo Diego|02/04|
 |Pablo Diego|04/04|
 |Pablo Diego|05/04|
-|Fabpiola Fleury|10/04|
+|Fabiola Fleury|10/04|
 
 
 # 1. Diagrama de Pacotes
@@ -16,7 +16,13 @@ No projeto Pan-Pan a arquitetura existente para elaborar a diagramação de paco
 No contexto do projeto Pan Pan utilizaremos um diagrama de pacotes para representar a visão arquitetural demonstrando os fluxos onde as camadas(pacotes) se comunicam e se relacionam. 
 partindo da arquitetura anteriormente descrita observa-se a diagramação:
 
-### Versão 3.0 (atual)
+### Versão 5.0 (atual)
+[[images/diagramaPacote/diagramaPacotes5.jpg]]
+
+### Versão 4.0 (anterior)
+[[images/diagramaPacote/diagramaPacotes4.jpg]]
+
+### Versão 3.0 (anterior)
 [[images/diagramaPacote/diagramaPacotes3.jpg]]
 
 ### Versão 2.0 (anterior)
