@@ -30,3 +30,4 @@
 ## Critérios de Aceitação:
 * [Criar setlist - V1](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/diagramaSequencia/create_setlist_v1.png)
 * [Atualizar setlist - V1](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/diagramaSequencia/update_setlist_v1.png)
+* [Excluir setlist - V1](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/diagramaSequencia/exclude_setlist_v1.png)
