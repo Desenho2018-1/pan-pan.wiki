@@ -31,7 +31,7 @@ O escopo do projeto pode ser resumido em criar um sistema para gerenciamento de 
 
 ## Documentos de apoio (kanban, issue etc)
 
-# Linhas de base dos Riscos
+# Linha de base dos Riscos
 
 Para que exista um controle dos imprevistos que podem ocorrer ao decorrer do projeto, foi-se criado um [plano de riscos](https://github.com/Desenho2018-1/pan-pan/wiki/Plano-de-Riscos). O objetivo deste documento é reduzir as possibilidades de que tais imprevistos possam afetar o andamento do projeto.
 
