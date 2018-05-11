@@ -12,7 +12,7 @@ Este documento apresenta as decisões macros tomadas para o gerenciamento do pro
 
 # Definições
 * Issues: Tarefas criadas a partir de histórias de usuários no git do projeto.
-* Milestones: 
+* Milestones: Um ponto significativo no desenvolvimento do projeto.
 
 # Ciclo de vida do projeto
 
@@ -34,6 +34,10 @@ O escopo do projeto pode ser resumido em criar um sistema para gerenciamento de 
 # Linha de base dos Riscos
 
 Para que exista um controle dos imprevistos que podem ocorrer ao decorrer do projeto, foi-se criado um [plano de riscos](https://github.com/Desenho2018-1/pan-pan/wiki/Plano-de-Riscos). O objetivo deste documento é reduzir as possibilidades de que tais imprevistos possam afetar o andamento do projeto.
+
+# Linha de base de Comunicação
+
+Para que possa se asegurar que os membros da equipe estão conseguindo se comunicar e ficar cientes das mudanças feitas no projeto, foi criado o [plano de comunicação](https://github.com/Desenho2018-1/pan-pan/wiki/Plano-de-Comunica%C3%A7%C3%A3o).
 
 
 # Planos auxiliares
