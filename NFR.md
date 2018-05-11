@@ -18,6 +18,8 @@ Abaixo as versões desenvolvidas:
 ## Versão 4.0 (atual)
 
 ![NFR Graph](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/nfr_4.png)
+[Clique para ampliar a imagem](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/nfr_4.png)
+
 
 ## Versão 3.0 (anterior)
 
