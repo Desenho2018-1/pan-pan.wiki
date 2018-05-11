@@ -13,6 +13,7 @@ Este documento apresenta as decisões macros tomadas para o gerenciamento do pro
 # Definições
 * Issues: Tarefas criadas a partir de histórias de usuários no git do projeto.
 * Milestones: Um ponto significativo no desenvolvimento do projeto.
+* Design Patterns: Padrões de desenvolvimento utilizados no projeto.
 
 # Ciclo de vida do projeto
 
