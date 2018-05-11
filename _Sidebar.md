@@ -2,7 +2,9 @@
 
 * :bookmark_tabs: [Metodologia Utilizada](https://github.com/Desenho2018-1/pan-panis/wiki/Metodologia-Utilizada)
   * :bar_chart: [Processo](https://github.com/Desenho2018-1/pan-pan/wiki/Processo)
+* :bookmark_tabs:  [Plano de Gerenciamento do Projeto](https://github.com/Desenho2018-1/pan-pan/wiki/Plano-de-Gerenciamento-do-Projeto)
 * :bookmark_tabs: [Plano de Riscos](https://github.com/Desenho2018-1/pan-pan/wiki/Plano-de-Riscos)
+* :bookmark_tabs: [Plano de Comunicação](https://github.com/Desenho2018-1/pan-pan/wiki/Plano-de-Comunica%C3%A7%C3%A3o)
 * :page_facing_up: [Folha de Estilo - Java](https://github.com/Desenho2018-1/pan-pan/wiki/Folha-de-Estilo---Java)
 * :page_facing_up: [Folha de Estilo - ReactJS](https://github.com/Desenho2018-1/pan-pan/wiki/Folha-de-Estilo---ReactJS)
 * :bookmark_tabs: [Configuração de Software e Políticas de Repositório](https://github.com/Desenho2018-1/pan-pan/wiki/Configura%C3%A7%C3%A3o-de-Software-e-Pol%C3%ADticas-do-Reposit%C3%B3rio)   
@@ -30,7 +32,8 @@
 * :chart_with_upwards_trend: [Diagrama de Pacotes](https://github.com/Desenho2018-1/pan-pan/wiki/Diagrama-de-Pacotes)
 * :chart_with_upwards_trend: [Diagrama de Caso de Uso](https://github.com/Desenho2018-1/pan-pan/wiki/Caso-de-Uso)
 * :chart_with_upwards_trend: [Diagramas de Sequência](https://github.com/Desenho2018-1/pan-pan/wiki/Diagramas-de-Sequ%C3%AAncia)
-* :chart_with_upwards_trend: [Diagramas de Colaboração](https://github.com/Desenho2018-1/pan-pan/wiki/Diagramas-de-Colabora%C3%A7%C3%A3o)
+* :chart_with_upwards_trend: [Diagramas de Colaboração](https://github.com/Desenho2018-1/pan-pan/wiki/Diagramas-de-Colabora%C3%A7%C3%A3o)  
+* :chart_with_upwards_trend: [Diagrama de Componentes](https://github.com/Desenho2018-1/pan-pan/wiki/Diagrama-de-Componentes)  
 
 ### :bookmark_tabs: Padrões de Projeto
 
@@ -50,4 +53,7 @@
     * :1st_place_medal: [Resultados](https://github.com/Desenho2018-1/pan-pan/wiki/Resultado-Sprint-3)
 * :white_check_mark: **Sprint 4**
     * :memo: [Planejamento](https://github.com/Desenho2018-1/pan-pan/wiki/Planejamento-Sprint-4)
-    * :1st_place_medal: Resultados
+    * :1st_place_medal: [Resultados](https://github.com/Desenho2018-1/pan-pan/wiki/Resultado-Sprint-5)
+* :white_check_mark: **Sprint 5**
+    * :memo: [Planejamento](https://github.com/Desenho2018-1/pan-pan/wiki/Planejamento-Sprint-5)
+    * :1st_place_medal: [Resultados](https://github.com/Desenho2018-1/pan-pan/wiki/Resultado-Sprint-5)
