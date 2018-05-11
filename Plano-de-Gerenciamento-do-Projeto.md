@@ -11,6 +11,8 @@ Este documento apresenta as decisões macros tomadas para o gerenciamento do pro
 
 
 # Definições
+* Issues: Tarefas criadas a partir de histórias de usuários no git do projeto.
+* Milestones: 
 
 # Ciclo de vida do projeto
 
@@ -23,13 +25,16 @@ com data em 06/04/2018, e a entrega final no segundo ponto de controle, dia 11/0
 No módulo II, procura-se generalizar a solução proposta no módulo II para realização de tópicos de Arquitetura, realizando assim a implementação de um framework. Também é seguido o [processo](https://github.com/Desenho2018-1/pan-pan/wiki/Processo), porém a etapa de pré-planejamento não é realizada, tendo em vista que seus artefatos já terão alcançado as linhas de base. Este módulo possui duas entregas, o ponto de controle 1, inicial, 
 com data em 21/05/2018, e o segundo ponto de controle, em 15/06/2018.
 
-# Escopo (fabíola)
+# Escopo
 
 O escopo do projeto pode ser resumido em criar um sistema para gerenciamento de grupos musicais independentes, que não possuem produtores. Este é documentado e definido da forma definida [aqui](https://github.com/Desenho2018-1/pan-pan/wiki/Rastreabilidade-de-Requisitos).
 
 ## Documentos de apoio (kanban, issue etc)
 
-# Linhas de base (matheus)
+# Linhas de base dos Riscos
+
+Para que exista um controle dos imprevistos que podem ocorrer ao decorrer do projeto, foi-se criado um [plano de riscos](https://github.com/Desenho2018-1/pan-pan/wiki/Plano-de-Riscos). O objetivo deste documento é reduzir as possibilidades de que tais imprevistos possam afetar o andamento do projeto.
+
 
 # Planos auxiliares
 
