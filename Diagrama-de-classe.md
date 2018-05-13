@@ -13,6 +13,8 @@
 |Pablo Diego | 24/04 |
 |Fabíola Fleury | 29/04 |
 |Fabíola Fleury | 03/05 |
+|Josué Nascimento|13/05|
+|Fabíola Fleury|13/05|
 
 # 1. Diagrama de classe
 
