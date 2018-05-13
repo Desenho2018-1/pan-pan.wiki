@@ -45,7 +45,7 @@ Abaixo é possível observar o diagrama de classe do projeto:
 Clique [aqui](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/diagramaClasse/diagramaClasse9.png) para ampliar
 [[images/diagramaClasse/diagramaClasse9.png]]
 
-### Versão 8.0
+### Versão 6.0
 Clique [aqui](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/diagramaClasse/diagramaClasse8.png) para ampliar
 [[images/diagramaClasse/diagramaClasse8.png]]
 
