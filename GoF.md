@@ -5,6 +5,7 @@
 | Pablo Diego | 30/04 |
 | Pablo Diego | 03/05 |
 | Pablo Diego | 04/05 |
+|Fabíola Fleury|13/05|
 |Josué Nascimento|13/05|
 ## Introdução
 
