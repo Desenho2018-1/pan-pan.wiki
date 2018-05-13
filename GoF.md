@@ -48,13 +48,15 @@ As notificações do sistema são criadas pela banda de acordo com a sua ativida
 Como pode ser visto na anotação de código do diagrama, a notificação que o usuário recebe é clonada, é definido o novo owner desta notificação como o user atual, e a mesma é adicinada a lista de notificações e o clone é retornado para ser salvo no banco.
 
 ## Facade
-
+É um padrão que fornece uma interface unificada para um conjunto de classes de um subsistema tornando o sistema mais fácil de ser utilizado
 
 ### Estrutura genérica do padrão
 
 [[https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/padraoFacade.png]]
 
 ### Implementação no Projeto Pan Pan!
+
+No projeto pan-pan para ser possível adicionar um membro em uma banda é necessário utilizarmos, a busca do membro e apos encontrar salva-lo na camada de persistência, os métodos necessários para realizar tal tarefa se encontram na BandRepository e na classe User, a classe AddMemberController dispões apenas de uma fachada para a integração desses pontos. 
 
 [[https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/facadeDiagrama.png]]
 
