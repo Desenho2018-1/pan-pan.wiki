@@ -7,7 +7,7 @@
 | Pablo Diego | 04/05 |
 ## Introdução
 
-Dentro de um projeto, é necessária a criação de uma solução específica para o problema, mas também genérica o suficiente para abarcar problemas e requisitos futuros. Os padrões de projeto GoF (Gang of Four) nomeiam, explicam e avaliam aspectos de projetos importantes e recorrentes em sistemas orientados à objeto. 
+Dentro de um projeto, é necessária a criação de uma solução específica para o problema, mas também genérica o suficiente para abarcar problemas e requisitos futuros. Os padrões de projeto GoF (Gang of Four) nomeiam, explicam e avaliam aspectos de projetos importantes e recorrentes em sistemas orientados à objeto.
 
 Este documento trata os padrões do grupo GoF que são implementados no sistema Pan Pan! Cada um está listado e possui sua especificação a seguir.
 
@@ -45,6 +45,18 @@ A criação de uma notificação acontece durante um evento que é recebido na B
 As notificações do sistema são criadas pela banda de acordo com a sua atividade, porém, para manter um estado de visualização individual de cada membro da banda durante a utilização da página, é necessario o armazenamento de notificações por usuário. Dessa forma, a notificação original criada pela banda é clonada para todos os usuários interessados nas notificações e salvos no banco.
 [[https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/prototypePanPan.png]]
 Como pode ser visto na anotação de código do diagrama, a notificação que o usuário recebe é clonada, é definido o novo owner desta notificação como o user atual, e a mesma é adicinada a lista de notificações e o clone é retornado para ser salvo no banco.
+
+## Facade
+
+
+### Estrutura genérica do padrão
+
+[[https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/padraoFacade.png]]
+
+### Implementação no Projeto Pan Pan!
+
+[[https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/facadeDiagrama.png]]
+
 # Referências
 
 Gamma, E. (2009). Padrões de Projetos: Soluções Reutilizáveis. Bookman editora.
