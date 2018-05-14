@@ -28,9 +28,8 @@ com data em 21/05/2018, e o segundo ponto de controle, em 15/06/2018.
 
 # Escopo
 
-O escopo do projeto pode ser resumido em criar um sistema para gerenciamento de grupos musicais independentes, que não possuem produtores. Este é documentado e definido da forma definida [aqui](https://github.com/Desenho2018-1/pan-pan/wiki/Rastreabilidade-de-Requisitos).
+O escopo do projeto pode ser resumido em criar um sistema para gerenciamento de grupos musicais independentes, que não possuem produtores. Este é documentado e definido da forma definida [aqui](https://github.com/Desenho2018-1/pan-pan/wiki/Rastreabilidade-de-Requisitos). Foram utilizadas ferramentas e metodologias de apoio para a documentação de requisitos, as issues e projects do github gerenciados por meio de kanban.
 
-## Documentos de apoio (kanban, issue etc)
 
 # Linha de base dos Riscos
 
