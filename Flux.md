@@ -1,3 +1,9 @@
+﻿# **Histórico de edição**
+| Autor | Data |   
+| ----- | ----- |
+|Josué Nascimento|13/05|
+|Álax Alves|13/05|
+
 ## Flux
 
 Flux, em poucas palavras, é um padrão de arquitetura criado pelo _Facebook_ para lidar com um problema na construção de aplicações frontend baseadas em componentes, como o React. Daí React + Flux, temos o Redux. Flux esta mais para um novo conjunto de padrões do que um framework, e se utiliza da premissa de evitar escrever/reescrever muito código. 
