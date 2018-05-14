@@ -39,7 +39,7 @@
 
 * :chart_with_upwards_trend: [GRASP](https://github.com/Desenho2018-1/pan-pan/wiki/GRASP)
 * :chart_with_upwards_trend: [GoF](https://github.com/Desenho2018-1/pan-pan/wiki/GoF)
-* :chart_with_upwards_trend: [Flux]()
+* :chart_with_upwards_trend: [Flux](https://github.com/Desenho2018-1/pan-pan/wiki/Flux)
 ### :checkered_flag: Sprints
 
  * :white_check_mark: **Sprint 1**
