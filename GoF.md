@@ -7,7 +7,6 @@
 | Pablo Diego | 04/05 |
 |Fabíola Fleury|13/05|
 |Josué Nascimento|13/05|
-|Álax Alves|13/05|
 
 ## Introdução
 
