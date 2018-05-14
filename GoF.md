@@ -7,6 +7,7 @@
 | Pablo Diego | 04/05 |
 |Fabíola Fleury|13/05|
 |Josué Nascimento|13/05|
+|Álax Alves| 13/05|
 
 ## Introdução
 
@@ -24,13 +25,14 @@ Este padrão é utilizado para estruturação de dados que possuam hierarquia pa
 
 ### Implementação no Projeto Pan Pan!
 
-No nosso contexto, temos a classe música e uma música pode ser um medley, isto é, várias músicas combinadas em uma só que é tocada encadeadas em um show, sem mudança da harmonia entre as "submúsicas" que compõe o medley.
+No nosso contexto, temos a classe música e uma música pode ser um medley, isto é, várias músicas combinadas em uma só, que serão tocadas de maneira encadeada em um show, sem mudança da harmonia entre as "submúsicas" que compõe o medley.
 
 ![Estrutura do padrão no nosso projeto](https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/CompositeDiagram.png)
 
 
 ## Observer
 O Observer define uma dependência entre objetos de modo que quando um objeto muda o estado, todos seus dependentes são notificados e atualizados automaticamente. Permite que objetos interessados sejam avisados da mudança de estado ou outros eventos ocorrendo num outro objeto.
+
 ### Estrutura genérica do padrão
 [[https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/observer.png]]
 ### Implementação no Projeto Pan Pan!
@@ -40,7 +42,7 @@ Como pode ser visto no código apresentado, uma pequena adaptação foi necessá
 A criação de uma notificação acontece durante um evento que é recebido na BandRepository, uma ação lá gera uma nova instância de Notification e é repassada para a banda notificar seus membros, porém, é necessário o retorno das notificações clonadas pelo usuário para serem salvas no banco, pois o acesso ao mesmo só é feito através das classes de Repository, EventHandler ou Controllers, não sendo acessivel na camada de Model.
 
 ## Prototype
-É um padrão criacional que permite a criação de novos objetos a partir de um modelo original ou chamado protótipo que é clonado. Utilizado quando a tarefa de criação de uma instância é muito árdua ou é necessário muitos objetos com poucas diferenças entre eles na aplicação.
+É um padrão criacional que permite a criação de novos objetos a partir de um modelo original ou chamado protótipo, que é clonado. Utilizado quando a tarefa de criação de uma instância é muito árdua ou é necessário muitos objetos com poucas diferenças entre eles na aplicação.
 
 ### Estrutura genérica do padrão
 [[https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/prototype.png]]
@@ -58,11 +60,9 @@ Como pode ser visto na anotação de código do diagrama, a notificação que o 
 
 ### Implementação no Projeto Pan Pan!
 
-No projeto pan-pan para ser possível adicionar um membro em uma banda é necessário utilizarmos, a busca do membro e apos encontrar salva-lo na camada de persistência, os métodos necessários para realizar tal tarefa se encontram na BandRepository e na classe User, a classe AddMemberController dispões apenas de uma fachada para a integração desses pontos. 
-
+No projeto pan-pan para ser possível adicionar um membro em uma banda é necessário utilizarmos a busca do membro e após encontrá-lo, salvar na camada de persistência os métodos necessários para realizar tal tarefa, se o encontram na BandRepository e na classe User, a classe AddMemberController dispõe apenas de uma fachada para a integração desses pontos. 
 
 [[https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/facadeDiagrama.png]]
-
 
 # Referências
 
