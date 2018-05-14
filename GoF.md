@@ -7,6 +7,8 @@
 | Pablo Diego | 04/05 |
 |Fabíola Fleury|13/05|
 |Josué Nascimento|13/05|
+|Álax Alves|13/05|
+
 ## Introdução
 
 Dentro de um projeto, é necessária a criação de uma solução específica para o problema, mas também genérica o suficiente para abarcar problemas e requisitos futuros. Os padrões de projeto GoF (Gang of Four) nomeiam, explicam e avaliam aspectos de projetos importantes e recorrentes em sistemas orientados à objeto.
@@ -59,7 +61,34 @@ Como pode ser visto na anotação de código do diagrama, a notificação que o 
 
 No projeto pan-pan para ser possível adicionar um membro em uma banda é necessário utilizarmos, a busca do membro e apos encontrar salva-lo na camada de persistência, os métodos necessários para realizar tal tarefa se encontram na BandRepository e na classe User, a classe AddMemberController dispões apenas de uma fachada para a integração desses pontos. 
 
+
 [[https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/facadeDiagrama.png]]
+
+## Flux
+
+Flux, em poucas palavras, é um padrão de arquitetura criado pelo _Facebook_ para lidar com um problema na construção de aplicações frontend baseadas em componentes, como o React. Daí React + Flux, temos o Redux. Flux esta mais para um novo conjunto de padrões do que um framework, e se utiliza da premissa de evitar escrever/reescrever muito código. 
+Resumindo, o Flux é uma arquitetura utilizada para construir aplicações web ao lado do cliente, com foco na reutilização de código através do encapsulamento de componentes, complementando os componentes combináveis criados com ReactJs, utilizando um método de transporte de dados unidirecional.
+
+![](http://i.stack.imgur.com/mpqFt.png)
+
+Sempre será esse o fluxo da aplicação, caso um componente React (View-Controller) realizar alguma ação, uma nova _action_ será executada enviando informações ao _dispatcher_ que irá atualizar as _stores_ registradas que atualizará todas as _views_ que precisarem ser afetadas.
+
+### Implementação no Projeto Pan Pan!
+
+No Pan-Pan temos o seguinte exemplo, a _action_ 'userSignupRequest' cria um _dispatch_ que adiciona o método 'addFlashLoading' que irá exibir uma tela de carregamento enquanto o _request_ não é feito.
+
+``` javascript
+import axios from 'axios';
+import { addFlashLoading } from '../Utils/FlashLoading.js';
+
+
+export function userSignupRequest(userData) {
+    return dispatch => {
+        dispatch(addFlashLoading())
+        return axios.post('http://localhost:8080/api/users/', userData);
+    }
+}
+```
 
 # Referências
 
