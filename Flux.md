@@ -1,7 +1,6 @@
 ﻿# **Histórico de edição**
 | Autor | Data |   
 | ----- | ----- |
-|Josué Nascimento|13/05|
 |Álax Alves|13/05|
 
 ## Flux
